@@ -3,37 +3,194 @@ G.POOL = {};
 
 // ---------- the last night on Earth: three of these are waiting along the street ----------
 G.POOL.arrive = [
-  { t: 'truck-kun', at: 'road', label: 'The road. A lorry, going a little too fast.', art: 'truck', lines: ': A child runs out. Or a cat. Or a shopping bag. You will never be sure.\n: You do not decide to move. You are simply already moving.\n! truck' },
-  { t: 'pushed-someone-out-of-the-way', at: 'road', label: 'Somebody is standing in the road, looking at their phone.', art: 'person', lines: ': "HEY!"\n: They look up. They have nice eyes. That is the last useful thing you notice.\n! truck' },
-  { t: 'truck-that-hits-you-on-purpose', at: 'road', label: 'A lorry, parked, engine running. The lights come on as you look.', art: 'truck', lines: ': You step back on to the pavement. It turns on to the pavement.\n: You run. It indicates, politely, and follows.\n! truck' },
-  { t: 'crushed-by-a-vending-machine', at: 'side', label: 'The vending machine has taken your coin. You could shake it.', art: 'vending', lines: ': You shake it. Your coffee moves half an inch. You shake it again.\n: The warning sticker shows a small man, and a large machine, and an arrow. Oh, you think. That is what that means.\n! shake\n! flash' },
-  { t: 'swerved-for-a-cat', at: 'road', label: 'A cat is sitting exactly in the middle of the crossing.', art: 'cat', lines: ': You pick up the cat. The cat looks past your shoulder with great interest.\n! truck\n: The cat is fine. The cat walks off along the top of a wall. It looks back once, and it knows your name.' },
-  { t: 'hero-summoning-ritual', at: 'side', label: 'A circle of light on the pavement. Definitely not a manhole.', art: 'rune', lines: ': You could walk around it.\n: You have walked around things for your whole life.\n! flash' },
-  { t: 'bicycle-on-a-rainy-night', at: 'side', label: 'Your bicycle. The brakes were on your list.', art: 'bike', lines: ': Wet leaves. A hill. A sudden and complete understanding of brakes.\n! shake\n! flash' },
-  { t: 'struck-by-lightning-by-mistake', at: 'side', label: 'The sky just above you. It looks a bit personal.', art: 'cloud', lines: '???: Oh. Oh NO. Not that one! The one NEXT to that one!\n! flash\n! shake' },
-  { t: 'death-by-overwork', at: 'side', label: 'A bench. You could sit down, just for a minute.', art: 'bench', lines: ': You sit. Your phone buzzes. "Quick question," it says.\n: You close your eyes, just until the lights change. The lights change. The lights change again.\n! fade' },
-  { t: 'tunnel-that-was-not-there-yesterday', at: 'side', label: 'A tunnel, between two buildings that have always touched.', art: 'door', lines: ': It smells of grass. It is November, and it smells of cut grass.\n: You only mean to look. Behind you, the street gets smaller, and does not say anything.\n! fade' },
-  { t: 'mysterious-message-with-a-yes-button', at: 'side', label: 'Your phone. "Are you happy with your life? [YES]"', art: 'phone', lines: ': There is only one button. You scroll down for the other one. There is no other one.\n: You press YES, sarcastically. It turns out that they do not record the tone.\n! flash' },
-  { t: 'crushed-by-a-bookshelf', at: 'side', label: 'The second-hand bookshop. Still open. The shelf is leaning.', art: 'bookshelf', lines: ': It is on the top shelf. It is always on the top shelf.\n: You have it! You actually have it! You open it at the first page. "Once," it says, and then all of the other books arrive.\n! shake\n! fade' },
-  { t: 'elevator-to-a-floor-that-does-not-exist', at: 'side', label: 'Your building’s lift. There is a new button.', art: 'door', lines: ': Ground, one, two, three, and then a small picture of a tree.\n: You press the tree. Of course you press the tree.\n! flash' },
-  { t: 'knocked-down-by-a-deer', at: 'road', label: 'There is a deer. In the middle of the city. It has seen you.', art: 'deer', lines: ': You have read about this. You are supposed to stay calm, and look large.\n: The deer has read about this as well.\n! shake\n! flash' },
-  { t: 'book-that-swallows-its-reader', at: 'side', label: 'A book, lying open on a wall. The pages are turning. There is no wind.', art: 'book', lines: ': It is about somebody walking home at night. They stop at a wall. They pick up a book.\n: You turn the page to see what happens to them.\n! flash' },
+  {
+    t: 'truck-kun',
+    at: 'road',
+    label: 'The road. A lorry, going a little too fast.',
+    art: 'truck',
+    lines:
+      ': A child runs out. Or a cat. Or a shopping bag. You will never be sure.\n: You do not decide to move. You are simply already moving.\n! truck',
+  },
+  {
+    t: 'pushed-someone-out-of-the-way',
+    at: 'road',
+    label: 'Somebody is standing in the road, looking at their phone.',
+    art: 'person',
+    lines: ': "HEY!"\n: They look up. They have nice eyes. That is the last useful thing you notice.\n! truck',
+  },
+  {
+    t: 'truck-that-hits-you-on-purpose',
+    at: 'road',
+    label: 'A lorry, parked, engine running. The lights come on as you look.',
+    art: 'truck',
+    lines: ': You step back on to the pavement. It turns on to the pavement.\n: You run. It indicates, politely, and follows.\n! truck',
+  },
+  {
+    t: 'crushed-by-a-vending-machine',
+    at: 'side',
+    label: 'The vending machine has taken your coin. You could shake it.',
+    art: 'vending',
+    lines:
+      ': You shake it. Your coffee moves half an inch. You shake it again.\n: The warning sticker shows a small man, and a large machine, and an arrow. Oh, you think. That is what that means.\n! shake\n! flash',
+  },
+  {
+    t: 'swerved-for-a-cat',
+    at: 'road',
+    label: 'A cat is sitting exactly in the middle of the crossing.',
+    art: 'cat',
+    lines:
+      ': You pick up the cat. The cat looks past your shoulder with great interest.\n! truck\n: The cat is fine. The cat walks off along the top of a wall. It looks back once, and it knows your name.',
+  },
+  {
+    t: 'hero-summoning-ritual',
+    at: 'side',
+    label: 'A circle of light on the pavement. Definitely not a manhole.',
+    art: 'rune',
+    lines: ': You could walk around it.\n: You have walked around things for your whole life.\n! flash',
+  },
+  {
+    t: 'bicycle-on-a-rainy-night',
+    at: 'side',
+    label: 'Your bicycle. The brakes were on your list.',
+    art: 'bike',
+    lines: ': Wet leaves. A hill. A sudden and complete understanding of brakes.\n! shake\n! flash',
+  },
+  {
+    t: 'struck-by-lightning-by-mistake',
+    at: 'side',
+    label: 'The sky just above you. It looks a bit personal.',
+    art: 'cloud',
+    lines: '???: Oh. Oh NO. Not that one! The one NEXT to that one!\n! flash\n! shake',
+  },
+  {
+    t: 'death-by-overwork',
+    at: 'side',
+    label: 'A bench. You could sit down, just for a minute.',
+    art: 'bench',
+    lines:
+      ': You sit. Your phone buzzes. "Quick question," it says.\n: You close your eyes, just until the lights change. The lights change. The lights change again.\n! fade',
+  },
+  {
+    t: 'tunnel-that-was-not-there-yesterday',
+    at: 'side',
+    label: 'A tunnel, between two buildings that have always touched.',
+    art: 'door',
+    lines:
+      ': It smells of grass. It is November, and it smells of cut grass.\n: You only mean to look. Behind you, the street gets smaller, and does not say anything.\n! fade',
+  },
+  {
+    t: 'mysterious-message-with-a-yes-button',
+    at: 'side',
+    label: 'Your phone. "Are you happy with your life? [YES]"',
+    art: 'phone',
+    lines:
+      ': There is only one button. You scroll down for the other one. There is no other one.\n: You press YES, sarcastically. It turns out that they do not record the tone.\n! flash',
+  },
+  {
+    t: 'crushed-by-a-bookshelf',
+    at: 'side',
+    label: 'The second-hand bookshop. Still open. The shelf is leaning.',
+    art: 'bookshelf',
+    lines:
+      ': It is on the top shelf. It is always on the top shelf.\n: You have it! You actually have it! You open it at the first page. "Once," it says, and then all of the other books arrive.\n! shake\n! fade',
+  },
+  {
+    t: 'elevator-to-a-floor-that-does-not-exist',
+    at: 'side',
+    label: 'Your building’s lift. There is a new button.',
+    art: 'door',
+    lines: ': Ground, one, two, three, and then a small picture of a tree.\n: You press the tree. Of course you press the tree.\n! flash',
+  },
+  {
+    t: 'knocked-down-by-a-deer',
+    at: 'road',
+    label: 'There is a deer. In the middle of the city. It has seen you.',
+    art: 'deer',
+    lines:
+      ': You have read about this. You are supposed to stay calm, and look large.\n: The deer has read about this as well.\n! shake\n! flash',
+  },
+  {
+    t: 'book-that-swallows-its-reader',
+    at: 'side',
+    label: 'A book, lying open on a wall. The pages are turning. There is no wind.',
+    art: 'book',
+    lines:
+      ': It is about somebody walking home at night. They stop at a wall. They pick up a book.\n: You turn the page to see what happens to them.\n! flash',
+  },
 ];
 
 // ---------- whoever is behind the desk ----------
 G.POOL.desk = [
-  { t: 'white-void-with-a-desk', look: 'goddess', name: 'The Goddess', lines: 'g: Next! Hello. Welcome. You are dead. Please do not touch the stapler.\ng: I have a great many of you to get through tonight, so shall we do gifts first, and crying after?' },
-  { t: 'useless-goddess', look: 'goddess2', name: 'The Goddess', lines: 'g: (She is eating crisps. She sees you. She puts the crisps behind her back.)\ng: AHEM. Weary soul! I, a goddess of quite some importance, shall now... where did I put the thing. The list. I had a list.' },
-  { t: 'god-kneels-to-apologise', look: 'oldgod', name: 'An Old Man in a Nightshirt', lines: 'g: I am so sorry. I am so, so sorry. That was meant for a TREE.\n: He has his forehead on the floor. He is wearing slippers. One of the slippers is a duck.\ng: Anything you like. Within reason. I say within reason. I dropped a thunderbolt on you, so, really, forget reason.' },
-  { t: 'heavenly-paperwork', look: 'clerkgod', name: 'Department of Reincarnation, Window 9', lines: 'g: Form 7B. Cause of death, allergies, preferred number of moons.\ng: Sign to say that you understand that dragons are not covered. Good. Gifts are on the left.' },
-  { t: 'tatami-room-in-the-clouds', look: 'oldgod', name: 'An Old Man at a Low Table', lines: 'g: Sit, sit. Tea? It is only cheap tea. I never get the time to go out.\n: There is a small television. It is showing your life. He turns the sound down, tactfully.' },
-  { t: 'goddess-wants-more-worshippers', look: 'goddess2', name: 'The Goddess', lines: 'g: Congratulations! You have been chosen out of ONE applicant!\ng: All that I ask is that you mention me. To people. Often. By name. I have cards.' },
-  { t: 'mocked-by-your-guide-god', look: 'trickster', name: 'Somebody in a Very White Suit', lines: 'g: THAT is how you went? Oh, that is wonderful. Oh, I have to sit down.\ng: No, no, I am fine. I am fine. Do it again. I mean. Pick a gift.' },
+  {
+    t: 'white-void-with-a-desk',
+    look: 'goddess',
+    name: 'The Goddess',
+    lines:
+      'g: Next! Hello. Welcome. You are dead. Please do not touch the stapler.\ng: I have a great many of you to get through tonight, so shall we do gifts first, and crying after?',
+  },
+  {
+    t: 'useless-goddess',
+    look: 'goddess2',
+    name: 'The Goddess',
+    lines:
+      'g: (She is eating crisps. She sees you. She puts the crisps behind her back.)\ng: AHEM. Weary soul! I, a goddess of quite some importance, shall now... where did I put the thing. The list. I had a list.',
+  },
+  {
+    t: 'god-kneels-to-apologise',
+    look: 'oldgod',
+    name: 'An Old Man in a Nightshirt',
+    lines:
+      'g: I am so sorry. I am so, so sorry. That was meant for a TREE.\n: He has his forehead on the floor. He is wearing slippers. One of the slippers is a duck.\ng: Anything you like. Within reason. I say within reason. I dropped a thunderbolt on you, so, really, forget reason.',
+  },
+  {
+    t: 'heavenly-paperwork',
+    look: 'clerkgod',
+    name: 'Department of Reincarnation, Window 9',
+    lines:
+      'g: Form 7B. Cause of death, allergies, preferred number of moons.\ng: Sign to say that you understand that dragons are not covered. Good. Gifts are on the left.',
+  },
+  {
+    t: 'tatami-room-in-the-clouds',
+    look: 'oldgod',
+    name: 'An Old Man at a Low Table',
+    lines:
+      'g: Sit, sit. Tea? It is only cheap tea. I never get the time to go out.\n: There is a small television. It is showing your life. He turns the sound down, tactfully.',
+  },
+  {
+    t: 'goddess-wants-more-worshippers',
+    look: 'goddess2',
+    name: 'The Goddess',
+    lines:
+      'g: Congratulations! You have been chosen out of ONE applicant!\ng: All that I ask is that you mention me. To people. Often. By name. I have cards.',
+  },
+  {
+    t: 'mocked-by-your-guide-god',
+    look: 'trickster',
+    name: 'Somebody in a Very White Suit',
+    lines:
+      'g: THAT is how you went? Oh, that is wonderful. Oh, I have to sit down.\ng: No, no, I am fine. I am fine. Do it again. I mean. Pick a gift.',
+  },
 ];
 
 // ---------- how three strangers can need help at once ----------
 G.POOL.meet = {
-  elf: 'An elf is stuck in a tree. She insists she is not stuck.', cat: 'A cat girl is asleep in somebody else’s fruit cart.', tsun: 'A small mage in a large hat is shouting at a map.', knight: 'A knight is trying to coax a kitten off a roof. In full plate.', priest: 'A priestess has dropped nine eggs, and is praying over each one.', dragon: 'A woman with horns is lying across the road, waiting for somebody to lose to.', demon: 'A girl with horns is practising an evil laugh behind a hedge.', crusader: 'A crusader is standing in front of a stampede, on purpose, smiling.', dwarf: 'A dwarf is arguing with an anvil. The anvil is winning.', hot: 'A swordsman is challenging a windmill. Loudly.', monk: 'An enormous priest is doing press-ups with a cart on his back. The cart has people in it.', veteran: 'An old man sits on a wall, watching the road, as if he has seen it before.', vampire: 'There is a coffin in the ditch. Something inside it knocks, politely.', golem: 'A stone golem, covered in moss, is holding out a flower to nobody.', wolf: 'A white wolf the size of a cart is staring at your lunch.', boom: 'A small girl in an eyepatch is lying face down in a crater.', butler: 'A butler stands at the roadside with tea for five. There are, so far, not five of you.',
+  elf: 'An elf is stuck in a tree. She insists she is not stuck.',
+  cat: 'A cat girl is asleep in somebody else’s fruit cart.',
+  tsun: 'A small mage in a large hat is shouting at a map.',
+  knight: 'A knight is trying to coax a kitten off a roof. In full plate.',
+  priest: 'A priestess has dropped nine eggs, and is praying over each one.',
+  dragon: 'A woman with horns is lying across the road, waiting for somebody to lose to.',
+  demon: 'A girl with horns is practising an evil laugh behind a hedge.',
+  crusader: 'A crusader is standing in front of a stampede, on purpose, smiling.',
+  dwarf: 'A dwarf is arguing with an anvil. The anvil is winning.',
+  hot: 'A swordsman is challenging a windmill. Loudly.',
+  monk: 'An enormous priest is doing press-ups with a cart on his back. The cart has people in it.',
+  veteran: 'An old man sits on a wall, watching the road, as if he has seen it before.',
+  vampire: 'There is a coffin in the ditch. Something inside it knocks, politely.',
+  golem: 'A stone golem, covered in moss, is holding out a flower to nobody.',
+  wolf: 'A white wolf the size of a cart is staring at your lunch.',
+  boom: 'A small girl in an eyepatch is lying face down in a crater.',
+  butler: 'A butler stands at the roadside with tea for five. There are, so far, not five of you.',
 };
 
 // ---------- things you find on the road ----------
@@ -253,30 +410,145 @@ v: Fresh stock! Slightly cursed! I am legally required to say "slightly"!
 
 // ---------- what the people in town say. Each reveals who they are. ----------
 G.POOL.locals = [
-  ['guild-receptionist', 'guildgirl', 'Please stop putting things on the counter. PLEASE.'], ['innkeeper-with-a-secret-recipe', 'innkeeper', 'What is in the stew? A magician never tells. ...It is salt.'], ['innkeepers-cheerful-daughter', 'villagerf', 'Morning! We have got six rooms, two of them have got doors!'], ['gruff-blacksmith', 'smith', 'Hmph. That edge is a disgrace. Give it here. No, no charge. I am not doing it for YOU.'], ['weapon-shop-uncle', 'smith', 'Take it. Pay me when you are famous. I said that to a lad with a shield, once.'], ['gate-guard-who-remembers-you', 'guard', 'You! You came through here with no shoes. Look at you now. Shoes!'], ['old-woman-who-sells-potions', 'granny', 'It smells of socks, dearie, because the good ones do.'], ['street-food-vendor', 'merchant', 'Skewers! Do not ask what is on the skewer! It was asking questions too!'], ['kid-who-wants-to-be-an-adventurer', 'kid', 'I have killed ELEVEN slimes. They were small. They were puddles.'], ['town-drunk-who-was-somebody', 'elder', 'I stood at the Gate of Ash, boy. ...Or a gate. There was ash. Got a copper?'], ['carriage-driver-with-gossip', 'villager', 'You did not hear it from me, but I heard it from the horse.'], ['baker-with-rock-hard-bread', 'villager', 'Fresh today! You can hear how fresh! (He knocks on it.)'], ['fishmonger-who-throws-away-the-best-part', 'merchant', 'The fatty tuna? The cat gets that. You are WELCOME to it. Why are you crying?'], ['farmer-whose-field-gets-blessed', 'villager', 'You walked past, and my pumpkins came up. They came up through the HOUSE.'], ['king-in-disguise-at-the-tavern', 'king', 'I am a simple commoner. Yes, this is a crown. It is a... commoner’s crown.'], ['retired-king-who-fishes', 'elder', 'I used to have a palace. Fish do not come to a palace.'], ['holy-maiden-with-a-potty-mouth', 'saint', 'Goddess bless you, my child, and shut the damn door, it is freezing.'], ['crown-prince-who-is-overworked', 'prince', 'I have slept for nine minutes. They were the best nine minutes of the fiscal year.'], ['tomboy-princess', 'princess', 'You did not see me. If anybody asks, I am at embroidery. Can I hold the axe?'], ['duke-who-respects-competence', 'noble', 'I do not care where you come from. Can you do long division?'], ['explaining-spectator', 'villager', 'Impossible! That walk... it can only be the legendary Ordinary Walk!'], ['crowd-that-changes-its-mind', 'villagerf', 'I always said that you would make it. I said it today.'], ['reporter-who-prints-anything', 'noble', 'So, would you call yourself a menace, or THE menace? It is only for the headline.'], ['old-couple-by-the-river', 'granny', 'Fifty years, and he still cannot fold a towel. I would not swap him for a duke.'], ['parents-who-suspect-nothing', 'villagerf', 'Our boy is only two, and he does the accounts. Children, eh?'], ['library-ghost', 'ghostf', 'You bend the corners of pages. I have WATCHED you.'], ['bishop-who-sees-a-miracle-in-everything', 'bishop', 'That pigeon! It landed! Did you SEE?'], ['cat-folk', 'catf', 'My ears are not a conversation starter. ...Fine. One pat.'], ['dog-and-wolf-folk', 'wolfm', 'I am completely calm. Ignore the tail.'], ['rabbit-folk', 'rabbitf', 'We used to be a peaceful people. Then somebody taught us push-ups.'], ['halflings-and-hobbits', 'kid', 'I am forty-six. Stop patting my head.'], ['half-elf-treated-badly', 'elff', 'Too tall for one side, too short-lived for the other. The soup is good here, though.'], ['oni', 'onim', 'I could crush that boulder. I will not. It is somebody’s boulder.'], ['thief-with-morals', 'cultist', 'I only rob the rich. Do not worry. I have seen your boots.'], ['jobless', 'villager', 'I am between destinies.'], ['bard', 'noble', 'Do you know how hard it is to rhyme your name? I had to change it to "Boris".'], ['farmer', 'villager', 'I do not want an adventure. I want RAIN.'], ['appraiser', 'elder', 'I can see your stats. All of them. I would like to unsee your stats.'],
+  ['guild-receptionist', 'guildgirl', 'Please stop putting things on the counter. PLEASE.'],
+  ['innkeeper-with-a-secret-recipe', 'innkeeper', 'What is in the stew? A magician never tells. ...It is salt.'],
+  ['innkeepers-cheerful-daughter', 'villagerf', 'Morning! We have got six rooms, two of them have got doors!'],
+  ['gruff-blacksmith', 'smith', 'Hmph. That edge is a disgrace. Give it here. No, no charge. I am not doing it for YOU.'],
+  ['weapon-shop-uncle', 'smith', 'Take it. Pay me when you are famous. I said that to a lad with a shield, once.'],
+  ['gate-guard-who-remembers-you', 'guard', 'You! You came through here with no shoes. Look at you now. Shoes!'],
+  ['old-woman-who-sells-potions', 'granny', 'It smells of socks, dearie, because the good ones do.'],
+  ['street-food-vendor', 'merchant', 'Skewers! Do not ask what is on the skewer! It was asking questions too!'],
+  ['kid-who-wants-to-be-an-adventurer', 'kid', 'I have killed ELEVEN slimes. They were small. They were puddles.'],
+  ['town-drunk-who-was-somebody', 'elder', 'I stood at the Gate of Ash, boy. ...Or a gate. There was ash. Got a copper?'],
+  ['carriage-driver-with-gossip', 'villager', 'You did not hear it from me, but I heard it from the horse.'],
+  ['baker-with-rock-hard-bread', 'villager', 'Fresh today! You can hear how fresh! (He knocks on it.)'],
+  ['fishmonger-who-throws-away-the-best-part', 'merchant', 'The fatty tuna? The cat gets that. You are WELCOME to it. Why are you crying?'],
+  ['farmer-whose-field-gets-blessed', 'villager', 'You walked past, and my pumpkins came up. They came up through the HOUSE.'],
+  ['king-in-disguise-at-the-tavern', 'king', 'I am a simple commoner. Yes, this is a crown. It is a... commoner’s crown.'],
+  ['retired-king-who-fishes', 'elder', 'I used to have a palace. Fish do not come to a palace.'],
+  ['holy-maiden-with-a-potty-mouth', 'saint', 'Goddess bless you, my child, and shut the damn door, it is freezing.'],
+  ['crown-prince-who-is-overworked', 'prince', 'I have slept for nine minutes. They were the best nine minutes of the fiscal year.'],
+  ['tomboy-princess', 'princess', 'You did not see me. If anybody asks, I am at embroidery. Can I hold the axe?'],
+  ['duke-who-respects-competence', 'noble', 'I do not care where you come from. Can you do long division?'],
+  ['explaining-spectator', 'villager', 'Impossible! That walk... it can only be the legendary Ordinary Walk!'],
+  ['crowd-that-changes-its-mind', 'villagerf', 'I always said that you would make it. I said it today.'],
+  ['reporter-who-prints-anything', 'noble', 'So, would you call yourself a menace, or THE menace? It is only for the headline.'],
+  ['old-couple-by-the-river', 'granny', 'Fifty years, and he still cannot fold a towel. I would not swap him for a duke.'],
+  ['parents-who-suspect-nothing', 'villagerf', 'Our boy is only two, and he does the accounts. Children, eh?'],
+  ['library-ghost', 'ghostf', 'You bend the corners of pages. I have WATCHED you.'],
+  ['bishop-who-sees-a-miracle-in-everything', 'bishop', 'That pigeon! It landed! Did you SEE?'],
+  ['cat-folk', 'catf', 'My ears are not a conversation starter. ...Fine. One pat.'],
+  ['dog-and-wolf-folk', 'wolfm', 'I am completely calm. Ignore the tail.'],
+  ['rabbit-folk', 'rabbitf', 'We used to be a peaceful people. Then somebody taught us push-ups.'],
+  ['halflings-and-hobbits', 'kid', 'I am forty-six. Stop patting my head.'],
+  ['half-elf-treated-badly', 'elff', 'Too tall for one side, too short-lived for the other. The soup is good here, though.'],
+  ['oni', 'onim', 'I could crush that boulder. I will not. It is somebody’s boulder.'],
+  ['thief-with-morals', 'cultist', 'I only rob the rich. Do not worry. I have seen your boots.'],
+  ['jobless', 'villager', 'I am between destinies.'],
+  ['bard', 'noble', 'Do you know how hard it is to rhyme your name? I had to change it to "Boris".'],
+  ['farmer', 'villager', 'I do not want an adventure. I want RAIN.'],
+  ['appraiser', 'elder', 'I can see your stats. All of them. I would like to unsee your stats.'],
 ];
-G.POOL.chatter = ['The harvest is good this year. That is usually how it starts.', 'My cousin was summoned to another world once. Very noisy place. No dragons.', 'Is it true about the statue?', 'They say that heroes never pay for bread. So. That is two copper.', 'Have you seen a cat with too many tails?', 'I had a red cape once. It is just not practical.', 'Somebody has been drinking all the potions on the display shelf.', 'Do you ever feel as if somebody were choosing what we say next?', 'You walked into my house on Tuesday and smashed all my pots. I have moved the pots.', 'Nice sword! Is it legendary, or did you just name it?', 'I would come with you, but I have only got the one line.', 'We used to have a wall there. Then somebody practised.', 'You smell of adventure. There is a bath house just over there.', 'I bet my whole savings on you. No pressure!'];
+G.POOL.chatter = [
+  'The harvest is good this year. That is usually how it starts.',
+  'My cousin was summoned to another world once. Very noisy place. No dragons.',
+  'Is it true about the statue?',
+  'They say that heroes never pay for bread. So. That is two copper.',
+  'Have you seen a cat with too many tails?',
+  'I had a red cape once. It is just not practical.',
+  'Somebody has been drinking all the potions on the display shelf.',
+  'Do you ever feel as if somebody were choosing what we say next?',
+  'You walked into my house on Tuesday and smashed all my pots. I have moved the pots.',
+  'Nice sword! Is it legendary, or did you just name it?',
+  'I would come with you, but I have only got the one line.',
+  'We used to have a wall there. Then somebody practised.',
+  'You smell of adventure. There is a bath house just over there.',
+  'I bet my whole savings on you. No pressure!',
+];
 
 // ---------- the last question ----------
 G.POOL.ending = [
-  ['Stay. The table is already laid.', 'chooses-to-stay', 'The door closes, very quietly, like a door in a house where somebody is asleep. Nobody makes a speech. {c1} hands you a plate.\nIn the years that come after, people ask whether you ever regretted it. You always say the same thing: "Ask me again after dinner."'],
-  ['Go home.', 'chooses-to-go-home', 'The hug lasts for a very long time. The light is blue. "Go on," says {c1}, "before I hold on to your sleeve."\nThe kettle has not boiled yet. You stand in the kitchen in your old coat, with somebody else’s ribbon round your wrist, and you laugh until you have to sit down on the floor.'],
-  ['Go home, and bring somebody with you.', 'brings-someone-back', '"What is an escalator?" says {c1}, for the ninth time.\nThey are asked for ID. They are asked about the ears, or the sword, or the smell of smoke. "It’s for a convention," you say. It is for the rest of your life.'],
-  ['Weekdays there, weekends here.', 'commutes-forever', 'You keep a toothbrush in both worlds. You are tired on Mondays, in two time zones and with two moons.\n"You are late," says {c1}, every Friday evening, holding the door. You are never late. They just like to say it.'],
-  ['Take off the cape. Open the shop.', 'opens-the-shop-at-last', 'It is a small shop. The sign is crooked. {c1} painted it, and nobody is allowed to straighten it.\nSome evenings a stranger comes in with a hole in their boot, and an enormous sword, and no idea at all. You put the soup on.'],
-  ['Pick up your bag. There is a road.', 'sets-out-again', 'You get as far as the gate. "Were you going to go without us?" says {c1}, sitting on the wall, with everybody’s bags already packed.\nYou were. You are terribly glad that you are bad at it.'],
-  ['Marry. Finally. Everybody has been waiting.', 'wedding-with-every-cast-member', 'Everybody is there. EVERYBODY. The goblins do the flowers. The Demon Lord does the soup.\n{c1} trips on the way up the aisle, or you do, and from then on the story is told in two different ways.'],
-  ['Become a story that somebody tells.', 'becomes-a-legend', 'A hundred years later, a child in a saucepan helmet asks how it ends.\n"Oh, they got everything wrong," says the old storyteller, who has pointed ears, or horns, or simply very good hearing. "But they were kind. Write THAT down."'],
-  ['Go back to the street. Be there for the next one.', 'the-next-one-is-summoned', 'It is late. It is raining. Somebody is walking home, tired, looking at the ground.\n"Hey," you say, from beneath an umbrella. "You are going to be fine. Bring a coat. And when they offer you the gift..." You think about it. "Pick the people."'],
+  [
+    'Stay. The table is already laid.',
+    'chooses-to-stay',
+    'The door closes, very quietly, like a door in a house where somebody is asleep. Nobody makes a speech. {c1} hands you a plate.\nIn the years that come after, people ask whether you ever regretted it. You always say the same thing: "Ask me again after dinner."',
+  ],
+  [
+    'Go home.',
+    'chooses-to-go-home',
+    'The hug lasts for a very long time. The light is blue. "Go on," says {c1}, "before I hold on to your sleeve."\nThe kettle has not boiled yet. You stand in the kitchen in your old coat, with somebody else’s ribbon round your wrist, and you laugh until you have to sit down on the floor.',
+  ],
+  [
+    'Go home, and bring somebody with you.',
+    'brings-someone-back',
+    '"What is an escalator?" says {c1}, for the ninth time.\nThey are asked for ID. They are asked about the ears, or the sword, or the smell of smoke. "It’s for a convention," you say. It is for the rest of your life.',
+  ],
+  [
+    'Weekdays there, weekends here.',
+    'commutes-forever',
+    'You keep a toothbrush in both worlds. You are tired on Mondays, in two time zones and with two moons.\n"You are late," says {c1}, every Friday evening, holding the door. You are never late. They just like to say it.',
+  ],
+  [
+    'Take off the cape. Open the shop.',
+    'opens-the-shop-at-last',
+    'It is a small shop. The sign is crooked. {c1} painted it, and nobody is allowed to straighten it.\nSome evenings a stranger comes in with a hole in their boot, and an enormous sword, and no idea at all. You put the soup on.',
+  ],
+  [
+    'Pick up your bag. There is a road.',
+    'sets-out-again',
+    'You get as far as the gate. "Were you going to go without us?" says {c1}, sitting on the wall, with everybody’s bags already packed.\nYou were. You are terribly glad that you are bad at it.',
+  ],
+  [
+    'Marry. Finally. Everybody has been waiting.',
+    'wedding-with-every-cast-member',
+    'Everybody is there. EVERYBODY. The goblins do the flowers. The Demon Lord does the soup.\n{c1} trips on the way up the aisle, or you do, and from then on the story is told in two different ways.',
+  ],
+  [
+    'Become a story that somebody tells.',
+    'becomes-a-legend',
+    'A hundred years later, a child in a saucepan helmet asks how it ends.\n"Oh, they got everything wrong," says the old storyteller, who has pointed ears, or horns, or simply very good hearing. "But they were kind. Write THAT down."',
+  ],
+  [
+    'Go back to the street. Be there for the next one.',
+    'the-next-one-is-summoned',
+    'It is late. It is raining. Somebody is walking home, tired, looking at the ground.\n"Hey," you say, from beneath an umbrella. "You are going to be fine. Bring a coat. And when they offer you the gift..." You think about it. "Pick the people."',
+  ],
 ];
 
 // ---------- the audience ----------
-G.POOL.good = ['"I came for the memes and stayed because I am not okay." ★★★★★', '"The soup scene. THE SOUP SCENE." ★★★★★', '"Best girl is the receptionist and I will not be taking questions." ★★★★☆', '"My father watched this with me. He asked when the next one is on." ★★★★★', '"Animated by four people in a cupboard. Give them a bigger cupboard." ★★★★☆', '"I have bought the pillow." ★★★★★'];
-G.POOL.mid = ['"It is fine. I will watch all of it. I will complain the whole time." ★★★☆☆', '"The horse was computer-generated. The horse was the best actor." ★★★☆☆', '"Read the light novel." ★★★☆☆', '"I fell asleep, and I dreamed a better episode, but I did like it." ★★★☆☆', '"Seven out of ten. Would be hit by a truck again." ★★★★☆'];
-G.POOL.bad = ['"Dropped at episode three. Of my own life, probably." ★☆☆☆☆', '"I have seen this one. I have seen it forty times. This week." ★★☆☆☆', '"The title was the best part, and it took me an hour to read." ★★☆☆☆', '"They all stood still for four minutes. It was tense, or it was the budget." ★★☆☆☆'];
+G.POOL.good = [
+  '"I came for the memes and stayed because I am not okay." ★★★★★',
+  '"The soup scene. THE SOUP SCENE." ★★★★★',
+  '"Best girl is the receptionist and I will not be taking questions." ★★★★☆',
+  '"My father watched this with me. He asked when the next one is on." ★★★★★',
+  '"Animated by four people in a cupboard. Give them a bigger cupboard." ★★★★☆',
+  '"I have bought the pillow." ★★★★★',
+];
+G.POOL.mid = [
+  '"It is fine. I will watch all of it. I will complain the whole time." ★★★☆☆',
+  '"The horse was computer-generated. The horse was the best actor." ★★★☆☆',
+  '"Read the light novel." ★★★☆☆',
+  '"I fell asleep, and I dreamed a better episode, but I did like it." ★★★☆☆',
+  '"Seven out of ten. Would be hit by a truck again." ★★★★☆',
+];
+G.POOL.bad = [
+  '"Dropped at episode three. Of my own life, probably." ★☆☆☆☆',
+  '"I have seen this one. I have seen it forty times. This week." ★★☆☆☆',
+  '"The title was the best part, and it took me an hour to read." ★★☆☆☆',
+  '"They all stood still for four minutes. It was tense, or it was the budget." ★★☆☆☆',
+];
 
 G.NAMES = {
-  land: ['Aldrenia', 'Belmora', 'Castovia', 'Drachenfeld', 'Elsaria', 'Fernhollow', 'Granvale', 'Lunaris', 'Orlais-on-Sea', 'Valdenburg'], town: ['Startington', 'Axelford', 'Lower Quest', 'Millbrook', 'Oakrest', 'Port Novice', 'Dawnhaven', 'Firstham'], king: ['Aldric', 'Bertholdt', 'Osric', 'Reginald', 'Ludovic', 'Theobald'], queen: ['Isolde', 'Marguerite', 'Theodora', 'Wilhelmina', 'Seraphine'], villain: ['Zarvoth', 'Malgrim', 'Azrakel', 'Xerthos', 'Belphemor', 'Vexthul', 'Dorothy'], rival: ['Cedric', 'Kirio', 'Leonhart', 'Julius', 'Chad', 'Raiden'], saint: ['Marianne', 'Celestine', 'Lilia', 'Angelica', 'Rosie'], lord: ['Grubbold', 'von Pfennig', 'Slythe', 'Bagshot', 'Moldavius', 'Crumb'], girl: ['Emma', 'Hina', 'Saki', 'Nanami', 'Yui', 'Rin'], elder: ['Hobb', 'Wendel', 'Agnes', 'Barnaby', 'Tilda'],
+  land: ['Aldrenia', 'Belmora', 'Castovia', 'Drachenfeld', 'Elsaria', 'Fernhollow', 'Granvale', 'Lunaris', 'Orlais-on-Sea', 'Valdenburg'],
+  town: ['Startington', 'Axelford', 'Lower Quest', 'Millbrook', 'Oakrest', 'Port Novice', 'Dawnhaven', 'Firstham'],
+  king: ['Aldric', 'Bertholdt', 'Osric', 'Reginald', 'Ludovic', 'Theobald'],
+  queen: ['Isolde', 'Marguerite', 'Theodora', 'Wilhelmina', 'Seraphine'],
+  villain: ['Zarvoth', 'Malgrim', 'Azrakel', 'Xerthos', 'Belphemor', 'Vexthul', 'Dorothy'],
+  rival: ['Cedric', 'Kirio', 'Leonhart', 'Julius', 'Chad', 'Raiden'],
+  saint: ['Marianne', 'Celestine', 'Lilia', 'Angelica', 'Rosie'],
+  lord: ['Grubbold', 'von Pfennig', 'Slythe', 'Bagshot', 'Moldavius', 'Crumb'],
+  girl: ['Emma', 'Hina', 'Saki', 'Nanami', 'Yui', 'Rin'],
+  elder: ['Hobb', 'Wendel', 'Agnes', 'Barnaby', 'Tilda'],
   hero: ['Haru', 'Ren', 'Aki', 'Sora', 'Yuu', 'Nao', 'Kei', 'Rin', 'Tomo', 'Mika', 'Shin', 'Hikaru'],
 };
 
@@ -299,10 +571,45 @@ G.POOL.wish = [
   ['twist', 1, 'the writers to lose control', 'use a Plot Twist', 'savvy'],
 ];
 
-G.POOL.chest = ['Nobody ever asks whose chest it was.', 'It was not locked. It was not even closed properly.', 'There is a price tag. It has been crossed out twice.', 'You look round. Nobody saw.', 'Somebody left this here on purpose, and you will never know why.', 'It is still warm.', 'The hinge squeaks. A bird leaves.', 'There is also a sock. You leave the sock.', 'Finders keepers is a law here. You checked.', 'The chest seems relieved.'];
+G.POOL.chest = [
+  'Nobody ever asks whose chest it was.',
+  'It was not locked. It was not even closed properly.',
+  'There is a price tag. It has been crossed out twice.',
+  'You look round. Nobody saw.',
+  'Somebody left this here on purpose, and you will never know why.',
+  'It is still warm.',
+  'The hinge squeaks. A bird leaves.',
+  'There is also a sock. You leave the sock.',
+  'Finders keepers is a law here. You checked.',
+  'The chest seems relieved.',
+];
 
 // Said over dinner when a companion has nothing left to say about being hungry.
-G.POOL.dinner = ['{c1} has three bowls, and denies two of them.', 'Somebody has eaten the bit you were saving. Everybody looks at {c1}. {c1} looks at the fire.', '{c1} says it needs salt. {c1} said that yesterday. There is a great deal of salt.', 'Nobody talks for a while. It is the good kind of nobody talking.', '{c1} tells a joke that takes eleven minutes. The end is not worth it. You laugh for most of the night.', 'You burn the first one. {c1} eats it anyway, and looks you in the eye the whole time.', '{c1} asks what you used to eat, at home. You start to answer. It takes until the fire is low.', 'The stars come out, one at a time, as if they were being paid for it.', '{c1} falls asleep in the middle of a sentence. The sentence was "I am not even tired."', 'There is one piece left. It is offered round the circle four times. In the end you cut it into very small bits.', 'Something howls, a long way off. {c1} howls back. It stops.', '{c1} washes up without being asked. You all decide not to mention it, in case it stops.', 'It rains for exactly as long as it takes to put the lid on.', '{c1} has written the recipe down. The recipe says "Do what they did."'];
+G.POOL.dinner = [
+  '{c1} has three bowls, and denies two of them.',
+  'Somebody has eaten the bit you were saving. Everybody looks at {c1}. {c1} looks at the fire.',
+  '{c1} says it needs salt. {c1} said that yesterday. There is a great deal of salt.',
+  'Nobody talks for a while. It is the good kind of nobody talking.',
+  '{c1} tells a joke that takes eleven minutes. The end is not worth it. You laugh for most of the night.',
+  'You burn the first one. {c1} eats it anyway, and looks you in the eye the whole time.',
+  '{c1} asks what you used to eat, at home. You start to answer. It takes until the fire is low.',
+  'The stars come out, one at a time, as if they were being paid for it.',
+  '{c1} falls asleep in the middle of a sentence. The sentence was "I am not even tired."',
+  'There is one piece left. It is offered round the circle four times. In the end you cut it into very small bits.',
+  'Something howls, a long way off. {c1} howls back. It stops.',
+  '{c1} washes up without being asked. You all decide not to mention it, in case it stops.',
+  'It rains for exactly as long as it takes to put the lid on.',
+  '{c1} has written the recipe down. The recipe says "Do what they did."',
+];
 
 // Sitting next to somebody who has already told you everything.
-G.POOL.sit = ['{who} moves over to make room. That is the whole conversation. It is a good one.', '{who} hands you half a blanket and says nothing about it.', 'You and {who} count shooting stars. You get to nine. You disagree about the ninth.', '{who} teaches you a card game. You are fairly sure that the rules change when {who} is losing.', '{who} asks if you are happy here. You think about it for longer than you expected to.', 'You and {who} keep the first watch. Nothing happens. It is the best night in weeks.', '{who} hums something. You know it. You do not know how you know it.', '{who} is trying to whittle a duck. It is not a duck. You say that it is a very good duck.'];
+G.POOL.sit = [
+  '{who} moves over to make room. That is the whole conversation. It is a good one.',
+  '{who} hands you half a blanket and says nothing about it.',
+  'You and {who} count shooting stars. You get to nine. You disagree about the ninth.',
+  '{who} teaches you a card game. You are fairly sure that the rules change when {who} is losing.',
+  '{who} asks if you are happy here. You think about it for longer than you expected to.',
+  'You and {who} keep the first watch. Nothing happens. It is the best night in weeks.',
+  '{who} hums something. You know it. You do not know how you know it.',
+  '{who} is trying to whittle a duck. It is not a duck. You say that it is a very good duck.',
+];

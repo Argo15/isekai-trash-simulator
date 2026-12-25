@@ -7,7 +7,12 @@
 //   [flag] line       only if that flag or trope is in this story ([!flag] only if not)
 G.ARCS = {};
 G.ARCS.season1 = {
-  summoned: { trope: 'the-one-true-hero', name: 'Summoned Hero', pitch: 'A king needs a hero. Sword, cape, prophecy, the usual.', blurb: 'the kingdom of {land} summoned me to defeat the Demon Lord', text: `
+  summoned: {
+    trope: 'the-one-true-hero',
+    name: 'Summoned Hero',
+    pitch: 'A king needs a hero. Sword, cape, prophecy, the usual.',
+    blurb: 'the kingdom of {land} summoned me to defeat the Demon Lord',
+    text: `
 == 1 | Welcome, Hero (Please Mind the Carpet) | A kingdom, a prophecy, and a receipt.
 @ throne
 + king = king "King {king}" @ throne d
@@ -98,8 +103,14 @@ dl: Heh. Good. You should know... the ritual that brought you here... it does no
 : The kingdom throws a parade. The king smiles with all of his teeth. You keep thinking about the ones who came before you.
 * founding-day-parade
 : And under the throne room, in a circle that never quite stopped glowing, something else is on its way through.
-` },
-  banished: { trope: 'banished-from-the-heros-party', name: 'Banished Support', pitch: 'You already have a party! They are firing you on Monday.', blurb: "I was banished from the Hero's party and accidentally got better friends", text: `
+`,
+  },
+  banished: {
+    trope: 'banished-from-the-heros-party',
+    name: 'Banished Support',
+    pitch: 'You already have a party! They are firing you on Monday.',
+    blurb: "I was banished from the Hero's party and accidentally got better friends",
+    text: `
 == 1 | Turn In Your Gear, the Door Is Over There | You are on the hero’s team. Briefly.
 @ inn
 + rival = rival "{rival} the Hero" @ counter d
@@ -192,8 +203,14 @@ rival: ...I could not lift the sword. After you left. Not once. I told everyone 
 : The guild makes you rank S. The certificate has your name on it. Spelled correctly.
 * public-vindication
 : That night the core, in its box, says your name. And then it says a name you have not used since Earth.
-` },
-  villainess: { trope: 'the-villainess-on-the-day-of-the-fall', name: 'Villainess on Judgement Day', pitch: 'You are the villain of a romance game. The trial is in four minutes.', blurb: "I woke up as the villainess four minutes before my engagement was broken", text: `
+`,
+  },
+  villainess: {
+    trope: 'the-villainess-on-the-day-of-the-fall',
+    name: 'Villainess on Judgement Day',
+    pitch: 'You are the villain of a romance game. The trial is in four minutes.',
+    blurb: 'I woke up as the villainess four minutes before my engagement was broken',
+    text: `
 == 1 | The Music Stops, the Finger Points | A ball, an accusation, and a mouthful of cake.
 @ hall
 + prince = prince "Prince {rival}" @ center d
@@ -284,8 +301,14 @@ saint: It was only ever a game. Why does it HURT?
 * the-kingdom-regrets-it
 : But the credits do not roll. The sky flickers, like a screen, and a line of text appears where the moon should be: NOBODY TOLD YOU THERE WAS A SEQUEL?
 * nobody-told-me-there-was-a-sequel
-` },
-  slowlife: { trope: 'i-only-want-a-quiet-life', name: 'Slow Life', pitch: 'No quests. No war. A small field. That is all. Honest.', blurb: 'I only wanted a quiet farm but now it has a flag and an army', text: `
+`,
+  },
+  slowlife: {
+    trope: 'i-only-want-a-quiet-life',
+    name: 'Slow Life',
+    pitch: 'No quests. No war. A small field. That is all. Honest.',
+    blurb: 'I only wanted a quiet farm but now it has a flag and an army',
+    text: `
 == 1 | A Small House, a Small Field, No Plot Whatsoever | A field. A house. Absolutely nothing happens. Nothing!
 @ road:meadow
 + clerk = clerk "Land Clerk" @ right l
@@ -368,8 +391,15 @@ c2!worry
 : You own a nation, two bath houses and a dragon. In the morning, three letters arrive. An empire, a church and a Demon Lord would all like a word with you.
 * kingdom-empire-holy-state
 : You read them all. You look at your field. You put the kettle on.
-` },
-  monster: { trope: 'evolution-choice-screen', name: 'Reborn as a Monster', pitch: 'Bad news about your hands. Good news about your appetite.', blurb: 'I was reborn as a cave monster and I am somehow the reasonable one', monster: 1, text: `
+`,
+  },
+  monster: {
+    trope: 'evolution-choice-screen',
+    name: 'Reborn as a Monster',
+    pitch: 'Bad news about your hands. Good news about your appetite.',
+    blurb: 'I was reborn as a cave monster and I am somehow the reasonable one',
+    monster: 1,
+    text: `
 == 1 | Where Are My Hands? | You open your eyes. Technically.
 @ road:cave
 : Dark. Damp. You try to stand up. There is a problem with the word "stand". There is a problem with the word "up".
@@ -448,8 +478,14 @@ env: Also the Church is sending an army. That is separate. I am very sorry. The 
 : They raise a flag. It has your face on it, or your lack of one. You did not ask for a flag. You find that you are standing very straight.
 * accidentally-founding-a-nation
 : Up on a hill, somebody in white is taking notes. She wrote YOU down as well, once. At a desk, in a very white room.
-` },
-  game: { trope: 'log-out-button-missing', name: 'Trapped in the Game', pitch: 'You have played this one before. There used to be an exit button.', blurb: 'I logged in to my old game and the log-out button is missing', text: `
+`,
+  },
+  game: {
+    trope: 'log-out-button-missing',
+    name: 'Trapped in the Game',
+    pitch: 'You have played this one before. There used to be an exit button.',
+    blurb: 'I logged in to my old game and the log-out button is missing',
+    text: `
 == 1 | Server Status: Fine | It is launch day. Everybody is having a lovely time.
 @ town:starter
 + p1 = guildgirl "xX_{girl}_Xx" @ left r
@@ -529,11 +565,15 @@ p2: Listen. If I don’t... my youngest is called {girl}. She plays the trombone
 [dad] : TankDad58 vanishes first, mid-sentence, already late for sports day.
 : You let them go ahead. You always let them go ahead. When you reach for the button at last, it is grey. "See you in the expansion," says the sky.
 * everyone-online-got-taken
-` },
+`,
+  },
 };
 
 G.ARCS.season2 = {
-  war: { trope: 'war-between-neighbours', name: 'The War Next Door', text: `
+  war: {
+    trope: 'war-between-neighbours',
+    name: 'The War Next Door',
+    text: `
 == 1 | Someone From Your Old School | Season two! The budget is bigger. So is the army.
 @ town:capital
 + q = queen "Queen {queen}" @ square d
@@ -599,8 +639,12 @@ m: You think... that I wanted a throne? I was only told to keep you all BUSY. Un
 : "She," he said. He is looking up when he says it.
 : The treaty is signed on a kitchen table. The soup is excellent. The stars, if you look at them for long enough, are in rows.
 * trade-treaty-with-monsters
-` },
-  tournament: { trope: 'tournament-arc', name: 'Tournament Arc', text: `
+`,
+  },
+  tournament: {
+    trope: 'tournament-arc',
+    name: 'Tournament Arc',
+    text: `
 == 1 | Thirty-Two Contestants and One Plot | A tournament! Brackets! Hot food on sticks!
 @ town:capital
 + an = noble "Announcer Pip" @ square d
@@ -671,8 +715,12 @@ c2!tired
 [child] * adopted-daughter
 : The prize was a trophy, and a map inside the trophy, and a cross on the map. The cross is in the sky.
 * floating-islands
-` },
-  demons: { trope: 'demon-lord-who-wants-peace', name: 'The Demon Lord Would Like a Word', text: `
+`,
+  },
+  demons: {
+    trope: 'demon-lord-who-wants-peace',
+    name: 'The Demon Lord Would Like a Word',
+    text: `
 == 1 | The Demon Capital Has Good Plumbing | A letter arrives, with a wax seal, and a bone for the dog.
 @ inn
 + am = demonnoble "Ambassador Ozwin" @ center d
@@ -743,11 +791,15 @@ c2!hungry
 * heavenly-paperwork
 : They sign the peace at midnight. The Demon Lord cries first. The queen pretends that she did not see it, and then she does not pretend.
 * no-war-for-a-thousand-years
-` },
+`,
+  },
 };
 
 G.ARCS.season3 = {
-  goddess: { trope: 'goddess-who-is-the-true-enemy', name: 'The Woman at the Desk', text: `
+  goddess: {
+    trope: 'goddess-who-is-the-true-enemy',
+    name: 'The Woman at the Desk',
+    text: `
 == 1 | The Last Season Begins on a Staircase | The final season. Everybody has new outfits.
 @ town:elf
 + s = spirit "The Oldest Spirit" @ square d
@@ -816,8 +868,12 @@ g: I can put you back, you know. That night. That street. You would look both wa
 : She sits down on the edge of the dais. Without the light she is only tired. "I started out trying to help," she says.
 * god-is-defeated
 ! ending
-` },
-  truck: { trope: 'truck-that-hits-you-on-purpose', name: 'It Was Always the Truck', text: `
+`,
+  },
+  truck: {
+    trope: 'truck-that-hits-you-on-purpose',
+    name: 'It Was Always the Truck',
+    text: `
 == 1 | Headlights in the Meadow | The final season. There are tyre marks in the wheat.
 @ town:village | night
 + k = kid "Village Kid" @ square d
@@ -886,8 +942,12 @@ c1!worry
 : It was never hunting anybody. Somebody prayed for a way out, once, and it has been answering ever since, the only way it knew how.
 * the-voice-in-the-dark
 ! ending
-` },
-  cancelled: { trope: 'the-author', name: 'The Final Cour', text: `
+`,
+  },
+  cancelled: {
+    trope: 'the-author',
+    name: 'The Final Cour',
+    text: `
 == 1 | The Background Has Stopped Moving | The final season. Something is wrong with the sky.
 @ town:{t1}
 + v = villager "Villager A" @ square d
@@ -958,5 +1018,6 @@ c2!shock
 : The eye closes. The graph, for no reason that anybody can explain, goes up.
 * announced-second-season
 ! ending
-` },
+`,
+  },
 };
