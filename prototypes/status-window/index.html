@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Status Window</title>
+<meta name="claude:search" content="Status Window is a self-playing text RPG on a glowing monochrome terminal with moving ASCII art. A hero dies, wakes up in another world and lives ten chapters by themselves. Each level up rolls a random isekai trope that changes their body, skill, home, party and ending. The player can refuse three tropes per life, change speed and collect lives that turn out to match a real isekai story. An idle game, zero-player RPG or roguelike life simulator.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=block">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Status Window</h1>
+  <div class="group" role="group" aria-label="Speed">
+    <button id="pause" aria-pressed="false">Pause</button>
+    <button data-speed="1">1x</button><button data-speed="4">4x</button><button data-speed="16">16x</button>
+  </div>
+  <div class="group" role="group" aria-label="How strongly the world leans towards known stories" id="fates"></div>
+  <div class="group">
+    <button id="open-records">Records <span id="found"></span></button>
+    <button id="tint">Colour</button>
+  </div>
+</header>
+
+<main>
+  <section class="stage" aria-label="Picture of the hero's life">
+    <canvas id="glow" aria-hidden="true"></canvas>
+    <canvas id="art" role="img" aria-label="ASCII art of the hero"></canvas>
+    <p id="caption"></p>
+    <div id="reel" hidden>
+      <p class="reel-slot"><span id="reel-slot"></span><span id="reel-odds"></span></p>
+      <p class="reel-side" id="reel-up" aria-hidden="true"></p>
+      <p class="reel-name" id="reel-name" aria-live="polite"></p>
+      <p class="reel-side" id="reel-down" aria-hidden="true"></p>
+      <p id="reel-text"></p>
+      <div class="reel-buttons"><button id="accept">Accept</button><button id="refuse">Refuse</button></div>
+    </div>
+  </section>
+
+  <section class="panel log" aria-label="Log">
+    <h2>Log</h2>
+    <ol id="log" tabindex="0"></ol>
+  </section>
+
+  <div class="side">
+  <section class="panel status" aria-label="Status">
+    <h2>Status</h2>
+    <dl class="who" id="who"></dl>
+    <div id="bars"></div>
+    <dl class="stats" id="stats"></dl>
+  </section>
+
+  <section class="panel life" aria-label="Life so far">
+    <h2>Life so far</h2>
+    <ol id="slots"></ol>
+  </section>
+
+  <section class="panel stirring" aria-label="Stories this life resembles">
+    <h2>Records stirring</h2>
+    <ul id="stirring"></ul>
+  </section>
+  </div>
+</main>
+
+<dialog id="end" aria-labelledby="end-title">
+  <pre id="end-art" aria-hidden="true"></pre>
+  <p id="end-verdict"></p>
+  <h2 id="end-title"></h2>
+  <p id="end-text"></p>
+  <dl class="stats" id="end-facts"></dl>
+  <div class="row"><button id="again">Reincarnate</button><button id="stay">Stay here</button></div>
+</dialog>
+
+<dialog id="records" aria-labelledby="records-title">
+  <div class="row head"><h2 id="records-title">Records</h2><button id="close-records">Close</button></div>
+  <p>Some lives have been written before. When all ten chapters of a life match a real isekai, its record opens. Names fill in as you get closer.</p>
+  <ol id="record-list"></ol>
+  <h3>Past lives</h3>
+  <ol id="lives"></ol>
+</dialog>
+
+<script type="module" src="js/ui.js"></script>
+</body>
+</html>
