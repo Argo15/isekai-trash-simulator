@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fold a World</title>
+<meta name="claude:search" content="A tile-laying board game in a paper diorama. You draw random isekai story tropes as pop-up tiles, build a stepped world on a pink cutting mat and walk a hero up through it, from the crossing to the ending. If the six chapters line up, the walk turns out to be the plot of a real isekai series. A cosy papercraft puzzle, a bit like Dorfromantik or Carcassonne.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="title">
+<canvas id="stage" tabindex="0" aria-label="The world. Use 1, 2 and 3 to choose a tile, the arrow keys to move over the board, and Enter to lay a tile or walk."></canvas>
+
+<section id="cover">
+  <h1>Fold a World</h1>
+  <p>Draw isekai tropes, fold them into land, and walk a hero through whatever plot you end up with. Once in a while it is one that already exists.</p>
+  <div class="row"><button id="carry" hidden>Back to your world</button><button id="play" class="main">Build a world</button><button id="watch">Watch fate build one</button></div>
+  <button id="coverShelf" class="link"></button>
+</section>
+
+<header class="ingame">
+  <button id="home" class="name" aria-label="Fold a World, back to the cover">Fold a World</button>
+  <ol id="steps" aria-label="Chapters"></ol>
+</header>
+<aside id="echoes" class="ingame" aria-live="polite"></aside>
+
+<section id="dock" class="ingame">
+  <p id="hint" role="status"></p>
+  <div id="hand"></div>
+  <div id="tools">
+    <span id="left"></span>
+    <button id="redraw">New hand</button><button id="undo">Undo</button><button id="turn">Turn the mat</button><button id="rules">Rules</button>
+  </div>
+</section>
+
+<dialog id="book" aria-labelledby="bookTitle"></dialog>
+<dialog id="shelf" aria-labelledby="shelfTitle"></dialog>
+<dialog id="help" aria-labelledby="helpTitle">
+  <h2 id="helpTitle">How to fold a world</h2>
+  <ul>
+    <li><b>Lay a tile.</b> Choose one of your three tropes and put it on a white square around the hero. You have 20 tiles.</li>
+    <li><b>Walk.</b> Each tile is as tall as its chapter: crossing, hero, gift, company, trouble, ending. The hero can step onto level ground or one step up, never down, and never back.</li>
+    <li><b>Paste over.</b> If a tile is no use to you, lay a new one on top of it.</li>
+    <li><b>Finish.</b> Reach an ending tile and your walk becomes a book. Run out of tiles first and the series goes on hiatus.</li>
+  </ul>
+  <p>The names on a tile are real series that trope helps to tell. If all six chapters of your walk point to the same series, you have rebuilt it, and it goes on your shelf.</p>
+  <h3>What's in the box</h3>
+  <div class="pick" role="radiogroup" aria-label="What's in the box">
+    <label><input type="radio" name="box" value="mixed" id="boxMixed" checked><span><b>Mixed box</b> Scraps of three real stories are hidden among everything else. Which three changes every time.</span></label>
+    <label><input type="radio" name="box" value="loose" id="boxLoose"><span><b>Loose paper</b> Every tile comes evenly from the whole book of tropes. A real story is possible, and very unlikely.</span></label>
+  </div>
+  <p class="small">A new choice starts with your next world.</p>
+  <button class="main" data-close>Got it</button>
+</dialog>
+
+<script src="vendor/three-0.160.1.min.js"></script>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="models.js"></script>
+<script src="scene.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

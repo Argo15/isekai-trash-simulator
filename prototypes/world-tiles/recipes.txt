@@ -1,0 +1,188 @@
+# The real stories a world can turn out to be.
+# == series key from data/works.txt
+# chapter | tropes that tell that chapter (any one will do) | what happens in the real story
+# Chapters: 1 crossing, 2 hero, 3 gift, 4 company, 5 trouble, 6 ending
+
+== konosuba
+1 | tractor-mistaken-for-a-truck, useless-goddess, took-the-goddess-as-the-gift, white-void-with-a-desk | Kazuma dies of shock in front of a slow tractor and takes the goddess Aqua along as his one gift.
+2 | shut-in-gamer, petty-and-proud-of-it, truly-weak-and-staying-that-way | A petty shut-in gamer starts with the weakest class in the guild.
+3 | explosion-magic-specialist, embarrassing-chant, absurd-luck-stat, guild-debts | He has high luck and little else. His wizard knows one spell, Explosion, once a day.
+4 | masochist-crusader, party-debtor, starter-town, haunted-mansion-going-cheap | A crusader who enjoys being hit makes four, and they settle in a cheap haunted mansion near the starter town.
+5 | giant-toads, flying-cabbages, dullahan, mechanical-destroyer-fortress | Giant toads, flying cabbages, a headless knight and a runaway fortress.
+6 | everyone-is-at-the-table, victory-by-loophole, chooses-to-stay | The Devil King's generals fall to luck and dirty tricks, and the four keep going home to the same house.
+
+== rezero
+1 | so-this-is-an-isekai, tracksuit-and-a-convenience-store-bag | Subaru leaves a convenience store and is suddenly standing in another world with his shopping.
+2 | crybaby-who-gets-up-anyway, truly-weak-and-staying-that-way, jersey-tracksuit-as-legendary-gear | He is weak, he cries, and he gets up again.
+3 | return-by-death, spirit-contract | When he dies he wakes at an earlier point, and only he remembers.
+4 | half-elf-treated-badly, the-one-who-fell-first, talking-cat-with-a-contract, great-spirit-librarian, curse-on-speaking-the-truth | He follows Emilia, a half-elf people fear, and meets Rem, Puck and Beatrice in the mansion.
+5 | archbishop-of-madness, white-whale-of-the-fog, witch-who-likes-you-too-much, mental-breakdown, the-loop | The Witch's Cult, the White Whale and the same terrible days again and again.
+6 | everyone-lends-their-power, sets-out-again, everyone-is-at-the-table | Each arc closes only when everyone he refused to lose is still alive.
+
+== slime
+1 | stabbed-by-a-stranger, the-voice-in-the-dark | A man is stabbed in the street, and a voice in the dark starts granting his last thoughts as skills.
+2 | slime, exhausted-office-worker, eating-enemies-to-learn-skills, finally-gets-a-human-form | The thirty-seven-year-old office worker wakes up as a slime.
+3 | devour, name-giving-grants-power, mass-sacrifice-evolution, awakening-at-the-edge-of-death | He eats things to learn them, and gives names that turn monsters into something greater.
+4 | goblin-platoon, oni, city-built-by-the-hero, accidentally-founding-a-nation, crystal-cave, ai-or-spirit-adviser | A goblin village becomes a town, and the town becomes a nation of monsters.
+5 | storm-dragon-in-a-cave, orc-king, demon-lord-council, founding-a-village, a-companion-dies-and-comes-back | A sealed storm dragon, an orc disaster, a massacre undone and a seat among the demon lords.
+6 | becomes-the-king, everyone-is-at-the-table | Rimuru rules as a demon lord whose people mostly want the next festival.
+
+== overlord
+1 | the-servers-never-shut-down, woke-up-as-my-main | Momonga stays logged in for the last minute of a dying game, and the minute does not end.
+2 | skeleton, strongest-from-the-first-page, secretly-terrified, emotions-flattened-by-the-new-body, skull-for-a-head | He is now his character, an undead overlord, and privately has no idea what to do.
+3 | forbidden-necromancy, necromancer-with-manners, secret-s-rank-identity, skipping-three-ranks-at-once | A master of death magic, who also poses as a famous adventurer called Momon.
+4 | great-tomb-as-a-headquarters, fanatic-subordinates, yes-man-strategist, lizardmen-of-the-marsh, skeleton-labour-force | The guardians of the Great Tomb of Nazarick treat every offhand word as a master plan.
+5 | destroying-the-entire-battlefield, lone-figure-against-an-army | On the Katze Plains one spell ends a battle and most of an army.
+6 | becomes-the-king, becomes-a-legend | He is crowned the Sorcerer King, more or less by misunderstanding.
+
+== shield
+1 | hero-summoning-ritual, mass-summoning-of-four-heroes | Four heroes with four weapons are summoned to stop the Waves.
+2 | the-shield-nobody-wanted, hates-everyone-equally, cold-after-betrayal | Naofumi gets the shield, and within days he trusts nobody.
+3 | rage-series-armour, weakest-hero-weapon, shield-bash-main-damage, legendary-weapon-stuck-to-your-arm | He cannot use any other weapon, so his shield learns to be angry.
+4 | kid-who-grows-up-too-quickly, giant-ride-on-bird, weapon-shop-uncle, queen-who-actually-runs-it, beast-people-treated-as-lesser | Raphtalia and Filo stand beside him, and so does the man at the weapon shop.
+5 | framed-for-a-crime, princess-who-lies, trial-by-combat, tortoise-with-a-country-on-its-back | A princess has him branded a criminal. Later a tortoise the size of a country wakes up.
+6 | everyone-is-at-the-table, becomes-a-legend | His name is cleared, and he builds a village for the people who believed him.
+
+== mushoku
+1 | truck-kun, pushed-someone-out-of-the-way, waking-up-as-a-baby, mocked-by-your-guide-god | A man pushes strangers out of a truck's way and wakes up as a baby.
+2 | trauma-driven-shut-in, slow-honest-training | He was a shut-in for years, and swears to live this life properly.
+3 | chantless-casting, draining-mana-until-you-faint, infinite-mana | He practises until he faints and casts without a word.
+4 | blue-haired-tutor, childhood-friend-with-first-claim, demon-continent, royal-magic-academy | Roxy teaches him, Sylphie befriends him, and a disaster drops him on the Demon Continent with Eris.
+5 | actually-married-by-the-middle, losing-for-the-first-time, mental-breakdown | He is beaten by Orsted, falls apart, recovers and marries.
+6 | dies-old-and-is-met, children-who-look-exactly-like-them | Rudeus dies an old man with his family around him.
+
+== sao
+1 | log-out-button-missing, the-headset-is-the-trap, beta-tester-advantage | Ten thousand players find that the log out button is gone.
+2 | all-black-longcoat, protagonist-black-hair, overpowered-and-hiding-it | Kirito, a former beta tester in a black coat, plays alone.
+3 | dual-wielding, hundred-floor-labyrinth, friend-list | He hides a rare skill that lets him fight with two swords.
+4 | floating-steel-castle-of-a-hundred-floors, dying-here-means-dying-there, knight-captain-soft-inside | In Aincrad a death is real. He falls in love with Asuna, second in command of the strongest guild.
+5 | betrayal-from-inside, the-big-lie-comes-out, actually-married-by-the-middle | The leader of that guild turns out to be the man who built the trap.
+6 | mutual-destruction-survived, chooses-to-go-home, goes-home-changed | The two kill each other, the game ends early, and the survivors wake up in hospital beds.
+
+== spider
+1 | classroom-explosion | A blast of magic kills a whole classroom, and everyone is reborn.
+2 | spider, polite-face-screaming-thoughts, evolution-choice-screen | One of them hatches as a small spider with a very loud inner voice.
+3 | stats-page-that-fills-a-page, learning-by-being-hit, falling-to-the-lowest-floor | She survives a huge labyrinth by collecting skills, most of them the hard way.
+4 | volcano-with-a-boss, souls-get-recycled | She crosses a layer of lava, and learns what the world does with souls.
+5 | demon-lord-is-a-small-girl, the-system-itself, the-world-administrator, death-spider-queen | Her giant mother, a small and ancient demon lord, and a System that runs on the dead.
+6 | becomes-a-god | She takes in too much power and becomes a god.
+
+== bakarina
+1 | bump-on-the-head, reborn-in-a-romance-game | Catarina bumps her head and remembers the romance game she used to play.
+2 | villainess-with-a-bad-ending, oblivious-to-love, the-villainess-before-the-fall, sharp-villainess-eyes | She is its villainess, and every route ends in exile or death.
+3 | farmer, absolute-charm | Her earth magic raises a small bump. Her real gifts are farming and making friends.
+4 | adopted-brother-with-feelings, fan-club, royal-magic-academy | Her brother, her fiancé and most of the academy fall for her.
+5 | death-flags, throwing-toy-snakes, council-of-selves-in-her-head, heroine-who-picks-the-villainess, farming-as-an-exile-plan, graduation-ceremony | She holds meetings in her own head, carves toy snakes and waits for doom at graduation.
+6 | everyone-is-at-the-table | Doom never comes. She gets the friendship ending without noticing the others.
+
+== bookworm
+1 | crushed-by-a-bookshelf, fever-that-brings-the-memories-back | A woman who loves books dies under them and wakes as Myne, a feverish five-year-old.
+2 | book-fanatic, librarian-who-never-started-the-job, commoner-with-a-nobles-mana | She was about to become a librarian. Here, books belong to nobles.
+3 | mana-poisoning, librarian-or-scribe | The fever is mana, and it is slowly killing her.
+4 | paper-and-printing, commoners-cannot-use-magic, soap-and-shampoo, merchant-who-bets-on-the-hero | She invents shampoo, then paper, then printing, with a merchant who sees the money in it.
+5 | corrupt-church, learning-to-read | She joins the temple for its library and makes an enemy of the man who runs it.
+6 | becomes-the-king, everyone-is-at-the-table | She ends up ruling a duchy, with a city planned around its library.
+
+== sword
+1 | truck-kun | A man is killed by a car and wakes up standing in a pedestal.
+2 | sword, weapon-dotes-on-its-wielder | He is a sword now, and a proud parent at heart.
+3 | sword-that-is-a-person, skill-theft | He takes skills from the monsters he cuts and shares them.
+4 | cat-folk, talking-weapon, beast-people-treated-as-lesser, adopted-daughter, curry | Fran, a girl of the Black Cat tribe, picks him up, calls him Teacher and loves his curry.
+5 | sold-off, slave-merchant-with-a-top-hat, stampede, tournament-arc | She escapes slave traders, faces a goblin stampede and enters a tournament.
+6 | sets-out-again | They travel on, looking for the evolution her tribe has lost.
+
+== tanya
+1 | train-platform-push, waking-up-as-a-baby | A manager is pushed in front of a train by a man he fired.
+2 | devout-atheist, grown-man-reborn-as-a-girl, child-in-an-officers-uniform, veteran-mind-in-a-childs-body, tanya-grin | He refuses to believe in God, even while talking to one, and is reborn as an orphan girl.
+3 | flying-artillery-mage, magic-circles-in-layers | Tanya becomes an aerial mage, and one of the best alive.
+4 | fanatic-subordinates, snowfield-of-the-north, kingdom-empire-holy-state | Her fame starts in the snow at Norden, and her battalion is far too keen.
+5 | being-x, war-between-neighbours, modern-tactics-meet-cavalry | Being X keeps meddling while the Empire fights all of its neighbours.
+6 | sets-out-again | She asks for a safe desk job and is sent back to the front.
+
+== arifureta
+1 | glowing-circle-under-the-classroom | A magic circle opens under a classroom and takes the whole class.
+2 | bullied-kid, cold-after-betrayal, white-hair-from-trauma | Hajime is the bullied one. After the abyss his hair is white and his mercy is gone.
+3 | synergist-or-alchemist, stat-gain-from-eating-monster-meat, falling-to-the-lowest-floor, magic-gun, magic-pistols, limit-break | He has a craftsman's class. He eats monsters and builds guns.
+4 | vampire-girl-from-a-sealed-coffin, rabbit-that-kicks-like-artillery, rabbit-folk, bottomless-ravine | He frees Yue, a sealed vampire, and gains Shea, a rabbit girl with a hammer.
+5 | pushed-into-the-abyss, classmate-drunk-on-power, bored-god, whole-class-sees-what-you-became | A classmate's spell knocked him into the abyss, and a god is playing with everyone.
+6 | god-is-defeated, brings-someone-back | He kills the god and takes everyone he loves home to Japan.
+
+== ngnl
+1 | falling-from-the-sky, mysterious-message-with-a-yes-button | Two gamers answer a message, say yes, and fall out of the sky.
+2 | sibling-gaming-duo, shut-in-gamer, smug-tactician | Sora and Shiro are shut-ins who together never lose.
+3 | fight-decided-by-a-game | Every dispute in this world is settled by a game.
+4 | land-of-eternal-game-laws, humans-rarest-and-weakest, princess-who-is-a-gamer-at-heart, winged-folk | Humans rank last of sixteen races. The siblings meet a princess who cannot bluff.
+5 | coronation, villains-own-trap | They beat a cheat at chess and are crowned joint rulers of the last human kingdom.
+6 | becomes-the-king, victory-by-loophole | They set out to win over every race and challenge the god of games.
+
+== campfire
+1 | collateral-summoning | Mukohda is swept up in a summoning meant for three heroes.
+2 | exhausted-office-worker, foodie-above-all, the-unmarked-nobody | He is an ordinary salaryman, so he leaves the castle before anyone gets ideas.
+3 | online-shopping, cook, item-box | His odd skill is a Japanese online supermarket.
+4 | fenrir-who-works-for-meals, slime-that-cleans-the-plates, karaage, travelling-with-no-destination | A legendary wolf smells dinner and signs a contract. A slime named Sui follows.
+5 | fenrir, wyvern, the-god-drops-in-for-dinner | The wolf brings back terrifying monsters to cook, and goddesses begin asking for sweets.
+6 | sets-out-again | There is no demon lord to beat, only the next town and the next meal.
+
+== spirited
+1 | tunnel-that-was-not-there-yesterday | Chihiro follows her parents through a tunnel to an empty town.
+2 | crybaby-who-gets-up-anyway, the-unmarked-nobody | She is a frightened ten-year-old with no powers at all.
+3 | janitor | She has to ask for work, and is set to scrubbing tubs.
+4 | bathhouse-of-the-gods, dragon-in-human-form | The job is in a bathhouse for spirits. Haku, the boy who helps her, is also a dragon.
+5 | name-erased-from-the-records, first-honest-wages | The witch Yubaba takes her name, and forgetting it would mean never leaving.
+6 | dream-with-a-souvenir | She walks back through the tunnel, with a hair tie her friends made.
+
+== narnia
+1 | back-of-the-wardrobe | Lucy hides in a wardrobe and finds snow at the back of it.
+2 | the-king-nobody-expected, the-queen-chosen-by-a-beast | Two brothers and two sisters turn out to be the rulers in a prophecy.
+3 | healing-potion, elixir-saved-to-the-end | Lucy is given a cordial that heals any wound.
+4 | seasons-ruled-by-spirits, snowfield-of-the-north | The White Witch has made it winter for a hundred years.
+5 | betrayal-from-inside, a-companion-dies-and-comes-back, coronation, time-ran-differently | Edmund betrays the others, and Aslan dies in his place and returns.
+6 | home-but-nobody-aged, the-door-only-opens-for-children | They reign for years, step out of the wardrobe, and no time has passed.
+
+== oz
+1 | tornado-airlift | A cyclone lifts Dorothy's house out of Kansas.
+2 | maxed-by-accident, too-nice-for-this-world | The house lands on a witch, so she is a hero before she opens the door.
+3 | boots-of-speed | She is given the witch's magic shoes.
+4 | household-of-misfits, great-plains-with-one-road | Down one road with a scarecrow, a tin woodman and a cowardly lion.
+5 | the-legend-was-a-lie, the-big-lie-comes-out, kidnapping | The great wizard is an ordinary man behind a screen.
+6 | chooses-to-go-home, it-was-a-dream | The shoes could always have taken her home. In the film, she wakes up in bed.
+
+== alice
+1 | rabbit-hole | Alice follows a white rabbit down a hole.
+2 | believes-everything-is-a-dream | She is a sensible child in a place with no sense.
+3 | transformation-medicine | One bottle makes her small and one cake makes her enormous.
+4 | playing-cards, weird-local-delicacy | Cake that says EAT ME, a cat that fades to a grin, and a royal court made of playing cards.
+5 | shrunk-to-doll-size, tea-party-ambush, crooked-judge | A mad tea party, then a trial with the sentence before the verdict.
+6 | it-was-a-dream | She wakes on the river bank beside her sister.
+
+== farming
+1 | long-illness | Hiraku dies after years in a hospital bed.
+2 | turned-young-again | A god gives him a young and healthy body.
+3 | perfect-farming-tool, farmer | He asks for one thing: a tool that makes him good at farming.
+4 | wolf-pack-at-the-door, spider-who-weaves-clothes, bee-hive-partnership, the-forest-nobody-returns-from, farming-with-a-divine-tool | Wolves, a weaving spider and bees move in, deep in a deadly forest.
+5 | founding-a-village, growing-vegetables-from-home, wives-hold-a-council | Vampires, angels and elves arrive, and the farm becomes a village.
+6 | children-who-look-exactly-like-them, everyone-is-at-the-table | The village grows, his children grow, and the harvest is good.
+
+== slimes300
+1 | death-by-overwork | Azusa dies at her desk and asks for a long, quiet life.
+2 | maxed-by-accident, exhausted-office-worker | She kills a few slimes a day for three hundred years and hits the maximum level.
+3 | eternal-youth, monsters-give-experience | She does not age, and small sums add up.
+4 | cottage-at-the-edge-of-the-woods, vow-never-to-overwork-again, household-of-misfits, dragon-in-human-form | Her highland cottage fills up with a dragon, an elf and two slime spirits.
+5 | blue-slime, dragon-lords-by-colour | Word gets out, challengers arrive, and red and blue dragons bring their feud.
+6 | everyone-is-at-the-table | The quiet life becomes a loud family, and she likes it better.
+
+== inuyasha
+1 | the-well-at-the-family-shrine | Kagome is pulled into the old well at her family's shrine.
+2 | ordinary-high-schooler, school-uniform-with-magic-trim | A schoolgirl walks through the age of civil war in her uniform.
+3 | shattered-jewel-hunt, pieces-of-the-sealed-object | She breaks a sacred jewel, and every shard gives power to whoever finds it.
+4 | dog-and-wolf-folk, japan-like-eastern-country | She travels with a half-demon who has dog ears and a temper.
+5 | love-across-lifetimes, betrayal-from-inside | She is the rebirth of the priestess he loved, whom a trick turned against him.
+6 | chooses-to-stay, commutes-forever | After years of going to and fro, she goes back to stay.
+
+== neverending
+1 | book-that-swallows-its-reader | Bastian hides in an attic with a stolen book, and the book calls to him.
+2 | bullied-kid, book-fanatic | He is a lonely, bullied boy who loves stories.
+3 | name-giving-grants-power, creation-magic | He saves a dying world by giving its empress a new name, and then his wishes come true.
+4 | memory-of-home-fades | Each wish costs him a memory of home.
+5 | corrupted-by-power | He tries to make himself emperor and turns on his friend.
+6 | goes-home-changed, reads-their-own-story-in-a-book | He finds the way back to his father, and can love him again.
