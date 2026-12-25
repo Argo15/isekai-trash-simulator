@@ -10,7 +10,7 @@
 
   // ---------- title screen ----------
   Flow.title = async () => {
-    G.S = null; G.quit = false; UI.hud(false); UI.hush(); $('#toasts').replaceChildren(); const save = G.save, biome = R().pick(['blossom', 'meadow', 'forest', 'snow']), map = G.maps.field(biome, R().int(1, 9999), { len: 54, pockets: 3, mood: biome === 'snow' ? 'snow' : 'dusk' }); W.make(map); W.show(map); W.blur = 1; Play.stage.map = map; const at = map.spots.path(0.5); Object.assign(W.cam, { dist: 21, pitch: 0.46, yaw: 0, fov: 26, range: 4.2 }); W.look(at.x, at.z); W.u().fadeColor.value.set(0); W.u().fade.value = 0; W.u().sepia.value = 0; G.Au.play('title');
+    G.S = null; G.quit = false; UI.hud(false); UI.hush(); $('#toasts').replaceChildren(); const save = G.save, biome = R().pick(['blossom', 'meadow', 'forest', 'snow']), map = G.maps.field(biome, R().int(1, 9999), { len: 54, pockets: 3, mood: { blossom: 'day', meadow: 'morning', forest: 'day', snow: 'snow' }[biome] }); W.make(map); W.show(map); W.blur = 1; Play.stage.map = map; const at = map.spots.path(0.5); Object.assign(W.cam, { dist: 21, pitch: 0.46, yaw: 0, fov: 26, range: 4.2 }); W.look(at.x, at.z); W.u().fadeColor.value.set(0); W.u().fade.value = 0; W.u().sepia.value = 0; G.Au.play('title');
     const ids = R().shuffle(Object.keys(D.CREW).filter((c) => D.CREW[c].look)).slice(0, 3), life = R().pick(Object.keys(D.LIFE)), walkers = [W.person(G.heroLook(life, { hair: R().int(0, 11), color: R().int(0, 9), eyes: R().int(0, 5), skin: R().int(0, 3) }), at.x, at.z, 'r'), ...ids.map((id, i) => W.person(G.crewLook(id, 3), at.x - 1.3 * (i + 1), at.z + (i % 2 ? 0.3 : -0.2), 'r', { s: D.CREW[id].s || 1 }))]; let t = 0;
     G.frame = (dt) => { t += dt; const span = 34, x0 = 9; walkers.forEach((a, i) => { const x = x0 + ((t * 1.5 + 12 - i * 1.3) % span); a.walk = true; a.dir = 'r'; a.x = x; a.z = map.spots.path((x - 9) / (54 - 22 - 9)).z; }); const h = walkers[0]; if (h.x < W.cam.x - 6) W.look(h.x + 2, h.z - 0.5); W.want = { x: h.x + 1.6, z: h.z - 0.8, y: 0 }; };
     while (true) {
@@ -58,7 +58,7 @@
       if (s.pending) { const r = await Flow.seasonEnd(s); if (r !== 'next') return Flow.title(); continue; }
       const eps = G.arcEpisodes(s.season, s.arcs[s.season - 1]), e = eps[s.ep - 1];
       if (!s.at) {
-        s.epSeen = []; s.from = s.rating; s.rating = Math.max(0, s.rating - (s.season === 1 && s.ep === 1 ? 0 : 11)); s.from2 = s.rating; const lv = G.savvy(G.save); s.twist = lv >= 4 ? 2 : lv >= 1 ? 1 : 0; G.casting(s); G.rest(s);
+        s.epSeen = []; s.from = s.rating; s.rating = Math.max(0, s.rating - (s.season === 1 && s.ep === 1 ? 0 : 13)); s.from2 = s.rating; const lv = G.savvy(G.save); s.twist = lv >= 4 ? 2 : lv >= 1 ? 1 : 0; G.casting(s); G.rest(s);
         if ((s.season === 1 && s.ep === 2) || (s.season > 1 && s.ep === 1)) await Flow.opening(s); G.Au.sfx('page'); if (s.season === 1 && s.ep === 1) await UI.card(`<div class="logo"><small>A new story</small><h1>${esc(s.title)}</h1></div>`, { cls: 'black', secs: 7, read: 5 });
         await UI.card(`<div class="eptitle"><small>Season ${s.season}, episode ${s.ep}</small><h1>${esc(G.fill(s, e.title))}</h1>${s.season === 1 && s.ep === 1 ? '' : `<p>${esc(s.title)}</p>`}</div>`, { cls: 'black', secs: 4, read: 3 });
       } else { UI.hud(); await Play.restore(); }

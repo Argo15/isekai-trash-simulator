@@ -128,15 +128,15 @@
     day: { sun: 0xfff0d4, si: 3.1, dir: [-9, 15, 9], sky: 0xc4dcff, gnd: 0x9a8a70, hi: 1.55, fog: 0xc4dcec, near: 25, far: 54, bloom: 0.85, tint: [1.02, 1, 0.97], sh: [0.004, 0.006, 0.016], rays: 0xfff4d0 },
     morning: { sun: 0xffe4b8, si: 2.9, dir: [-14, 11, 7], sky: 0xd0d8ff, gnd: 0x9a8068, hi: 1.4, fog: 0xe8dcd0, near: 22, far: 50, bloom: 1, tint: [1.04, 1, 0.94], sh: [0.008, 0.006, 0.018], rays: 0xffe8b0 },
     dusk: { sun: 0xff9850, si: 3.2, dir: [-16, 8, 5], sky: 0x9c90d0, gnd: 0x7a5058, hi: 1.15, fog: 0xe89c78, near: 20, far: 48, bloom: 1.15, tint: [1.08, 0.97, 0.92], sh: [0.02, 0.006, 0.03], rays: 0xffb070 },
-    night: { sun: 0x88a8ff, si: 1.05, dir: [8, 15, 7], sky: 0x5468b0, gnd: 0x2c2848, hi: 1.0, fog: 0x16204a, near: 16, far: 42, bloom: 1.35, tint: [0.95, 1, 1.1], sh: [0.002, 0.006, 0.03], lamps: 1 },
-    cave: { sun: 0x90a0e0, si: 0.55, dir: [-4, 15, 6], sky: 0x6878b0, gnd: 0x3a2c40, hi: 0.95, fog: 0x100e22, near: 14, far: 36, bloom: 1.4, tint: [0.98, 1, 1.06], sh: [0.004, 0.004, 0.02], lamps: 1 },
+    night: { sun: 0x98b4ff, si: 1.3, dir: [8, 15, 7], sky: 0x647cc8, gnd: 0x343050, hi: 1.15, fog: 0x16204a, near: 16, far: 42, bloom: 1.35, tint: [0.95, 1, 1.1], sh: [0.002, 0.006, 0.03], lamps: 1 },
+    cave: { sun: 0xa0b0f0, si: 0.8, dir: [-4, 15, 6], sky: 0x7c8cc8, gnd: 0x4a3c54, hi: 1.25, fog: 0x100e22, near: 14, far: 36, bloom: 1.4, tint: [0.98, 1, 1.06], sh: [0.004, 0.004, 0.02], lamps: 1 },
     hall: { sun: 0xffe8c0, si: 1.9, dir: [-10, 14, 8], sky: 0xb0b0d8, gnd: 0x6c5048, hi: 1.05, fog: 0x2c2438, near: 22, far: 46, bloom: 1.1, tint: [1.04, 1, 0.96], sh: [0.008, 0.004, 0.014], lamps: 1, rays: 0xffe8b0 },
     inn: { sun: 0xffc890, si: 0.9, dir: [-6, 14, 8], sky: 0x907890, gnd: 0x6a4838, hi: 1.05, fog: 0x1c1218, near: 18, far: 40, bloom: 1.25, tint: [1.08, 0.99, 0.9], sh: [0.012, 0.004, 0.008], lamps: 1 },
-    demon: { sun: 0xff8068, si: 1.7, dir: [-8, 13, 5], sky: 0x7858a0, gnd: 0x501828, hi: 0.95, fog: 0x2a0e22, near: 16, far: 42, bloom: 1.45, tint: [1.08, 0.95, 1], sh: [0.02, 0.002, 0.02], lamps: 1 },
+    demon: { sun: 0xffa488, si: 1.9, dir: [-8, 13, 5], sky: 0x8870b0, gnd: 0x4c2c40, hi: 1.25, fog: 0x2a0e22, near: 16, far: 42, bloom: 1.45, tint: [1.08, 0.95, 1], sh: [0.02, 0.002, 0.02], lamps: 1 },
     snow: { sun: 0xf4f4ff, si: 2.5, dir: [-8, 14, 9], sky: 0xc8dcff, gnd: 0xa0b0d0, hi: 1.5, fog: 0xdce8f6, near: 18, far: 44, bloom: 0.75, tint: [0.97, 1, 1.05], sh: [0.004, 0.008, 0.024] },
     void: { sun: 0xffffff, si: 2.0, dir: [-5, 14, 9], sky: 0xc8c8f0, gnd: 0xa090d0, hi: 1.25, fog: 0xc8c4ee, near: 24, far: 56, bloom: 0.8, tint: [1, 0.99, 1.04], sh: [0.01, 0.008, 0.03] },
     tokyo: { sun: 0x8098e0, si: 0.8, dir: [6, 15, 8], sky: 0x5a6cb0, gnd: 0x342c50, hi: 1.05, fog: 0x1a1c3c, near: 18, far: 46, bloom: 1.5, tint: [0.98, 0.98, 1.1], sh: [0.006, 0.004, 0.03], lamps: 1 },
-    haze: { sun: 0xffd890, si: 3.2, dir: [-10, 13, 7], sky: 0xf0d8b0, gnd: 0xb08458, hi: 1.4, fog: 0xf0d4a0, near: 20, far: 48, bloom: 0.95, tint: [1.06, 1, 0.9], sh: [0.014, 0.006, 0.004] },
+    haze: { sun: 0xffe2b0, si: 2.9, dir: [-10, 13, 7], sky: 0xe8dcd0, gnd: 0xb09070, hi: 1.35, fog: 0xf0dcb8, near: 20, far: 48, bloom: 0.95, tint: [1.03, 1, 0.95], sh: [0.014, 0.008, 0.012] },
     storm: { sun: 0xa0b0d0, si: 1.4, dir: [-6, 15, 8], sky: 0x8090b0, gnd: 0x504858, hi: 1.1, fog: 0x5c6884, near: 16, far: 42, bloom: 1, tint: [0.96, 1, 1.06], sh: [0.004, 0.006, 0.02], lamps: 1 },
   });
   W.mood = (name) => {
@@ -207,7 +207,7 @@
           float w = n(q * vec2(1.3, 3.2) + vec2(t * .5, t * .22)) * .6 + n(q * vec2(2.8, 6.) - vec2(t * .4, t * .1)) * .4;
           vec3 k = mix(a, b, smoothstep(.3, .7, w)); if (w > .66) k = mix(k, c, .4);
           float sp = step(.988, h(floor(q * 12.) + floor(t * 2.))); k += c * sp * .9 * step(.5, w);
-          float f = s + n(q * 4. + t) * .3 - .15; if (f > .93) k = mix(k, c, .75); else if (f > .82) k = mix(k, b, .6);
+          float f = s + n(q * 4. + t) * .3 - .15; if (f > 1.02) k = mix(k, c, .6); else if (f > .9) k = mix(k, b, .6);
           gl_FragColor = vec4(mix(k * lum, fc, smoothstep(24., 52., d)), 1.); }`,
     });
   });
@@ -216,13 +216,14 @@
   const KINDS = (W.KINDS = {
     oak: { sway: 0.1, block: 0.5 }, pine: { sway: 0.05, block: 0.5 }, dead: { block: 0.4 }, palm: { sway: 0.12, block: 0.4 }, shroom: { block: 0.6, glow: 0.12 }, bush: { sway: 0.05, block: 0.4 }, rock: { block: 0.5 }, crystal: { glow: 0.85, block: 0.4 },
     lamp: { glow: 0.12, block: 0.3 }, streetlamp: { glow: 0.12, block: 0.3 }, torch: { glow: 0.9 }, sign: { block: 0.3 }, barrel: { block: 0.4 }, crate: { block: 0.45 }, chest: {}, chestOpen: {}, tent: { block: 1 }, grave: { block: 0.35 }, banner: {}, statue: { block: 0.7 }, stall: { block: 1.3 }, well: { block: 0.9 },
-    bookshelf: { block: 0.9 }, throne: { block: 0.8 }, vending: { block: 0.6, glow: 0.5 }, tuft: { sway: 0.07, flat: 1 }, flower: { sway: 0.05, flat: 1 }, reed: { sway: 0.08, flat: 1 }, pebble: { flat: 1 }, bone: { flat: 1 }, table: { block: 0.9 }, desk: { block: 0.6 }, column: { block: 0.6 }, plant: { block: 0.4 }, bed: { block: 0.9 }, fence: { block: 0.5 }, pole: { block: 0.3 }, gate: {},
+    bookshelf: { block: 0.9 }, throne: { block: 0.8 }, vending: { block: 0.6, glow: 0.5 }, tuft: { sway: 0.07, flat: 1 }, flower: { sway: 0.05, flat: 1 }, reed: { sway: 0.08, flat: 1 }, pebble: { flat: 1 }, bone: { flat: 1 }, table: { block: 0.9 }, desk: { block: 0.6 }, column: { block: 0.6 }, plant: { block: 0.4 }, fire: { glow: 0.95, frames: 3, block: 0.5 }, bed: { block: 0.9 }, fence: { block: 0.5 }, pole: { block: 0.3 }, gate: {},
   });
+  const key0 = (p) => p.k + (p.a || []).join();
   function billboards(m, group) {
     const bins = new Map();
     for (const p of m.props) {
       const k = KINDS[p.k]; if (!k) continue;
-      const key = p.k + (p.a || []).join();
+      const key = key0(p);
       if (!bins.has(key)) bins.set(key, { kind: k, list: [], mat: spriteMat(key, () => G.ART[p.k](...(p.a || [])), k) });
       bins.get(key).list.push(p);
     }
@@ -233,7 +234,7 @@
         const s = p.s || 1; M.compose(new V3(p.x, (p.y ?? W.height(m, p.x, p.z)) - 0.04, p.z), q, new V3((p.flip ? -1 : 1) * sw * s, sh * s * STRETCH, 1));
         im.setMatrixAt(i, M); const v = p.tone ?? 1; im.setColorAt(i, col.setRGB(v, v, v));
       });
-      im.castShadow = !kind.flat; im.receiveShadow = !!kind.flat; im.frustumCulled = false; group.add(im);
+      if (kind.frames) { const mats = Array.from({ length: kind.frames }, (_, i) => spriteMat(key0(list[0]) + '#' + i, () => G.ART[list[0].k](i), kind)); m.live.push({ fn: () => { im.material = mats[Math.floor(performance.now() / 130) % mats.length]; } }); } im.castShadow = !kind.flat; im.receiveShadow = !!kind.flat; im.frustumCulled = false; group.add(im);
     }
   }
 

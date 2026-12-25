@@ -12,28 +12,31 @@
   Play.spawn = (art, x, z, dir) => (art.look ? W.person(art.look, x, z, dir, { s: art.s || 1 }) : W.creature(art.px, x, z, dir, { s: art.s || 1, squash: art.squash, fly: art.fly }));
   const crewSpeaker = (s, id) => { const c = G.crewOf(s, id); return c && { name: c.name, ...Play.face(s, c) }; };
 
-  const STAND = { throne: [12, 11.4, 'u'], dark: [12, 11.4, 'u'], inn: [11, 10.4, 'u'], hall: [12, 11.8, 'u'], library: [10, 11.6, 'u'], cell: [8, 8.8, 'u'], white: [13, 12.2, 'u'], tokyo: [24.5, 15.6, 'r'], classroom: [10, 8.4, 'u'] };
-  const standFor = (map, to) => { const k = STAND[to]; if (k) return { x: k[0], z: k[1], dir: k[2] }; if (to.startsWith('town')) return { x: 21, z: 21.8, dir: 'u' }; const c = map.spots.center; return { x: c.x - 1.9, z: c.z + 0.3, dir: 'r' }; };
-  const GAP = { u: [[-1.15, 0.45], [1.15, 0.45], [0, 1]], r: [[-1.15, -0.6], [-1.25, 0.75], [-2.4, 0.1]], l: [[1.15, -0.6], [1.25, 0.75], [2.4, 0.1]], d: [[-1.15, -0.4], [1.15, -0.4], [0, -0.9]] };
-  Play.party = (x, z, dir) => { // puts everyone on the current map
+  const STAND = { throne: [12, 10.6, 'u'], dark: [12, 10.6, 'u'], inn: [11.4, 9.6, 'u'], hall: [10.9, 11.4, 'u'], library: [8.9, 11.2, 'u'], cell: [8, 8.8, 'u'], white: [13, 12.2, 'u'], tokyo: [24.5, 15.6, 'r'], classroom: [10, 8.4, 'u'] };
+  const standFor = (map, to) => { const k = STAND[to]; if (k) return { x: k[0], z: k[1], dir: k[2] }; if (to.startsWith('town')) return { x: 20.6, z: 20.9, dir: 'u' }; const c = map.spots.center; return { x: c.x - 1.9, z: c.z + 0.3, dir: 'r' }; };
+  const GAP = { side: [[-1.25, 0.35], [-2.5, 0.05], [-3.6, 0.5]], u: [[-1.3, 0.3], [1.3, 0.3], [-2.55, 0.6]], r: [[-1.15, -0.6], [-1.25, 0.75], [-2.4, 0.1]], l: [[1.15, -0.6], [1.25, 0.75], [2.4, 0.1]], d: [[-1.15, -0.4], [1.15, -0.4], [0, -0.9]] };
+  Play.party = (x, z, dir, gap = GAP[dir]) => { // puts everyone on the current map
     const s = G.S; st.hero?.remove(); st.pals.forEach((p) => p.remove()); if (!s.hero) { st.hero = null; st.pals = []; return; }
-    st.hero = Play.spawn(Play.heroArt(s), x, z, dir); st.pals = s.active.map((id, i) => { const [dx, dz] = GAP[dir][i], a = Play.spawn(Play.art(s, G.crewOf(s, id)), clampFree(x + dx, x, z + dz), clampFreeZ(x + dx, z + dz, z), dir); a.id = id; return a; }); st.trail = [];
+    st.hero = Play.spawn(Play.heroArt(s), x, z, dir); const taken = [[x, z]]; st.pals = s.active.map((id, i) => { const q = roomNear(x, z, gap[i], taken); taken.push(q); const a = Play.spawn(Play.art(s, G.crewOf(s, id)), q[0], q[1], dir); a.id = id; return a; }); st.trail = [];
   };
   const free = (x, z) => !st.map.free || st.map.free(x, z);
-  const clampFree = (x, bx, z) => (free(x, z) ? x : free(bx, z) ? bx : x), clampFreeZ = (x, z, bz) => (free(x, z) ? z : bz);
+  const roomNear = (x, z, [dx, dz], taken) => { // the wanted place, or the closest one with room to stand
+    let best = [x + dx, z + dz], score = 1e9; for (let i = 0; i < 81; i++) { const ox = ((i % 9) - 4) * 0.7, oz = (Math.floor(i / 9) - 4) * 0.5, px = i === 40 ? x + dx : x + ox, pz = i === 40 ? z + dz : z + oz; if (!free(px, pz) || taken.some((t) => Math.hypot(t[0] - px, (t[1] - pz) * 0.8) < 0.85)) continue; const q = Math.hypot(px - x - dx, pz - z - dz); if (q < score) { score = q; best = [px, pz]; } } return best;
+  };
   const spotOf = (map, name) => { const s = map.spots, q = s[name]; if (q) return q; const c = s.square || s.center || s.cross || { x: map.w / 2, z: map.d / 2 }; if (name === 'left') return { x: c.x - 2.8, z: c.z }; if (name === 'right') return { x: c.x + 2.8, z: c.z }; return c; };
 
   // ---------- changing scene ----------
-  const setMap = (map, mood) => { if (st.map && st.map !== map) W.drop(st.map); st.map = map; st.cast = {}; st.hero = null; st.pals = []; st.markers = []; if (mood) map.mood = mood; if (!map.group) W.make(map); W.show(map); W.blur = 1; };
+  const lantern = (map) => { if (!G.MOOD[map.mood]?.lamps || map.lantern) return; map.lantern = { x: 0, y: 2.4, z: 0, c: 0xffdcb0, i: 17, r: 9, glow: 0, flick: 1 }; map.lamps.push(map.lantern); };
+  const setMap = (map, mood) => { if (st.map && st.map !== map) W.drop(st.map); st.map = map; st.cast = {}; st.hero = null; st.pals = []; st.markers = []; if (mood) map.mood = mood; lantern(map); if (!map.group) W.make(map); if (map.lantern) map.live.push({ fn: () => { const h = st.hero; if (h) { map.lantern.x = h.x; map.lantern.z = h.z + 1; } } }); W.show(map); W.blur = 1; };
   Play.place = async (to, mood, o = {}) => {
     const s = G.S; if (!o.cut) await UI.fade(1); UI.hush();
     const map = G.maps.byName(to, G.hash(to + s.seed + s.season * 7 + (o.salt || ''))); if (mood) map.mood = mood; setMap(map); s.stage = { kind: 'place', to, mood }; s.cast = [];
-    const p = standFor(map, to); if (!o.empty) Play.party(p.x, p.z, p.dir); const cz = to.startsWith('town') ? p.z - 1.6 : p.dir === 'u' ? p.z - 1.9 : p.z; W.look(p.dir === 'r' ? p.x + 1.6 : p.x, cz); Object.assign(W.cam, { dist: 19.5, pitch: 0.5, yaw: 0, fov: 26, range: 5 }); st.home = { ...W.cam }; W.cam.dist = 22; W.want = { ...st.home };
+    const p = standFor(map, to); if (!o.empty) Play.party(p.x, p.z, p.dir, /^(hall|library|town)/.test(to) ? GAP.side : undefined); const cz = p.dir === 'u' ? p.z - 0.9 : p.z + 0.4; W.look(p.dir === 'r' ? p.x + 1.6 : to.startsWith('town') ? p.x + 0.7 : p.x, cz); Object.assign(W.cam, { dist: 20.5, pitch: 0.48, yaw: 0, fov: 26, range: 5 }); st.home = { ...W.cam }; W.cam.dist = 23; W.want = { ...st.home };
     G.Au.scene(to, map.mood); if (!o.dark) await UI.fade(0, 0.6);
   };
   Play.enter = (n) => { const s = G.S, p = spotOf(st.map, n.spot); st.cast[n.id]?.remove(); const look = n.look === 'maid' || G.LOOKS[n.look] ? G.look(n.look, s.seed) : null; if (!look) throw new Error('No look called ' + n.look); const a = W.person(look, p.x, p.z, n.dir, { s: look.s || 1 }); a.name = G.fill(s, n.name); a.flash(0.8); st.cast[n.id] = a; if (!s.cast.some((c) => c.id === n.id)) s.cast.push(n); };
   Play.exit = (id) => { st.cast[id]?.remove(); delete st.cast[id]; G.S.cast = G.S.cast.filter((c) => c.id !== id); };
-  const focusOn = (a) => { if (!st.home || !a) return; const h = st.hero || a; W.want = { ...st.home, x: G.lerp(st.home.x, (a.x + h.x) / 2, 0.55), z: G.lerp(st.home.z, (a.z + h.z) / 2 - 0.6, 0.45), dist: 17.5 }; };
+  const focusOn = (a) => { if (!st.home || !a) return; const h = st.hero || a; W.want = { ...st.home, x: G.lerp(st.home.x, (a.x + h.x) / 2, 0.55), z: G.lerp(st.home.z, (a.z + h.z) / 2 + 0.6, 0.4), dist: 18.6 }; };
   Play.unfocus = () => { if (st.home) W.want = { ...st.home }; };
 
   // ---------- speaking ----------
@@ -179,13 +182,13 @@
 
   // ---------- campfire ----------
   Play.camp = async (at) => {
-    const s = G.S, h = st.hero; await UI.fade(1); const was = st.map.mood; W.mood('night'); G.Au.play('camp'); const seats = [[-2.3, 0.5, 'r'], [2.2, 0.4, 'l'], [-1.5, 1.5, 'r'], [1.4, 1.6, 'l']], all = [h, ...st.pals]; all.forEach((a, i) => { const [dx, dz, dir] = seats[i]; a.x = at.x + dx; a.z = at.z - 0.9 + dz; a.dir = dir; a.walk = false; }); st.home = { ...W.cam, x: at.x, z: at.z - 0.5, dist: 15.5, pitch: 0.42, range: 4, y: 0 }; Object.assign(W.cam, st.home, { dist: 18 }); W.want = { ...st.home }; st.trail = []; await UI.fade(0, 0.8); Play.trope('camping-gear-haul');
+    const s = G.S, h = st.hero; await UI.fade(1); const was = st.map.mood; W.mood('night'); G.Au.play('camp'); const glow = { x: at.x, y: 1.5, z: at.z + 1.6, c: 0xffa860, i: 15, r: 7, glow: 0, flick: 1 }; st.map.lamps.push(glow); const seats = [[-2.3, 0.5, 'r'], [2.2, 0.4, 'l'], [-1.5, 1.5, 'r'], [1.4, 1.6, 'l']], all = [h, ...st.pals]; all.forEach((a, i) => { const [dx, dz, dir] = seats[i]; a.x = at.x + dx; a.z = at.z - 0.9 + dz; a.dir = dir; a.walk = false; }); st.home = { ...W.cam, x: at.x, z: at.z - 0.5, dist: 15.5, pitch: 0.42, range: 4, y: 0 }; Object.assign(W.cam, st.home, { dist: 18 }); W.want = { ...st.home }; st.trail = []; await UI.fade(0, 0.8); Play.trope('camping-gear-haul');
     // cook
     const chef = s.hero.life === 'professional-chef', foods = R().shuffle(D.FOOD).slice(0, 3), i = await UI.fork('What is for dinner?', foods.map((f) => ({ label: G.T[f[0]].name, trope: f[0], hint: [f[2]] }))), f = foods[typeof i === 'number' ? i : 0]; s.food = {}; for (const k in f[1]) s.food[k] = f[1][k] * (chef ? 1.5 : 1); if (f[1].wild) s.food = R().pick([{ atk: 0.25 }, { mag: 0.25 }, { hp: 0.3 }, { spd: -0.2, atk: 0.2 }, { def: 0.3 }]);
     const eater = s.active.length ? R().pick(s.active) : null; if (eater) await Play.voice(eater, 'hungry'); else await UI.say({ text: 'You eat alone. It is good. You look round for somebody to tell.' }); Play.trope(f[0]); UI.note(`Dinner: ${f[1].wild ? 'something happened' : f[2]} until the boss is beaten`, 'good');
     // talk to somebody
     const crew = s.active.map((id) => G.crewOf(s, id)); if (crew.length) { const j = await UI.fork('The others are getting sleepy. Who do you sit next to?', crew.map((c) => ({ label: c.name, hint: [`Friendship ${'♥'.repeat(c.bond)}${'♡'.repeat(3 - c.bond)}`, G.cap(c.role)] }))), c = crew[typeof j === 'number' ? j : 0]; await Play.heart(c); }
-    G.rest(s); await UI.fade(1, 0.6); G.Au.sfx('heal'); W.mood(was); Play.party(at.x + 1.6, at.z + 0.6, 'r'); st.home = null; W.look(at.x + 2, at.z); Object.assign(W.cam, { dist: 19.5, pitch: 0.5, range: 4.8 }); await UI.fade(0, 0.8); UI.note('Everybody is rested and healed', 'good'); G.Au.scene('field:' + s.stage.biome, was);
+    G.rest(s); await UI.fade(1, 0.6); st.map.lamps = st.map.lamps.filter((l) => l !== glow); G.Au.sfx('heal'); W.mood(was); Play.party(at.x + 1.6, at.z + 0.6, 'r'); st.home = null; W.look(at.x + 2, at.z); Object.assign(W.cam, { dist: 19.5, pitch: 0.5, range: 4.8 }); await UI.fade(0, 0.8); UI.note('Everybody is rested and healed', 'good'); G.Au.scene('field:' + s.stage.biome, was);
   };
   // A scene from a companion's own story. Three each, in order.
   Play.heart = async (c) => {
