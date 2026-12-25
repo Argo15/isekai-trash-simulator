@@ -21,7 +21,7 @@ The page loads three.js and two fonts from a CDN, so it needs a connection.
 - "Let the crane decide" fills the empty slots by pure luck. If you run out of grabs, that happens anyway.
 - Six matching parts recover the real series and put it on the shelf. Anything else becomes a new light novel with a suitably long title.
 
-A full rack picked blind is a real series about once in 18,000 tries (measured in the test). Reading the bulbs and knowing the genre makes it far likelier.
+A full rack picked blind is a real series about once in 14,000 tries (averaged over 20,000 loads). Reading the bulbs and knowing the genre makes it far likelier.
 
 ## Files
 
