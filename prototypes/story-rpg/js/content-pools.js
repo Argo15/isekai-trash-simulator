@@ -279,3 +279,30 @@ G.NAMES = {
   land: ['Aldrenia', 'Belmora', 'Castovia', 'Drachenfeld', 'Elsaria', 'Fernhollow', 'Granvale', 'Lunaris', 'Orlais-on-Sea', 'Valdenburg'], town: ['Startington', 'Axelford', 'Lower Quest', 'Millbrook', 'Oakrest', 'Port Novice', 'Dawnhaven', 'Firstham'], king: ['Aldric', 'Bertholdt', 'Osric', 'Reginald', 'Ludovic', 'Theobald'], queen: ['Isolde', 'Marguerite', 'Theodora', 'Wilhelmina', 'Seraphine'], villain: ['Zarvoth', 'Malgrim', 'Azrakel', 'Xerthos', 'Belphemor', 'Vexthul', 'Dorothy'], rival: ['Cedric', 'Kirio', 'Leonhart', 'Julius', 'Chad', 'Raiden'], saint: ['Marianne', 'Celestine', 'Lilia', 'Angelica', 'Rosie'], lord: ['Grubbold', 'von Pfennig', 'Slythe', 'Bagshot', 'Moldavius', 'Crumb'], girl: ['Emma', 'Hina', 'Saki', 'Nanami', 'Yui', 'Rin'], elder: ['Hobb', 'Wendel', 'Agnes', 'Barnaby', 'Tilda'],
   hero: ['Haru', 'Ren', 'Aki', 'Sora', 'Yuu', 'Nao', 'Kei', 'Rin', 'Tomo', 'Mika', 'Shin', 'Hikaru'],
 };
+
+// What the viewers ask for each week. Doing it before the episode ends raises the audience.
+// [id, how many times, what they want, how to do it, what the episode needs]
+G.POOL.wish = [
+  ['flag', 1, 'somebody to say something they will regret', 'raise a death flag in a battle'],
+  ['speech', 3, 'more talking during the fights', 'use Monologue three times'],
+  ['break', 5, 'shields breaking. Lots of them', 'break five shields'],
+  ['sneak', 1, 'an ambush', 'touch a monster from behind'],
+  ['clean', 2, 'to see somebody win without a scratch', 'win two fights without being hit'],
+  ['hype', 2, 'the whole budget in one hit', 'spend 3 Hype at once, twice'],
+  ['camp', 1, 'everybody to sit down and eat something', 'rest at the campfire', 'explore'],
+  ['chest', 2, 'treasure', 'open both chests on the way', 'explore'],
+  ['event', 2, 'a side story. Two, if there is time', 'look into two curious things on the way', 'explore'],
+  ['chat', 3, 'a bit more about the people who live here', 'talk to three people in town', 'roam'],
+  ['shop', 1, 'a shopping episode', 'buy something', 'roam'],
+  ['bounty', 1, 'a job from the guild board', 'finish a bounty', 'roam'],
+  ['rare', 1, 'something they have never seen before', 'find an epic or legendary trope that is new to you'],
+  ['twist', 1, 'the writers to lose control', 'use a Plot Twist', 'savvy'],
+];
+
+G.POOL.chest = ['Nobody ever asks whose chest it was.', 'It was not locked. It was not even closed properly.', 'There is a price tag. It has been crossed out twice.', 'You look round. Nobody saw.', 'Somebody left this here on purpose, and you will never know why.', 'It is still warm.', 'The hinge squeaks. A bird leaves.', 'There is also a sock. You leave the sock.', 'Finders keepers is a law here. You checked.', 'The chest seems relieved.'];
+
+// Said over dinner when a companion has nothing left to say about being hungry.
+G.POOL.dinner = ['{c1} has three bowls, and denies two of them.', 'Somebody has eaten the bit you were saving. Everybody looks at {c1}. {c1} looks at the fire.', '{c1} says it needs salt. {c1} said that yesterday. There is a great deal of salt.', 'Nobody talks for a while. It is the good kind of nobody talking.', '{c1} tells a joke that takes eleven minutes. The end is not worth it. You laugh for most of the night.', 'You burn the first one. {c1} eats it anyway, and looks you in the eye the whole time.', '{c1} asks what you used to eat, at home. You start to answer. It takes until the fire is low.', 'The stars come out, one at a time, as if they were being paid for it.', '{c1} falls asleep in the middle of a sentence. The sentence was "I am not even tired."', 'There is one piece left. It is offered round the circle four times. In the end you cut it into very small bits.', 'Something howls, a long way off. {c1} howls back. It stops.', '{c1} washes up without being asked. You all decide not to mention it, in case it stops.', 'It rains for exactly as long as it takes to put the lid on.', '{c1} has written the recipe down. The recipe says "Do what they did."'];
+
+// Sitting next to somebody who has already told you everything.
+G.POOL.sit = ['{who} moves over to make room. That is the whole conversation. It is a good one.', '{who} hands you half a blanket and says nothing about it.', 'You and {who} count shooting stars. You get to nine. You disagree about the ninth.', '{who} teaches you a card game. You are fairly sure that the rules change when {who} is losing.', '{who} asks if you are happy here. You think about it for longer than you expected to.', 'You and {who} keep the first watch. Nothing happens. It is the best night in weeks.', '{who} hums something. You know it. You do not know how you know it.', '{who} is trying to whittle a duck. It is not a duck. You say that it is a very good duck.'];

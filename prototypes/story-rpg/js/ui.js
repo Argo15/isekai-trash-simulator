@@ -86,7 +86,7 @@
   // ---------- the bar at the top ----------
   UI.hud = (on = true) => {
     const h = $('#hud'); h.hidden = !on || !G.S; if (!on || !G.S) return; const s = G.S, r = Math.round(s.rating);
-    $('.ep', h).textContent = s.season ? (s.prologue ? 'Prologue' : `Season ${s.season}, episode ${s.ep}`) : ''; $('.goal', h).textContent = s.goal || ''; $('.aud b', h).textContent = r; $('.aud i i', h).style.width = r + '%'; $('.aud', h).classList.toggle('hot', r >= 80); $('.aud', h).classList.toggle('cold', r < 30); $('.bookn', h).textContent = Object.keys(G.save.book).length; $('.gold', h).textContent = s.gold;
+    $('.ep', h).textContent = s.season ? (s.prologue ? 'Prologue' : `Season ${s.season}, episode ${s.ep}`) : ''; $('.goal', h).textContent = s.goal || ''; const w = !s.prologue && G.wishInfo(s); $('.wants', h).innerHTML = w ? `<span${w.done ? ' class="done"' : ''}>Viewers want: ${esc(w.how)}${w.done ? '. Done' : w.need > 1 ? ` (${w.n}/${w.need})` : ''}</span>` : ''; $('.aud b', h).textContent = r; $('.aud i i', h).style.width = r + '%'; $('.aud', h).classList.toggle('hot', r >= 80); $('.aud', h).classList.toggle('cold', r < 30); $('.bookn', h).textContent = Object.keys(G.save.book).length; $('.gold', h).textContent = s.gold;
   };
 
   // ---------- choices ----------

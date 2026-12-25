@@ -38,7 +38,7 @@
   G.newStory = (seed, save) => {
     const R = G.rng(seed), biomes = R.shuffle(['forest', 'snow', 'desert', 'swamp', 'blossom', 'beach', 'night', 'ruins']);
     const s = { seed, names: NEWNAMES(R), b: biomes, t: R.shuffle(['capital', 'port', 'snow', 'desert', 'elf', 'east']), season: 1, ep: 1, at: 0, arcs: [], title: 'Untitled Isekai Project', subtitle: [], hero: null, crew: [], active: [], gold: 60, items: { potion: 2 }, bag: [], rating: 50, flags: {}, seen: [], used: [], log: [], food: {}, weaken: 0, harden: 0, twist: 1, deaths: 0, clock: 0, stats: { fights: 0, breaks: 0, forks: 0 }, peak: 50, met: [] };
-    if (save) s.runNo = save.count + 1;
+    if (save) { s.runNo = save.count + 1; s.first = !save.count; }
     return s;
   };
   G.member = (id, seed, lv) => { // a companion, ready to travel
@@ -82,12 +82,13 @@
     if (fresh) s.fresh = (s.fresh || 0) + 1; s.epSeen = [...(s.epSeen || []), id];
     if (fresh) G.rate(s, { 5: 0, 4: 0, 3: 0.4, 2: 0.8, 1: 2 }[T[id].common]); return { ...T[id], fresh, times: save.book[id].n };
   };
-  G.rate = (s, n) => { const was = s.rating; if (n > 0) n *= s.rating > 70 ? 0.6 : 1; s.rating = G.clamp(s.rating + n, 0, 100); s.peak = Math.max(s.peak, s.rating); return s.rating - was; };
+  G.rate = (s, n) => { const was = s.rating; if (n > 0) n *= G.clamp(1.25 - s.rating / 80, 0.2, 1); /* the more people watch, the harder it is to find new ones */ s.rating = G.clamp(s.rating + n, 0, 100); s.peak = Math.max(s.peak, s.rating); return s.rating - was; };
 
   // ---------- gear ----------
   G.makeGear = (slot, quality, lv, R = G.dice, save) => {
     if (slot === 'any') slot = R.pick(['weapon', 'armour', 'charm']); const want = 6 - quality;
     let list = D.GEAR[slot].filter((id) => T[id].common === want); if (!list.length) list = [...D.GEAR[slot]].sort((a, b) => Math.abs(T[a].common - want) - Math.abs(T[b].common - want)).slice(0, 3);
+    const mine = G.S?.hero ? new Set([...G.S.bag, ...[G.S.hero, ...G.S.crew].flatMap((m) => Object.values(m.gear))].filter(Boolean).map((g) => g.id)) : new Set(), other = list.filter((id) => !mine.has(id)); if (other.length) list = other; // no two of the same in one bag
     const unknown = save ? list.filter((id) => !save.book[id]) : []; const id = R.pick(unknown.length ? unknown : list), k = (0.55 + quality * 0.15) * (1 + lv * 0.02), st = {};
     if (slot === 'weapon') { const main = R.pick(['atk', 'mag', 'both']); if (main !== 'mag') st.atk = Math.round((2.6 + lv * 0.68) * k * (main === 'both' ? 0.85 : 1.1)); if (main !== 'atk') st.mag = Math.round((2.6 + lv * 0.68) * k * (main === 'both' ? 0.85 : 1.1)); }
     if (slot === 'armour') { st.def = Math.round((1.8 + lv * 0.5) * k); st.hp = Math.round((8 + lv * 3.4) * k); }
@@ -131,8 +132,18 @@
   G.levelOf = (s) => 1 + (s.season - 1) * 7 + (s.ep - 1) * 1.75;
   G.gainXp = (s, xp) => { const ups = []; for (const m of [s.hero, ...s.crew]) { const on = m.id === 'hero' || s.active.includes(m.id), pk = G.perks(m); m.xp += xp * (on ? 1 : 0.8) * (m.pas?.xp || 1) * (1 + ((m.gear.charm?.perk?.[0] === 'xp' ? m.gear.charm.perk[1] : 0) || 0) / 100); void pk; while (m.xp >= G.xpFor(m.lv)) { const before = G.skillsOf(m); m.xp -= G.xpFor(m.lv); m.lv++; ups.push({ m, lv: m.lv, learned: G.skillsOf(m).filter((x) => !before.includes(x)) }); } } return ups; };
 
+  // ---------- what the viewers want this week ----------
+  G.makeWish = (s, nodes, save, R = G.dice) => {
+    const has = (name) => nodes.some((n) => n.op === 'cmd' && n.name === name), old = s.wishes || (s.wishes = []);
+    const list = P.wish.filter(([id, , , , need]) => !old.slice(-6).includes(id) && (!need || (need === 'savvy' ? G.savvy(save) > 0 : has(need)))), w = R.pick(list); old.push(w[0]); s.wish = { id: w[0], need: w[1], n: 0 };
+  };
+  G.wishInfo = (s) => { const w = s.wish && P.wish.find((q) => q[0] === s.wish.id); return w && { want: w[2], how: w[3], n: Math.min(s.wish.n, w[1]), need: w[1], done: s.wish.n >= w[1] }; };
+  G.wish = (s, id, n = 1) => { const w = s?.wish; if (!w || w.id !== id || w.n >= w.need) return false; w.n += n; if (w.n < w.need) return false; s.stats.wishes = (s.stats.wishes || 0) + 1; w.paid = Math.max(1, Math.round(G.rate(s, 11))); return true; };
+
   // ---------- the season vote ----------
-  G.chance = (s) => (s.rating >= 80 ? 1 : G.clamp((s.rating - 22) / 55, 0.05, 0.95));
+  // The first story anybody plays has kinder odds, so that most people get to see a second season.
+  G.chance = (s) => (s.rating >= 80 ? 1 : G.clamp((s.rating - 22) / 55, s.first && s.season === 1 && s.rating >= 35 ? 0.8 : 0.05, 0.95));
+  G.DRIFT = 13; // how much interest is lost between episodes
   // The real series this story ended up closest to, by shared tropes.
   let sizes; G.closest = (s) => {
     if (!sizes) { sizes = G.DATA.works.map(() => 0); for (const t of Object.values(T)) t.seen.forEach((w) => sizes[w]++); }

@@ -17,7 +17,7 @@ G.ARCS.season1 = {
 : Light. A ring of robes. A carpet that costs more than your apartment.
 priest: It worked! Your Majesty, the ritual WORKED!
 * hero-summoning-ritual
-king: Welcome, brave hero. The Demon Lord {villain} stirs in the north. You alone can stop him. We have a crystal to prove it.
+king: Welcome, brave hero. The Demon Lord {villain} stirs in the north. You alone can end this. We have a crystal to prove it.
 guard: Place your hand on the measuring crystal, please.
 ! flash
 : The crystal thinks about it. Then it does something crystals do not normally do.
