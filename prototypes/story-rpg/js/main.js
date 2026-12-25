@@ -6,7 +6,7 @@
   G.saveCode = () => btoa(unescape(encodeURIComponent(JSON.stringify(G.save)))); G.loadCode = (c) => { adopt(JSON.parse(decodeURIComponent(escape(atob(c.trim()))))); G.store(); };
   G.applyQuality = () => { const q = G.save.opts.quality; W.setQuality(q === 'auto' ? auto : +q); }; let auto = 1, slow = 0, count = 0;
 
-  UI.touch = () => {}; UI.place = (name) => { if (G.bot || !name) return; const n = UI.el(`<div class="placename"><span>${G.esc(G.cap(name))}</span></div>`); document.querySelector('#layers').append(n); setTimeout(() => n.classList.add('out'), 2200); setTimeout(() => n.remove(), 2900); };
+  UI.place = (name) => { if (G.bot || !name) return; const n = UI.el(`<div class="placename"><span>${G.esc(G.cap(name))}</span></div>`); document.querySelector('#layers').append(n); setTimeout(() => n.classList.add('out'), 2200); setTimeout(() => n.remove(), 2900); };
   G.gameSpeed = 1; let last = 0;
   const loop = (now) => {
     const real = Math.min(0.1, (now - last) / 1000 || 0.016), dt = Math.min(0.05, real) * G.gameSpeed; last = now; requestAnimationFrame(loop); if (document.hidden) return; G.frame?.(Math.min(0.05, real)); W.update(dt); W.render(); G.Fight.frame();

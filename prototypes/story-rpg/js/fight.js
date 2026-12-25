@@ -11,7 +11,7 @@
   // ---------- set up ----------
   Fight.run = async (o) => {
     const s = G.S; await UI.fade(1, 0.18, 0xffffff); G.Au.sfx('battle'); G.Au.play(o.boss ? 'boss' : 'battle');
-    const mood = o.biome && ['dusk', 'night', 'storm', 'tokyo', 'void'].includes(o.mood) ? o.mood : undefined; map = W.make(G.maps.arena(o.biome, G.hash(o.biome + s.seed), { mood })); W.show(map); Object.assign(W.cam, HOME, { x: 15.4, dist: 21 }); W.want = { ...HOME }; W.blur = 1;
+    const mood = o.biome && ['dusk', 'night', 'storm', 'tokyo', 'void'].includes(o.mood) ? o.mood : undefined; map = W.make(G.maps.arena(o.biome, G.hash(o.biome + s.seed), { mood })); W.show(map); Object.assign(W.cam, HOME, { x: 15.4, dist: 21 }); W.want = { ...HOME }; W.blur = 1; W.half = 6.7; W.lift = 0.17;
     const heroBonus = G.savvy(G.save) >= 2 ? 1 : 0;
     B = Fight.now = new G.Battle({ party: G.party(s), foes: o.foes, lv: o.lv, items: s.items, gold: s.gold, food: s.food, weaken: o.weaken, harden: o.harden, tries: o.tries, savvy: (id) => !!G.save.book[id] && !s.epSeen?.includes(id), view: Fight.view, auto: () => Fight.auto || !!G.bot });
     B.party.forEach((u, i) => { if (heroBonus) u.hype++; if (o.sneak) u.hype++; const art = G.Play.art(s, u.c); u.a = G.Play.spawn(art, ...PALPOS[i], 'l'); place(u.a, PALPOS[i]); u.a.pose = u.a.look ? 'ready' : null; u.art = art; });
@@ -20,7 +20,7 @@
     if (B.foes.some((f) => f.boss ? f.savvy : f.trope && G.save.book[f.trope] && !s.epSeen?.includes(f.trope))) UI.note('You have read about these. Their weak points are marked.', 'good');
     const r = await B.run(); s.gold = B.gold; G.gameSpeed = 1; for (const u of B.party) { u.c.hp = u.down ? 0.25 : u.hp / u.max; u.c.mp = u.mp / u.maxMp; }
     s.stats.breaks += B.stats.breaks; if (r.result === 'win') await results(r, o); else if (r.result === 'fled') UI.note('You leave. Quickly, but with dignity.', '');
-    root.remove(); root = null; await UI.fade(1, 0.25); W.drop(map); Fight.now = null; return r;
+    root.remove(); root = null; await UI.fade(1, 0.25); W.drop(map); W.half = 4.6; W.lift = 0.07; Fight.now = null; return r;
   };
   const addFoe = (f, o = {}) => {
     const s = G.S, n = f.i; if (f.boss) { const b = f.def, art = o.art || G.spriteOf(b.sprite, { cc: b.cc }, s.seed), sc = (art.s || 1) * (b.cs || 1) * (art.look ? 1.25 : 1); f.a = G.Play.spawn({ ...art, s: sc, fly: b.fly }, ...BOSSPOS[0], 'r'); place(f.a, BOSSPOS[0]); } else {

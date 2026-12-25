@@ -108,14 +108,14 @@
   };
   // things: [{ x, z, r, label, act, auto, gone }], foes: roaming monsters. Resolves when something calls stop().
   Play.walk = (o) => new Promise((resolve) => {
-    const map = st.map, h = st.hero; let busy = false, path = null, want = null, over = false; st.trail = []; const things = o.things, foes = o.foes || []; UI.hint('');
-    const stop = (v) => { if (over) return; over = true; G.frame = null; off(); UI.hint(''); W.canvas.onpointerdown = null; h.walk = false; st.pals.forEach((p) => (p.walk = false)); UI.touch(false); resolve(v); };
+    const map = st.map, h = st.hero; let busy = false, path = null, want = null, over = false; st.trail = []; const things = (st.things = o.things), foes = (st.foes = o.foes || []); UI.hint('');
+    const stop = (v) => { if (over) return; over = true; G.leave = null; G.frame = null; off(); UI.hint(''); W.canvas.onpointerdown = null; h.walk = false; st.pals.forEach((p) => (p.walk = false)); resolve(v); };
     const doing = async (fn) => { if (busy || over) return; busy = true; h.walk = false; st.pals.forEach((p) => (p.walk = false)); UI.hint(''); path = null; want = null; try { await fn(stop); } catch (e) { console.error(e); if (G.bot) G.bot.crash(e); } busy = false; UI.hush(); UI.hud(); if (!over && st.map === map) follow(1); };
     const near = () => things.filter((t) => !t.gone && Math.hypot(t.x - st.hero.x, (t.z - st.hero.z) * 1.1) < (t.r || 1.5)).sort((a, b) => Math.hypot(a.x - st.hero.x, a.z - st.hero.z) - Math.hypot(b.x - st.hero.x, b.z - st.hero.z))[0];
     const off = UI.push((a) => { if (busy) return false; if (a === 'ok') { const t = near(); if (t && t.act) { G.Au.sfx('pick'); doing((s) => t.act(s, t)); } return true; } if (a === 'menu' || a === 'back') { doing(() => G.Menu.open()); return true; } if (a === 'book') { doing(() => G.Menu.open('book')); return true; } return ['up', 'down', 'left', 'right'].includes(a); });
     const follow = (k) => { const t = st.home = { x: st.hero.x + (st.hero.dir === 'r' ? 0.9 : st.hero.dir === 'l' ? -0.9 : 0), z: st.hero.z - 0.5, y: W.height(map, st.hero.x, st.hero.z), dist: 19.5, pitch: 0.5, yaw: 0, fov: 26, range: 4.8 }; if (k === 1) W.want = t; };
     W.canvas.onpointerdown = (e) => { if (busy) return; const b = W.canvas.getBoundingClientRect(), p = W.pick(e.clientX - b.left, e.clientY - b.top); if (!p) return; const t = things.filter((q) => !q.gone && q.act).map((q) => { const [sx, sy] = W.screen(q.x, W.height(map, q.x, q.z) + (q.up ?? 0.9), q.z); return [q, Math.hypot(sx - (e.clientX - b.left), sy - (e.clientY - b.top))]; }).filter((q) => q[1] < 52).sort((a, c) => a[1] - c[1])[0]; if (t && near() === t[0]) { doing((s) => t[0].act(s, t[0])); return; } want = t ? t[0] : null; path = grid(map, st.hero, t ? [t[0].x, t[0].z + 0.6] : p); };
-    UI.touch(true);
+    G.leave = () => stop('quit');
     follow(1);
     const can = (x, z) => map.free(x - 0.28, z - 0.12) && map.free(x + 0.28, z - 0.12) && map.free(x - 0.28, z + 0.2) && map.free(x + 0.28, z + 0.2);
     G.frame = (dt) => {

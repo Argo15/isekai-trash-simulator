@@ -53,7 +53,7 @@
   // ---------- an episode ----------
   const stars = (r) => '★'.repeat(Math.round(r / 20)) + '☆'.repeat(5 - Math.round(r / 20));
   Flow.play = async (s) => {
-    G.S = s; G.save.story = s; G.quit = false; W.u().fadeColor.value.set(0); W.u().fade.value = 1; Play.stage.map = Play.stage.map && W.map === Play.stage.map ? Play.stage.map : null; UI.touch(false);
+    G.S = s; G.save.story = s; G.quit = false; W.u().fadeColor.value.set(0); W.u().fade.value = 1; Play.stage.map = Play.stage.map && W.map === Play.stage.map ? Play.stage.map : null;
     while (true) {
       if (s.pending) { const r = await Flow.seasonEnd(s); if (r !== 'next') return Flow.title(); continue; }
       const eps = G.arcEpisodes(s.season, s.arcs[s.season - 1]), e = eps[s.ep - 1];

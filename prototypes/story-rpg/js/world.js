@@ -2,7 +2,7 @@
 (() => {
   const { clamp, lerp } = G, { mix } = G.color;
   const PPU = 24, PITCH = 0.53, STRETCH = 1 / Math.cos(PITCH);
-  const W = (G.W = { time: 0, cam: { x: 0, y: 0, z: 0, dist: 21, pitch: PITCH, yaw: 0, fov: 26 }, want: null, shake: 0, blur: 1, PPU, STRETCH });
+  const W = (G.W = { time: 0, cam: { x: 0, y: 0, z: 0, dist: 21, pitch: PITCH, yaw: 0, fov: 26 }, want: null, half: 4.6, lift: 0.07, shake: 0, blur: 1, PPU, STRETCH });
   const V3 = THREE.Vector3;
   let renderer, scene, camera, sun, hemi, pool = [], post, points, uTime = { value: 0 }, quality = 1;
 
@@ -463,13 +463,16 @@
     moveWeather(dt);
     W.shake = Math.max(0, W.shake - dt * 2.4);
     const c = W.cam, sh = W.shake * 0.35, jx = (Math.random() - 0.5) * sh, jy = (Math.random() - 0.5) * sh;
-    const cy = Math.sin(c.pitch) * c.dist, cr = Math.cos(c.pitch) * c.dist;
-    camera.fov = c.fov; camera.position.set(c.x + Math.sin(c.yaw) * cr + jx, c.y + 0.9 + cy + jy, c.z + Math.cos(c.yaw) * cr); camera.lookAt(c.x + jx, c.y + 0.9 + jy, c.z); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+    // Narrow screens step back, and then widen the lens, until at least W.half tiles fit on either side.
+    const tan = Math.tan((c.fov * Math.PI) / 360), short = (W.half * c.dist) / 19 / (c.dist * tan * camera.aspect), back = Math.max(1, Math.min(1.35, short)), dist = c.dist * back, fov = (Math.atan(tan * Math.max(1, short / back)) * 360) / Math.PI;
+    scene.fog.near = W.moodNow.near + dist - c.dist; scene.fog.far = W.moodNow.far + dist - c.dist;
+    const cy = Math.sin(c.pitch) * dist, cr = Math.cos(c.pitch) * dist, lift = camera.aspect < 0.9 ? W.lift : 0; if (lift) camera.setViewOffset(W.size[0], W.size[1], 0, W.size[1] * lift, W.size[0], W.size[1]); else if (camera.view) camera.clearViewOffset();
+    camera.fov = fov; camera.position.set(c.x + Math.sin(c.yaw) * cr + jx, c.y + 0.9 + cy + jy, c.z + Math.cos(c.yaw) * cr); camera.lookAt(c.x + jx, c.y + 0.9 + jy, c.z); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
     const d = W.moodNow.dir; const snap = (v) => Math.round(v * 27) / 27; sun.position.set(snap(c.x) + d[0] * 2, c.y + d[1] * 2, snap(c.z) - 3 + d[2] * 2); sun.target.position.set(snap(c.x), c.y, snap(c.z) - 3);
     const near = m.lamps.map((l) => [l, (l.x - c.x) ** 2 + (l.z - c.z) ** 2]).sort((a, b) => a[1] - b[1]);
     pool.forEach((p, i) => { const l = near[i]?.[0]; if (!l || near[i][1] > 420) { p.intensity = 0; return; } p.position.set(l.x, l.y, l.z + (l.dz ?? 0.35)); p.color.set(l.c); p.distance = l.r || 6; const f = l.flick ? 0.85 + Math.sin(W.time * 11 + i * 2) * 0.08 + Math.sin(W.time * 23 + i) * 0.07 : 1; p.intensity = (l.i || 6) * f * (W.moodNow.lamps ? 1 : W.moodName === 'dusk' ? 0.5 : 0.12); if (l.sprite) l.sprite.material.opacity = f; });
-    points.material.uniforms.k.value = (renderer.domElement.height / 2) / Math.tan((c.fov * Math.PI) / 360);
-    post.u.focus.value = c.dist; post.u.range.value = c.range ?? 4.6; post.u.dof.value = W.blur;
+    points.material.uniforms.k.value = (renderer.domElement.height / 2) / Math.tan((fov * Math.PI) / 360);
+    post.u.focus.value = dist; post.u.range.value = c.range ?? 4.6; post.u.dof.value = W.blur;
   };
   W.render = () => post.render();
 })();
