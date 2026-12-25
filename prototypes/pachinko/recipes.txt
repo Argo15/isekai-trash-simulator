@@ -1,0 +1,354 @@
+# Real stories the machine can recreate.
+# key (from data/works.txt) | one-line summary, then five lines, one per pull:
+# 1 how you left, 2 who you wake up as, 3 your edge, 4 who you meet, 5 what happens.
+# Several tropes on a line (split by ;) all count for that pull. Names must match data/tropes exactly.
+
+konosuba | A shut-in picks the goddess as his cheat, and regrets it daily.
+Useless goddess; Took the goddess as the gift; Tractor mistaken for a truck
+Shut-in gamer; Petty and proud of it
+Explosion magic specialist; Absurd luck stat
+Masochist crusader; Mage who is out of mana; Dullahan; Flying cabbages
+Sleeping in the stables; Haunted mansion going cheap; Axis Church drive
+
+rezero | A boy in a tracksuit dies, remembers, and tries the day again.
+Tracksuit and a convenience store bag; "So this is an isekai"
+Crybaby who gets up anyway; Truly weak and staying that way
+Return by death
+Half-elf treated badly; Archbishop of madness; White whale of the fog; The one who fell first
+The loop; Mental breakdown; Curse on speaking the truth; Lap pillow
+
+slime | Stabbed on the street, reborn as a slime, and soon running a country.
+Stabbed by a stranger; The voice in the dark
+Slime
+Devour; Name-giving grants power; Mass sacrifice evolution
+Storm dragon in a cave; Goblin platoon; Demon lord council
+Town built on monster labour; City built by the hero; Accidentally founding a nation
+
+overlord | The game shuts down, the guild base does not, and its skeleton boss bluffs on.
+The servers never shut down
+Secretly terrified; Skull for a head; Emotions flattened by the new body
+Forbidden necromancy; Magic circles in layers
+Fanatic subordinates; Yes-man strategist; Skeleton labour force
+Great tomb as a headquarters; Destroying the entire battlefield
+
+mushoku | A recluse gets a second childhood and this time takes it seriously.
+Truck-kun; Pushed someone out of the way; Waking up as a baby
+Trauma-driven shut-in; Slow honest training
+Chantless casting; Draining mana until you faint
+Blue-haired tutor; Childhood friend with first claim
+Demon continent; Actually married by the middle
+
+shield | Four heroes are summoned. One gets a shield, and then the blame.
+Mass summoning of four heroes; Hero summoning ritual
+The shield nobody wanted; Hates everyone equally
+Rage series armour; Shield bash main damage; Weakest hero weapon; Legendary weapon stuck to your arm
+Kid who grows up too quickly; Princess who lies; Giant ride-on bird
+Framed for a crime; Slavery is legal
+
+sao | Ten thousand players, one hundred floors, no log out button.
+Log out button missing; The headset is the trap; Beta tester advantage
+All-black longcoat
+Dual wielding; Hundred-floor labyrinth
+Knight captain, soft inside
+Floating steel castle of a hundred floors; Dying here means dying there
+
+ngnl | Two unbeatable siblings land in a world where games decide everything.
+Mysterious message with a yes button; Falling from the sky
+Sibling gaming duo; Shut-in gamer; Smug tactician
+Fight decided by a game
+Humans, rarest and weakest; Winged folk; Princess who is a gamer at heart
+Land of eternal game laws; Becomes the king
+
+tanya | A salaryman argues with God and is reborn as a very small major.
+Train platform push; Waking up as a baby
+Grown man reborn as a girl; Tanya grin; Devout atheist; Child in an officer's uniform
+Flying artillery mage; Magic circles in layers
+Being X
+Modern tactics meet cavalry; War between neighbours
+
+spider | The whole class is reborn. She got the spider.
+Classroom explosion
+Spider; Polite face, screaming thoughts; Evolution choice screen
+Stats page that fills a page; Learning by being hit
+The world administrator; The system itself; Death spider queen
+Eating the monster
+
+bookworm | Books cost a fortune here, so she will invent paper first.
+Crushed by a bookshelf
+Librarian who never started the job; Book fanatic; Commoner with a noble's mana
+Mana poisoning
+Little sister worship; Merchant who sees gold in soap
+Paper and printing; Commoners cannot use magic
+
+bakarina | She dodges every bad ending and never notices that everyone is in love with her.
+Bump on the head; Reborn in a romance game
+Villainess with a bad ending; Oblivious to love; The villainess before the fall
+Council of selves in her head; Throwing toy snakes; Farming as an exile plan; Death flags
+Adopted brother with feelings; Fan club; Heroine who picks the villainess
+Graduation ceremony; Accidental harem; Royal magic academy
+
+arifureta | Dropped into the abyss by a classmate, he eats his way back up.
+Glowing circle under the classroom
+Bullied kid; Cold after betrayal; White hair from trauma
+Synergist or alchemist; Magic gun; Stat gain from eating monster meat
+Vampire girl from a sealed coffin; Rabbit folk; Classmate drunk on power
+Pushed into the abyss; Bottomless ravine; God is defeated
+
+pharmacy | A researcher worked to death brings modern medicine to a new world.
+Death by overwork
+Pharmacist or doctor
+Creation magic
+Priest who hunts you
+Plague arc; Clean water and washed hands; Opening a shop
+
+campfire | Summoned by accident, he cooks supermarket meat for a legendary wolf.
+Collateral summoning
+Exhausted office worker
+Online shopping
+Fenrir who works for meals; Slime that cleans the plates; Fenrir
+Karaage; Travelling with no destination
+
+farming | After a long illness he asks for health and a field, and gets a whole village.
+Long illness
+Turned young again
+Perfect farming tool
+Wolf pack at the door; Spider who weaves clothes; Bee hive partnership
+Founding a village; The forest nobody returns from; Farming with a divine tool
+
+slimes300 | A few slimes a day for three hundred years adds up.
+Death by overwork
+Maxed by accident
+Eternal youth
+Dragon in human form; Household of misfits
+Vow never to overwork again; Cottage at the edge of the woods; "I only want a quiet life"
+
+smartphone | God slips with the lightning and apologises with a phone upgrade.
+Struck by lightning by mistake; Tatami room in the clouds; God kneels to apologise
+Too nice for this world
+Working smartphone; All elements at once
+Duke who respects competence
+Wives hold a council; Polygamy is conveniently normal
+
+bear | The bear suit is embarrassing. It is also invincible.
+Woke up as my main
+Strong only with one ridiculous item; Bear onesie with maxed stats
+Portable house from the item box
+Bear gloves with opinions
+Orphanage bakery; Opening a shop; Pudding
+
+paladin | Raised by three undead in a dead city, he swears himself to a quiet god.
+Waking up as a baby
+Apostle of a forgotten god; Slow honest training
+Demon sword that drinks blood
+Three undead parents; Monster who teaches manners
+Ruined capital reclaimed by forest
+
+grandchild | Grandpa taught him every spell, and forgot to mention common sense.
+Waking up as a baby
+Overpowered but clueless
+Magic is imagination; Chantless casting
+Grandpa is the sage; Crown prince who is overworked
+Royal magic academy
+
+vending | He loved vending machines. Now he is one, and business is good.
+Crushed by a vending machine
+Vending machine
+Barrier magic does everything; Dungeon town economy
+Gate guard who remembers you
+The town learns to like you
+
+cautious | The hero is unbeatable and will not leave until he has trained some more.
+Hero summoning ritual
+Cautious to a fault
+Faked stats
+Goddess slumming it
+Training montage; Destroying the entire battlefield
+
+shadow | He made up a secret war for fun. It turned out to be real.
+Truck-kun
+Role-play addict; Overpowered and hiding it
+Weapon with a thousand forms
+Seven shadows; Fanatic subordinates; Cult of the sealed one
+Royal magic academy
+
+tsukimichi | The goddess calls him ugly and throws him to the edge of the world.
+Goddess rejects you for being ugly
+Still ugly
+Infinite mana
+Dragon in human form; Goddess who is the true enemy; Beast that turns into a girl
+Personal pocket dimension; Opening a shop
+
+assassin | An old killer is reborn into a family of killers, with one target: the hero.
+Killed by your own side
+Elite assassin
+Magic gun; Magic made from scratch
+Devoted maid
+Franchise empire
+
+zero | The worst mage at the academy summons a boy instead of a dragon.
+Summoned as a familiar
+Ordinary high schooler; Contract tattoo
+Nullifies all magic
+Tsundere noble mage; Talking weapon
+First kiss with side effects; Royal magic academy
+
+gate | A portal opens in Tokyo and the army goes through it with an otaku in front.
+Gate in the middle of the city
+Soldier who loves anime
+Rocket launcher from home; Summoned tank column
+Tomboy princess; Elf archer who warms up slowly
+Modern tactics meet cavalry; Japanese army is very impressive; Refugees become citizens
+
+failframe | Thrown away by the goddess, he comes back with every status effect in the book.
+Goddess dumps the weak one
+Weak skill that is secretly broken
+Status effect stacking
+Goddess who is the true enemy; Knight captain, soft inside
+Revenge list
+
+knights | A programmer who loves model kits is reborn where the robots are real.
+Waking up as a baby
+Mecha otaku programmer
+Runes and circuits; Ancient mecha
+Gruff blacksmith
+Giant robot; Royal magic academy
+
+leadale | She wakes in her game two centuries later and meets her grown-up children.
+Life-support login
+Turned into an elf
+Lost ancient magic; Level cap
+Children the game character had
+Time skip; Travelling with no destination
+
+skeleton | Shiny armour, legendary sword, and nobody at all inside the helmet.
+Woke up as my main
+Skeleton; Full plate, face never shown
+Space magic
+Dark elves
+Slavery is legal; Travelling with no destination
+
+raeliana | She knows the book kills her early, so she hires the male lead.
+Reborn in the novel I read last night
+Doomed fiancée
+Fake fiancée deal
+Man who says "how interesting"
+Your death was arranged
+
+athy | The unloved princess of the novel decides to charm the emperor and live.
+Reborn before page one; Reborn in the novel I read last night
+Neglected princess
+Changing one small event
+Emperor everyone fears; Cold father thaws; Mage lord of the tower
+Side palace of the forgotten; "Papa" spoken for the first time
+
+elise | A wicked empress became a surgeon, and then got her first life back.
+Executed in the last life; Plane crash passenger
+Pharmacist or doctor; Regressor
+Changing one small event
+Crown prince who is overworked
+Plague arc
+
+svsss | He left an angry comment and became the villain he was angry about.
+Reborn in the story I complained about
+Sadistic teacher
+System with an attitude; Penalty quest
+Obsessive male lead
+Pushed into the abyss
+
+lastboss | Dumped by the prince, she proposes to the demon king instead.
+Reborn in a romance game
+The final boss's wife
+Death flags
+Demon king as the love interest
+Engagement broken in public
+
+mobs | A nobody in his sister's dating game brings a spaceship to a duel.
+Reborn in my little sister's game
+The background character
+Airship; Ancient mecha
+AI or spirit adviser; Another reincarnator
+Duels are legally binding; Royal magic academy
+
+level99 | She only wanted to survive the game, and over-levelled a little.
+Reborn in a romance game
+Hidden boss villainess
+Level cap
+Saintly original heroine
+Royal magic academy
+
+lout | He wants to be a rich slacker. The dragon in his house has other plans.
+Reborn in the novel I read last night
+Count's drunk son; Lazy genius
+Barrier magic does everything
+Baby dragon imprinting; Butler who can do anything
+"I only want a quiet life"
+
+iruma | Sold by his parents to a demon who only wanted a grandson.
+Sold to a demon by your parents
+Too nice for this world
+Dodge everything, explain everything
+Demon lord as grandfather; Humans, rarest and weakest
+School for demons
+
+narnia | Four children walk into a wardrobe and come out as former kings and queens.
+Back of the wardrobe
+The king nobody expected
+Healing potion
+Traitor with sincere regrets
+Home, but nobody aged; The door only opens for children
+
+hellmode | He asks for the hardest setting there is, and is born a serf.
+Impossible difficulty selected
+Serf
+Slow level growth, better stats
+Childhood friend with first claim; Wild boar the size of a cart
+Declared a failure at the ceremony
+
+saint | Two saints are summoned. The ignored one goes to work with herbs.
+Two saints arrive
+Exhausted office worker
+Healing potion
+Knight captain, soft inside
+Herb garden
+
+kemono | A masked wrestler refuses the quest and opens a pet shop.
+Hero summoning ritual
+Pro wrestler; Animal lover
+Pro wrestling holds
+Dog and wolf folk
+Opening a shop
+
+remonster | Reborn as a goblin with one rule: you are what you eat.
+Stabbed by a stranger
+Goblin
+Devour
+Goblin platoon
+Eating the monster
+
+diablo | He can only talk to girls in the voice of his demon lord character.
+Summoned by players; Woke up as my main
+Mistaken for the demon lord
+Reflects everything
+Runaway princess
+Sharing one bed at the inn
+
+penelope | Hard mode, five male leads, and a number over every head.
+Reborn in a romance game
+Villainess with a bad ending
+Affection meter; Dialogue options
+Obsessive male lead; Adopted brother with feelings
+Royal hunt
+
+healing | He is a healer. His captain thinks that means he can run forever.
+Collateral summoning
+Ordinary high schooler
+Healing magic used for punching
+Demon combat instructor
+Training montage
+
+problem | Three bored prodigies accept an invitation to a world of high-stakes games.
+Summoned by a letter
+Bored prodigy
+Nullifies all magic; Bare fists
+Rabbit folk
+Duels are legally binding

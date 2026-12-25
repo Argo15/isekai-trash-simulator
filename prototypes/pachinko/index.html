@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Soul Pachinko</title>
+<meta name="claude:search" content="A pachinko game about isekai stories. The player fires souls up a glossy candy-coloured Japanese arcade board; the pocket each one lands in decides how a life ends, who they wake up as, their cheat, who they meet and what happens. Five pulls can recreate the story of a real isekai series. Also: trope gacha, pinball, plinko.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;700;800&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="cabinet" aria-label="Pachinko machine">
+    <header>
+      <h1>Soul Pachinko</h1>
+      <p class="tray"><b id="souls">0</b> souls</p>
+    </header>
+    <p id="ticker" class="ticker" aria-live="polite"></p>
+    <canvas id="board" aria-label="Pachinko board. Press the board or the fire button to launch a soul."></canvas>
+    <ol id="cups" class="cups" aria-label="What each pocket holds"></ol>
+    <div class="controls">
+      <label class="dial" for="power"><span>Power</span><input id="power" type="range" min="0" max="100" value="35"></label>
+      <button id="left" class="small" type="button" aria-label="Nudge left">◀</button>
+      <button id="fire" class="fire" type="button">Fire</button>
+      <button id="right" class="small" type="button" aria-label="Nudge right">▶</button>
+      <button id="shuffle" type="button" aria-label="Swap the pockets for 3 souls">Swap<small>3 souls</small></button>
+    </div>
+  </section>
+
+  <aside>
+    <section class="life">
+      <h2 id="lifeNo">Life 1</h2>
+      <ol id="slots"></ol>
+      <p id="scent" class="scent"></p>
+    </section>
+    <nav>
+      <button id="openAlbum" type="button">Stories <span id="albumCount"></span></button>
+      <button id="openHelp" type="button">How to play</button>
+      <button id="sound" type="button" aria-pressed="true">Sound on</button>
+    </nav>
+  </aside>
+</main>
+
+<dialog id="result" aria-labelledby="resTitle">
+  <div id="confetti" aria-hidden="true"></div>
+  <p id="resKicker" class="kicker"></p>
+  <h2 id="resTitle"></h2>
+  <p id="resLine"></p>
+  <ol id="resTropes"></ol>
+  <p id="resPay" class="pay"></p>
+  <button id="next" class="fire" type="button">Next life</button>
+</dialog>
+
+<dialog id="album" aria-labelledby="albumTitle">
+  <h2 id="albumTitle">Stories you have recreated</h2>
+  <p id="albumNote"></p>
+  <ul id="albumList"></ul>
+  <button class="close" type="button">Back to the machine</button>
+</dialog>
+
+<dialog id="help" aria-labelledby="helpTitle">
+  <h2 id="helpTitle">How to play</h2>
+  <p>Hold Fire, or hold the board where you want the soul to drop. Each soul costs one. The first to land in a pocket decides the next part of this life. Five pockets make a life.</p>
+  <p>If the first three or four pulls all fit one real isekai, the machine calls reach (リーチ) and opens the pocket that continues it. Match all five and the story is yours.</p>
+  <p>Keys: space fires, left and right arrows nudge, up and down change the power, S swaps the pockets.</p>
+  <p>This machine is rigged in your favour: most pockets are filled from stories close to the life you have. Any trope can still turn up.</p>
+  <label class="check" for="honest"><input id="honest" type="checkbox"><span>Honest machine. Every pocket is a blind draw. Chance of a real story: <b id="odds"></b>.</span></label>
+  <p class="fine">Which tropes belong to which series comes from general knowledge and has not been checked episode by episode.</p>
+  <button id="reset" type="button">Start over and clear everything</button>
+  <button class="close" type="button">Back to the machine</button>
+</dialog>
+
+<script src="data.js"></script>
+<script src="rules.js"></script>
+<script src="physics.js"></script>
+<script src="draw.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
