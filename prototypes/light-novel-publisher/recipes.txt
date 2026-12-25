@@ -1,0 +1,58 @@
+# The real isekai that a manuscript can turn into.
+# key | extra tropes, separated by ; | what the book is
+# The key comes from data/works.txt. A trope counts for a series if the catalogue tags it with that
+# series, or if it is named here. Every series needs at least one trope for each of the five lines.
+slime | | A stabbed office worker wakes up as a slime, eats a storm dragon's prison and ends up running a country of monsters.
+overlord | Forbidden necromancy; Ring of status concealment | The game servers never shut down, and a guild leader is stuck as a skeleton whose staff think everything he does is a master plan.
+rezero | | A shut-in in a tracksuit cannot fight, but every time he dies he starts again, and he cannot tell anyone.
+konosuba | | A gamer dies embarrassingly, drags a useless goddess along and forms the worst party in the starter town.
+mushoku | | A shut-in dies pushing strangers clear of a truck, is reborn as a baby and tries to live properly this time.
+shield | | One of four summoned heroes gets only a shield, is framed on day three and trusts nobody but a kid and a large bird.
+tanya | | An atheist salaryman insults God on a train platform and is reborn as a small girl in a very large war.
+spider | | A classroom explodes and one student wakes up as the weakest spider in the worst dungeon, narrating all of it.
+bookworm | | A book lover is reborn as a sickly commoner in a world where books cost a fortune, so she sets out to make them.
+arifureta | | A bullied boy with a crafting class is dropped into the abyss, eats what lives there and climbs out with guns.
+ngnl | | Two undefeated gaming siblings are invited to a world where every conflict is settled by a game.
+failframe | | A goddess throws out the student with the lowest rank. His useless status effects never miss.
+bakarina | Light magic for one person per century | A noble girl bumps her head, realises she is a game's villainess and prepares for exile by learning to farm.
+sao | Shut-in gamer; Clearing it solo; Knight captain, soft inside; AI or spirit adviser | Ten thousand players are locked in a game of a hundred floors, where losing means dying.
+smartphone | Rescued twins; Polygamy is conveniently normal; Wives hold a council; Accidental harem; Accidentally founding a nation | God hits a boy with lightning by mistake, says sorry and lets him keep his phone.
+deathmarch | Three days without sleep; Exhausted office worker; Turned young again; Minimap; Skill points hoarded forever; Stat overflow; Freed captives who refuse to leave; Travelling with no destination | A programmer naps during a crunch, wakes up inside his own work and goes sightseeing at level 310.
+diablo | Reflects everything; Elf archer who warms up slowly; Cat folk; Slave collar removed | A gamer is summoned as his own demon lord character. He cannot talk to people, so he does the voice.
+campfire | Exhausted office worker; Foodie above all | A bystander caught in a hero summoning can order groceries from Japan. A legendary wolf signs up for dinner.
+farming | Middle-aged nobody; Turned young again | A man who died after a long illness asks for a healthy body and a farm. The forest around it is lethal. The farm is fine.
+slimes300 | Dragon in human form; Blue slime; Household of misfits; "I only want a quiet life" | An overworked woman becomes an immortal witch, kills a few slimes a day and is the strongest person alive by accident.
+sasaki | Exhausted office worker; Middle-aged nobody | A tired office worker buys a pet sparrow. It is a great sage, and there is money in shipping sugar between worlds.
+bear | One player stuck, nobody else | A shut-in gamer lands in another world, where her strength is entirely in her bear onesie.
+average | Died saving a stranger; Wants to be average; Faked stats; Magic is imagination; Merchant's shrewd daughter; Royal magic academy | A gifted girl asks to be average next time. The average was taken between a human and an elder dragon.
+paladin | Waking up as a baby; Demon sword that drinks blood; Proficiency through repetition; Ruined capital reclaimed by forest | A boy is raised by three undead in a dead city, then leaves to serve a goddess few remember.
+grandchild | Truck-kun; Waking up as a baby | A baby found by a retired hero grows up with no idea that his magic, or his common sense, is unusual.
+sword | Truck-kun; Slave collar removed; Curry | A man wakes up as a sword, teaches himself to fly and adopts the cat girl who picks him up.
+vending | Giant toads; Instant noodles; Energy drink; Convenience store nostalgia; Marketing in a world without it | A man who loved vending machines is crushed by one and becomes one, carried through a dungeon by a very strong girl.
+seventh | Waking up as a baby; Infinite mana; Magic made from scratch; Head maid with combat rank; Cute boy mistaken for a girl; Library tower | A sorcerer with no talent is reborn as a prince with far too much, and nobody makes him do politics.
+tsukimichi | Ordinary high schooler; Infinite mana | A goddess calls a boy ugly and drops him at the edge of the world, where a dragon and a spider adopt him.
+cautious | Hero summoning ritual; Cautious to a fault; Faked stats; Goddess slumming it; Training montage; Destroying the entire battlefield | A goddess summons a hero with incredible stats who will not leave the room until he is perfectly prepared.
+uncle | Log of everything that happened; The one who fell first; Elf archer who warms up slowly | An uncle wakes from a seventeen-year coma with magic, a grudge about consoles and no idea that the elf liked him.
+shadow | Truck-kun; Weapon with a thousand forms; Shadow magic | A boy invents an evil cult so he can fight it from the shadows. The cult is real. He is the last to know.
+assassin | Killed by your own side; Elite assassin; Magic made from scratch; Magic gun; Devoted maid; Chocolate; Marketing in a world without it | A betrayed assassin is hired by a goddess, reborn into a noble family and told to kill the hero.
+instantdeath | Bus full of classmates; The unmarked nobody; Strongest from the first page; Classmate from Earth; Left as monster bait | A class trip is dragged to another world. The boy they leave behind can end anything by wanting it to.
+mobs | Starship found on arrival; System with an attitude; AI or spirit adviser; Duels are legally binding; Royal magic academy | A man is reborn as an extra in his sister's dating game, finds the pay-to-win airship and picks fights with princes.
+level99 | Reborn in a romance game; Villainess with a bad ending; Baby dragon imprinting; Hidden boss villainess | The hidden boss of a dating game wants a quiet life. She also could not resist grinding to level 99.
+penelope | Reborn in a romance game; Villainess with a bad ending; Freed captives who refuse to leave | A player wakes up in a game's hard mode, where the affection meters start low and every man can kill her.
+lout | Barrier magic does everything; Baby dragon imprinting; "I only want a quiet life" | A reader wakes up as a count's useless son who gets beaten up early on. He plans to nap. He keeps saving people.
+iruma | Too nice for this world; Dodge everything, explain everything | A boy who cannot say no is sold to a demon, who dotes on him and enrols him in demon school.
+saint | The saint; Exhausted office worker; Healing potion; Knight captain, soft inside; Herb garden | Two women are summoned as the saint. The one they ignore goes to work in a herb institute, and she is the real one.
+pharmacy | Creation magic; Queen who actually runs it | An overworked pharmacologist is reborn into a family of court physicians and brings real medicine with him.
+knights | Truck-kun; Dwarf who drinks and hammers | A programmer who builds model robots is reborn in a world with real ones, and is thrilled.
+skeleton | Space magic; Dark elves | A gamer wakes up as his own character, a skeleton in splendid armour, and tries very hard not to be noticed.
+leadale | Stats page that fills a page; Time ran differently; Getting drunk on one sip | A girl on life support wakes up in her game two hundred years later, and meets the children she once made as helpers.
+remonster | Stabbed by a stranger; Goblin; Devour; Goblin platoon; Eating the monster | A man is reborn as a goblin with a short life ahead, but he gains the powers of whatever he eats.
+realist | Hero summoning ritual; Librarian or scribe; Tomboy princess; King who bows to the hero | A summoned hero is handed the crown and fixes the kingdom with budgets, broadcasts and a taste for octopus.
+gate | Dark elves; Elf archer who warms up slowly | A gate opens in Ginza. The army that comes out meets a modern one, and an off-duty fan of manga is sent through.
+grimgar | Thief with morals | Strangers with no memory of home become the weakest team in town. Killing a single goblin nearly breaks them.
+zero | Ordinary high schooler; Rusty sword that is not rusty | A failing mage summons a familiar and gets a boy from Tokyo. He gets a straw bed and an old talking sword.
+inuyasha | Ordinary high schooler; Dog and wolf folk | A schoolgirl falls down the family well into the age of demons, breaks a jewel and commutes back for exams.
+kemono | Hero summoning ritual; Dog and wolf folk | A masked wrestler is summoned to slay beasts, suplexes the princess who asked and opens a pet shop.
+healing | Collateral summoning; Ordinary high schooler; Training montage | A bystander at a hero summoning turns out to be a healer, and is taken away by a rescue team that trains like a prison.
+loghorizon | Everyone online got taken; Smug tactician; Enchanter; Quiet kuudere with a blade; Hamburger | Thirty thousand players are stuck in a game. A strategist fixes it with contracts, alliances and food that tastes of something.
+fabiniku | Random god with bad intentions; Absolute charm; Best friend in a new body; Mutual pining | Two friends in their thirties are sent to another world, one of them now a goddess of beauty. They must not fall in love.
