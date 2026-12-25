@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trope Junkyard</title>
+<meta name="claude:search" content="A claw crane game set in a stop-motion clay and cardboard junkyard. The player digs discarded isekai anime tropes out of a heap and bolts six of them onto a rack to build a story, which can turn out to be a real series. A crane machine, physics heap and deduction puzzle in one; prototype for Isekai Trash Simulator.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="yard" tabindex="0" aria-label="The junkyard. Arrow keys move the crane, space drops the claw."></canvas>
+<header>
+  <h1>Trope Junkyard</h1>
+  <nav><button id="shelf-open">Shelf <b id="shelf-count"></b></button><button id="sound" aria-pressed="true">Sound on</button></nav>
+</header>
+<p id="bubble" role="status">The first load is on its way.</p>
+<section id="controls" hidden>
+  <p id="aim"></p>
+  <div class="row">
+    <span id="grabs"></span>
+    <button id="drop" class="main">Drop the claw</button>
+    <button id="auto">Let the crane decide</button>
+    <button id="press" class="main" hidden>Press the story</button>
+  </div>
+</section>
+<section id="tag" hidden aria-live="polite">
+  <p id="tag-slot"></p>
+  <h2 id="tag-name"></h2>
+  <p id="tag-text"></p>
+  <div class="row"><button id="bolt" class="main">Bolt it on</button><button id="toss">Toss it back</button></div>
+  <p id="tag-swap"></p>
+</section>
+<dialog id="result">
+  <div class="cover"><img id="cover-art" alt=""><h2 id="cover-title"></h2><span id="stamp"></span></div>
+  <div class="report">
+    <h3 id="verdict"></h3>
+    <p id="verdict-text"></p>
+    <ol id="receipt"></ol>
+    <button id="again" class="main">Bring another load</button>
+  </div>
+</dialog>
+<dialog id="shelf">
+  <div class="head"><h3>Recovered stories</h3><button id="shelf-close">Close</button></div>
+  <p>Real series that turn up in the trash. The number is the most parts you have matched in one story.</p>
+  <ul id="spines"></ul>
+</dialog>
+<script type="module" src="game.js" onerror="document.getElementById('bubble').textContent='The crane did not load. Check the connection and reload.'"></script>
+</body>
+</html>

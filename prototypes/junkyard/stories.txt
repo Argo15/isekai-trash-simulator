@@ -1,0 +1,204 @@
+# Real isekai, broken down for parts. A story is recovered when all six slots hold one of its parts.
+# ## series key from data/works.txt
+# slot: trope name; another trope that also counts
+# Tropes tagged with the series in data/tropes also count, in whichever slot they belong to.
+
+## konosuba
+exit: Tractor mistaken for a truck; White void with a desk
+hero: Shut-in gamer; Petty and proud of it
+cheat: Absurd luck stat; Explosion magic specialist
+pal: Useless goddess; Masochist crusader
+foe: Guild debts; Giant toads; Mechanical destroyer fortress
+goal: Haunted mansion going cheap; Sleeping in the stables
+
+## rezero
+exit: "So this is an isekai"; Tracksuit and a convenience store bag
+hero: Crybaby who gets up anyway; Truly weak and staying that way
+cheat: Return by death
+pal: Talking cat with a contract; Half-elf treated badly
+foe: Archbishop of madness; White whale of the fog; Witch who likes you too much
+goal: The loop; Lap pillow
+
+## slime
+exit: Stabbed by a stranger
+hero: Slime
+cheat: Devour; Name-giving grants power
+pal: Goblin platoon; AI or spirit adviser
+foe: Orc king; Demon lord council
+goal: Accidentally founding a nation; City built by the hero
+
+## overlord
+exit: The servers never shut down
+hero: Skeleton; Secretly terrified
+cheat: Strongest from the first page; Emotions flattened by the new body
+pal: Fanatic subordinates; Yes-man strategist
+foe: Lizardmen of the marsh
+goal: Great tomb as a headquarters
+
+## mushoku
+exit: Truck-kun; Pushed someone out of the way; Waking up as a baby
+hero: Trauma-driven shut-in
+cheat: Chantless casting; Draining mana until you faint
+pal: Blue-haired tutor; Childhood friend with first claim
+foe: Mocked by your guide god; Demon continent
+goal: Actually married by the middle
+
+## tanya
+exit: Train platform push
+hero: Devout atheist; Grown man reborn as a girl
+cheat: Flying artillery mage; Magic circles in layers
+pal: Being X
+foe: War between neighbours; Modern tactics meet cavalry
+goal: "I only want a quiet life"
+
+## spider
+exit: Classroom explosion
+hero: Spider; Polite face, screaming thoughts
+cheat: Evolution choice screen; Stats page that fills a page
+pal: The world administrator
+foe: Death spider queen; The system itself
+goal: Two timelines reveal
+
+## shield
+exit: Mass summoning of four heroes; Hero summoning ritual
+hero: The shield nobody wanted; Hates everyone equally
+cheat: Rage series armour; Legendary weapon stuck to your arm
+pal: Kid who grows up too quickly; Giant ride-on bird
+foe: Princess who lies; Framed for a crime
+goal: Trial by combat; Queen who actually runs it
+
+## bakarina
+exit: Bump on the head; Reborn in a romance game
+hero: Villainess with a bad ending; Oblivious to love
+cheat: Farming as an exile plan; Throwing toy snakes
+pal: Adopted brother with feelings; Saintly original heroine
+foe: Death flags
+goal: Accidental harem; Graduation ceremony
+
+## bookworm
+exit: Crushed by a bookshelf
+hero: Librarian who never started the job; Book fanatic
+cheat: Commoner with a noble's mana
+pal: Little sister worship
+foe: Mana poisoning; Commoners cannot use magic
+goal: Paper and printing
+
+## arifureta
+exit: Glowing circle under the classroom
+hero: Synergist or alchemist; Cold after betrayal
+cheat: Stat gain from eating monster meat; Magic pistols
+pal: Vampire girl from a sealed coffin; Rabbit that kicks like artillery
+foe: Pushed into the abyss; Bored god
+goal: Whole class sees what you became; God is defeated
+
+## sao
+exit: Log out button missing; The headset is the trap
+hero: Beta tester advantage; All-black longcoat
+cheat: Dual wielding
+pal: Knight captain, soft inside; Adopted daughter
+foe: Dying here means dying there
+goal: Floating steel castle of a hundred floors
+
+## ngnl
+exit: Mysterious message with a yes button; Falling from the sky
+hero: Sibling gaming duo; Smug tactician
+cheat: Fight decided by a game
+pal: Princess who is a gamer at heart
+foe: Humans, rarest and weakest; Everybody is the strongest
+goal: Land of eternal game laws; Becomes the king
+
+## smartphone
+exit: Struck by lightning by mistake; Tatami room in the clouds
+hero: Too nice for this world
+cheat: Working smartphone; All elements at once
+pal: Wives hold a council
+foe: Rescuing a carriage from bandits
+goal: Floating city; Wedding with every cast member
+
+## campfire
+exit: Collateral summoning
+hero: Foodie above all
+cheat: Online shopping
+pal: Fenrir who works for meals; Slime that cleans the plates
+foe: Eating the monster
+goal: Karaage; Travelling with no destination
+
+## slimes300
+exit: Death by overwork
+hero: Maxed by accident; Exhausted office worker
+cheat: Eternal youth
+pal: Dragon in human form; Adopted daughter
+foe: Blue slime
+goal: Vow never to overwork again; Cottage at the edge of the woods
+
+## farming
+exit: Long illness
+hero: Farmer
+cheat: Perfect farming tool; Farming with a divine tool
+pal: Wolf pack at the door; Spider who weaves clothes
+foe: The forest nobody returns from
+goal: Founding a village
+
+## failframe
+exit: Goddess dumps the weak one
+hero: The background character
+cheat: Status effect stacking; Weak skill that is secretly broken
+pal: Runaway princess
+foe: Goddess who is the true enemy
+goal: Revenge list
+
+## gate
+exit: Gate in the middle of the city
+hero: Soldier who loves anime
+cheat: Summoned tank column; Rocket launcher from home
+pal: Gothic black dress of the priestess
+foe: Racist human-supremacy empire
+goal: Japanese army is very impressive; Refugees become citizens
+
+## shadow
+exit: Truck-kun
+hero: Role-play addict; Overpowered and hiding it
+cheat: "I am atomic"
+pal: Seven shadows
+foe: Cult of the sealed one
+goal: Misunderstanding comedy
+
+## vending
+exit: Crushed by a vending machine
+hero: Vending machine
+cheat: Barrier magic does everything
+pal: Porter
+foe: Boss room doors
+goal: The town learns to like you; First honest wages
+
+## zero
+exit: Summoned as a familiar
+hero: Ordinary high schooler
+cheat: Contract tattoo
+pal: Tsundere noble mage; Talking weapon
+foe: War between neighbours
+goal: First kiss with side effects
+
+## athy
+exit: Reborn in the novel I read last night; Reborn before page one
+hero: Neglected princess
+cheat: Baby reincarnator charm offensive
+pal: Devoted maid
+foe: Emperor everyone fears
+goal: Cold father thaws; "Papa" spoken for the first time
+
+## inuyasha
+exit: The well at the family shrine
+hero: School uniform in the wilderness
+cheat: Rusty sword that is not rusty
+pal: Dog and wolf folk
+foe: Love across lifetimes
+goal: Shattered jewel hunt; Commutes forever
+
+## oz
+exit: Tornado airlift
+hero: Animal lover
+cheat: Boots of speed
+pal: Household of misfits
+foe: Winged folk
+goal: Chooses to go home
