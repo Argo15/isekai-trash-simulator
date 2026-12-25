@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worldbrew Cottage</title>
+<meta name="claude:search" content="A cosy alchemy game about isekai tropes, painted as a watercolour storybook. The player gathers random tropes as ingredients, grinds pairs together in a mortar, and brews six at a time in a cauldron to make illustrated fantasy worlds. The right six recreate the story of a real isekai series, collected in an almanac. Similar to potion-brewing, crafting and combination-discovery games.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Delius&family=Delius+Swash+Caps&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Worldbrew Cottage</h1>
+  <nav aria-label="Rooms">
+    <button id="nav-cottage" data-act="go" data-v="cottage">Cauldron</button>
+    <button id="nav-gather" data-act="go" data-v="gather">Gather</button>
+    <button id="nav-almanac" data-act="go" data-v="almanac">Almanac</button>
+  </nav>
+  <p id="status" role="status"></p>
+</header>
+<main id="main">
+  <section id="cottage">
+    <div id="stage">
+      <div id="room"><canvas id="painting" width="1400" height="620" role="img" aria-label="A cottage at dusk with a cauldron over the fire"></canvas><canvas id="brew" width="300" height="76" aria-hidden="true"></canvas><div id="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div id="tags"></div>
+      <div id="brewbar"></div>
+    </div>
+    <div id="bench">
+      <div id="shelfside"><div class="row"><h2>Your shelf</h2><p id="count"></p></div><div id="filters" role="group" aria-label="Show one kind of ingredient"></div><div id="shelf"></div></div>
+      <aside><div id="hand"></div><div id="mortar"></div></aside>
+    </div>
+  </section>
+  <section id="gather" hidden>
+    <h2>Where will you gather?</h2>
+    <p class="lead">Each trip brings home three ingredients, picked at random from that place.</p>
+    <div id="haul" aria-live="polite"></div>
+    <div id="places"></div>
+  </section>
+  <section id="almanac" hidden></section>
+  <p id="loading">Lighting the fire…</p>
+</main>
+<dialog id="world" aria-labelledby="world-title"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

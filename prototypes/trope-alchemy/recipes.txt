@@ -1,0 +1,308 @@
+# Real stories the cauldron can recreate.
+# = work key (from data/works.txt) | nickname shown before it is found | riddle | what it was, once found
+# Then one line per kind of ingredient. Any trope on the line counts, and so does any trope of that kind
+# the catalogue already links to the series.
+
+= konosuba | The Crying Goddess | He could have asked for any treasure in heaven. He pointed at the clerk. | A shut-in dies of embarrassment, drags a goddess down with him, and forms the worst good party in the starter town.
+crossing: Tractor mistaken for a truck; White void with a desk; Useless goddess; Pick one gift; Mocked by your guide god
+hero: Shut-in gamer; Petty and proud of it; Truly weak and staying that way; Jersey tracksuit as legendary gear
+gift: Explosion magic specialist; Absurd luck stat; Embarrassing chant; Skill theft
+company: Masochist crusader; Party debtor; Party idiot; Goddess slumming it; Dullahan; Giant toads
+land: Starter town; Guild registration; Guild debts; Haunted mansion going cheap; Emergency quest bell
+turn: Sleeping in the stables; Goddess crying over debt; Property damage invoice; "Steal!"; First honest wages
+
+= rezero | The Boy Who Wakes Again | He carries his shopping, a bad joke, and every ending he has already lived through. | Subaru dies, wakes at an earlier moment, and pays for every happy outcome with ones only he remembers.
+crossing: Tracksuit and a convenience store bag; "So this is an isekai"; Phone at twelve percent
+hero: Crybaby who gets up anyway; Truly weak and staying that way; Jersey tracksuit as legendary gear; Shut-in gamer; Silver hair means important
+gift: Return by death; Spirit contract; Save and load
+company: The one who fell first; Appletree fruit seller; Half-elf treated badly; Archbishop of madness; White whale of the fog; Talking cat with a contract; Witch who likes you too much
+land: Curse on speaking the truth; Seven sins, seven somebodies; Dream meeting place; Kingdom, empire, holy state
+turn: The loop; Mental breakdown; Lap pillow; Isekai as punishment; Going back for one person
+
+= slime | The Smallest Conqueror | He was stabbed, he rolled into a cave, and he made a friend of the weather. | Rimuru is reborn as a slime, befriends a storm dragon, and accidentally founds a nation of monsters.
+crossing: Stabbed by a stranger; The voice in the dark; Died saving a stranger
+hero: Slime; Exhausted office worker; Finally gets a human form; Eating enemies to learn skills; Too nice for this world
+gift: Devour; Name-giving grants power; "System message" voice; Mass sacrifice evolution; Awakening at the edge of death
+company: Storm dragon in a cave; Goblin platoon; AI or spirit adviser; Demon lord council; Ogre warband; Orc king; Primordial demon
+land: Crystal cave; City built by the hero; Neutral city of all races; Endless sea of trees
+turn: Founding a village; Accidentally founding a nation; Town built on monster labour; A companion dies and comes back
+
+= overlord | The Skull on the Throne | The game was meant to end at midnight. His staff had other plans, and so must he, apparently. | Momonga stays logged in at the shutdown and becomes the undead ruler his devoted guards believe him to be.
+crossing: The servers never shut down; Woke up as my main; Log out button missing
+hero: Skeleton; Secretly terrified; Has no problem with killing; Strongest from the first page; Emotions flattened by the new body; Skull for a head; Lonely undead
+gift: Forbidden necromancy; Instant death; Magic circles in layers; Demon lord's crown; Infinite mana
+company: Fanatic subordinates; Yes-man strategist; Skeleton labour force; Head maid with combat rank; Lizardmen of the marsh; Butler who can do anything
+land: Great tomb as a headquarters; Night belongs to the undead; Kingdom, empire, holy state; Throne room with red carpet
+turn: Mistaken for someone much greater; Misunderstanding comedy; "My lord, as expected of you!"; "Impossible, that is a tier ten spell!"
+
+= mushoku | The Boy Who Went Outside | This time he will do it properly, starting with the front gate. | A shut-in reborn as Rudeus tries to live a whole life seriously, from the cradle to old age.
+crossing: Truck-kun; Pushed someone out of the way; Waking up as a baby
+hero: Trauma-driven shut-in; Slow honest training; Shut-in gamer; Middle-aged nobody; Veteran mind in a child's body
+gift: Chantless casting; Draining mana until you faint; Magic eye awakens; Water is the weak element
+company: Blue-haired tutor; Childhood friend with first claim; Tsundere noble mage; Bored god; Dragon who remembers the truth
+land: Demon continent; Royal magic academy; Memory of home fades; Great plains with one road
+turn: Actually married by the middle; Time skip; Wives hold a council; Slow start, web novel pacing; Dies old and is met
+
+= shield | The Hero Nobody Clapped For | Four were called. Three were cheered. One was handed the bill. | Naofumi is summoned as the Shield Hero, framed, shunned, and builds his own family on the road.
+crossing: Hero summoning ritual; Mass summoning of four heroes; Book that swallows its reader
+hero: The shield nobody wanted; Hates everyone equally; Cold after betrayal
+gift: Weakest hero weapon; Rage series armour; Shield bash main damage; Legendary weapon stuck to your arm; Reflects everything
+company: Kid who grows up too quickly; Giant ride-on bird; Princess who lies; Hero who thinks it is still a game; Weapon shop uncle; Queen who actually runs it; Tortoise with a country on its back
+land: Slavery is legal; Heroes get a stipend; Slave market; Demi-humans have no rights
+turn: Framed for a crime; Trial by combat; Public vindication; Stampede
+
+= sao | The Floating Castle | The way out is up. It is a hundred floors up. | Ten thousand players are locked in a death game, and a lone swordsman climbs to the exit.
+crossing: Log out button missing; The headset is the trap; Beta tester advantage
+hero: All-black longcoat; Shut-in gamer; Protagonist black hair; Ordinary high schooler
+gift: Dual wielding; Friend list; Level cap; Black katana
+company: Party idiot; Knight captain, soft inside; Self-proclaimed rival; The world administrator; Merchant who bets on the hero
+land: Floating steel castle of a hundred floors; Hundred-floor labyrinth; Dying here means dying there; Boss room doors; Safe room
+turn: "This is not a game"; Actually married by the middle; Everyone lends their power; Mutual destruction, survived; Chooses to go home
+
+= loghorizon | The Man With Glasses and a Plan | Death was cured. Boredom, taxes and bad food were not. | Thirty thousand players wake inside their old game, and Shiroe builds them a government.
+crossing: Everyone online got taken; Woke up as my main; The servers never shut down
+hero: Smug tactician; Glasses that go white; Shut-in gamer
+gift: Enchanter; Support from the back row; Friend list; Minimap
+company: Loyal knight with one lady; Reformed assassin; Team mother healer; Cat folk; Muscle priest
+land: Resurrection exists, terms apply; Memory of home fades; Ruins of modern Tokyo; Clan recruitment rush
+turn: Raid with a planning table; Hamburger; Peace summit; School for everyone; Marketing in a world without it
+
+= ngnl | The Siblings Who Never Lose | No blood, no war. Somebody shuffle. | Two unbeatable gamer siblings are invited to a world where every dispute is settled by a game.
+crossing: Mysterious message with a yes button; Falling from the sky; Random god with bad intentions
+hero: Sibling gaming duo; Smug tactician; Shut-in gamer; Bored prodigy
+gift: Fight decided by a game; Gambler; Reflects everything
+company: Princess who is a gamer at heart; Bored god; Humans, rarest and weakest; Winged folk; Beast people treated as lesser
+land: Land of eternal game laws; Casino with a rigged table; Neutral city of all races; No war for a thousand years
+turn: Playing cards; Victory by loophole; Hero and demon lord swap sides; Hostile takeover of a dungeon
+
+= tanya | The Tiny Major | She wanted a desk job. She wrote such an excellent report about it. | An unbelieving manager is reborn as a girl in a world at war, and promoted towards the front line.
+crossing: Train platform push; Waking up as a baby; Random god with bad intentions; Mocked by your guide god
+hero: Devout atheist; Grown man reborn as a girl; Child in an officer's uniform; Tanya grin; Veteran mind in a child's body; Orphan at the church
+gift: Flying artillery mage; Magic circles in layers; Limit break; Runes and circuits
+company: Being X; Mad court scientist; Soldier with a fiancée; Fanatic subordinates
+land: Gods need belief to live; Border fortress; Kingdom, empire, holy state; Snowfield of the north
+turn: Modern tactics meet cavalry; War between neighbours; Mistaken for someone much greater; Lone figure against an army; Misunderstanding comedy
+
+= spider | The Cheerful Girl in the Dark | Eight legs, no friends, and a running commentary. | A classroom is reborn, one of them as a baby spider at the bottom of a monstrous labyrinth.
+crossing: Classroom explosion; Bus full of classmates; Waking up as a baby
+hero: Spider; Evolution choice screen; Polite face, screaming thoughts; Eating enemies to learn skills
+gift: Stats page that fills a page; Learning by being hit; Strings and wires; Appraisal; Status effect stacking; Titles that give bonuses
+company: The world administrator; The system itself; Death spider queen; Demon lord is a small girl; Another reincarnator
+land: Hundred-floor labyrinth; Falling to the lowest floor; Training camp in the abyss; Souls get recycled
+turn: Two timelines reveal; Internal monologue louder than the action; Eating the monster
+
+= bookworm | The Girl Without a Library | There were no books. Fine. First, find a tree. | Myne is reborn frail and poor in a world where books belong to nobles, so she invents her own.
+crossing: Crushed by a bookshelf; Fever that brings the memories back; Coma of three days
+hero: Book fanatic; Librarian who never started the job; Commoner with a noble's mana; Slum child who remembers Earth
+gift: Mana poisoning; Librarian or scribe
+company: Little sister worship; Merchant's shrewd daughter; Merchant who sees gold in soap; Parents who know and love you anyway; Strict etiquette instructor
+land: Commoners cannot use magic; Library tower; Circular walled capital; Mana comes with noble blood; Merchant guild headquarters
+turn: Paper and printing; Soap and shampoo; Learning to read; Craftsman's obsession
+
+= bakarina | The Lady With the Hoe | Every road leads to doom, so she planted turnips along all of them. | Katarina remembers she is a game's villainess and dodges doom by farming and being kind.
+crossing: Bump on the head; Reborn in a romance game; Nobody told me there was a sequel
+hero: Villainess with a bad ending; Oblivious to love; The villainess before the fall; Sharp villainess eyes
+gift: Affection meter; Farmer; Dialogue options
+company: Fan club; Adopted brother with feelings; Saintly original heroine; Heroine who picks the villainess
+land: Royal magic academy; Secret garden behind the palace; Nobles must attend the academy; Library where the prince hides
+turn: Death flags; Farming as an exile plan; Throwing toy snakes; Council of selves in her head; Accidental harem; Graduation ceremony
+
+= smartphone | Full Bars in Fairyland | God was very sorry about the lightning. God also does phone support. | Touya is killed by mistake and sent on with an apology, every element, and a working smartphone.
+crossing: Struck by lightning by mistake; Tatami room in the clouds; God kneels to apologise; Pick one gift
+hero: Too nice for this world; Ordinary high schooler; Smartphone; Overpowered but clueless
+gift: Working smartphone; All elements at once; Item box; Minimap; Teleport network
+company: Runaway princess; Duke who respects competence; Doll people
+land: Floating islands; Japan-like eastern country; Polygamy is conveniently normal; Skipping three ranks at once
+turn: Accidental harem; Becomes the king; Accidentally founding a nation; Reversi; Wedding with every cast member
+
+= arifureta | The One Who Fell | They let him drop. He came back with a different haircut and a motorbike. | Hajime is betrayed into the depths of a labyrinth and returns armed, white-haired and very annoyed.
+crossing: Glowing circle under the classroom; Field trip to the tower; Goddess dumps the weak one
+hero: Bullied kid; White hair from trauma; Cold after betrayal; Teacher sent with the class; Eyepatch hiding nothing
+gift: Synergist or alchemist; Magic gun; Stat gain from eating monster meat; Limit break; Magic pistols; Magic motorbike
+company: Vampire girl from a sealed coffin; Rabbit folk; Classmate drunk on power; Bored god; Dragon in human form
+land: Bottomless ravine; Falling to the lowest floor; Hundred-floor labyrinth; Hidden room behind a wall
+turn: Pushed into the abyss; Whole class sees what you became; God is defeated; Brings someone back; Betrayal from inside
+
+= tsukimichi | Too Plain for Heaven | The goddess took one look and moved him to the desert. | Makoto is rejected by a shallow goddess, dropped at the world's edge, and gathers monsters into a town.
+crossing: Goddess rejects you for being ugly; Goddess dumps the weak one; Falling from the sky
+hero: Still ugly; Strongest from the first page; Plain face that nobody can describe; Ordinary high schooler; Too nice for this world
+gift: Infinite mana; Bow with no arrows; Dragon language; Barrier magic does everything
+company: Dragon in human form; Goddess who is the true enemy; Death spider queen; Masochist crusader; Fanatic subordinates
+land: Personal pocket dimension; Monster wasteland; Trade city run by merchants; Edge of the world waterfall
+turn: Opening a shop; Founding a village; Neighbours who bring vegetables; Trade treaty with monsters
+
+= parttimer | World Domination, Weekends Off | The conqueror will take your order now. | The demon lord flees to Tokyo and discovers a talent for fast food and customer service.
+crossing: Commuter portal; Gate in the middle of the city
+hero: King from another world; Exhausted office worker; Turned into a demon; Strong again after losing it all
+gift: Energy drink; Demon lord's crown; Draining mana until you faint
+company: Demon lord working fast food; Demon lord who wants peace; Yes-man strategist; Demon lord's four generals; Corrupt church; Fallen angel
+land: Ruins of modern Tokyo; Two worlds overlapped
+turn: Reverse isekai; Demon apartment sitcom; Hamburger; First honest wages; Franchise empire
+
+= restaurant | Saturdays Only | A bell rings, and something with wings would like the usual. | Once a week a Western-style diner in Tokyo opens its door to every corner of another world.
+crossing: Restaurant with two front doors; Commuter portal; Gate in the middle of the city
+hero: Professional chef; Foodie above all; Middle-aged nobody; Frilly maid uniform
+gift: Cook; Key with no door; Teleport door in the wardrobe
+company: Dragon lords by colour; Elder dragon asleep under the city; Demons who are just people; Lizardmen of the marsh; Fairies who steal sugar
+land: Western-style diner open on Saturdays; Two worlds overlapped; Neutral city of all races
+turn: Pork cutlet; Curry; Food reaction close-up; Pudding; Karaage; Hamburger
+
+= campfire | Groceries by Magic | The hero business was not for him. He had pork to marinate. | Mukohda slips away from a shady summoning and cooks supermarket food for a very hungry legend.
+crossing: Collateral summoning; Hero summoning ritual; Wake up in a forest
+hero: Exhausted office worker; Foodie above all; The mercenary who refuses the quest; The extra fifth hero
+gift: Online shopping; Item box; Level from cooking; Cook
+company: Fenrir who works for meals; Slime that cleans the plates; Fenrir; Merchant who sees gold in soap; Demi-god of the harvest festival
+land: Herb-gathering quest; Monster materials counter; Goddess church controls healing; Great plains with one road
+turn: Karaage; Travelling with no destination; Eating the monster; Camping gear haul; Refusing the call politely
+
+= farming | One Hoe, One Forest | He asked for good health and somewhere quiet to dig. | Hiraku asks a god for health and a quiet life, then farms a deadly forest into a village.
+crossing: Long illness; God kneels to apologise; Pick one gift; Wake up in a forest
+hero: Hospitalised child; Turned young again; Village boy with a hoe; Too nice for this world
+gift: Perfect farming tool; Farmer; Infinite mana
+company: Spider who weaves clothes; Bee hive partnership; Wolf pack at the door; Vampire girl from a sealed coffin; High elves in the treetops
+land: The forest nobody returns from; Endless sea of trees; Polygamy is conveniently normal
+turn: Farming with a divine tool; Founding a village; Growing vegetables from home; Building a bath; First house
+
+= slimes300 | The Lazy Mountain Witch | Twenty-five a day, every day. It does add up. | An overworked woman retires to a mountain cottage and discovers three centuries of slimes made her strongest.
+crossing: Death by overwork; White void with a desk; Pick one gift
+hero: Exhausted office worker; Maxed by accident; Slime; Overpowered and hiding it; Oversized wizard hat
+gift: Eternal youth; Monsters give experience; Growth cheat; Level cap
+company: Dragon in human form; Adopted daughter; Blue slime; Household of misfits; Rescued twins
+land: Herb-gathering quest; Hidden valley of blossoms; Outsiders age slowly
+turn: Vow never to overwork again; "I only want a quiet life"; Cottage at the edge of the woods; Everyone is at the table
+
+= inuyasha | Down the Old Well | Homework on one side, demons on the other, and a jewel in far too many pieces. | Kagome falls through a shrine well into a warring past and hunts jewel shards with a half-demon.
+crossing: The well at the family shrine; Tunnel that was not there yesterday; Commuter portal
+hero: Ordinary high schooler; Half-demon arm; Silver hair means important; School uniform with magic trim
+gift: Shattered jewel hunt; Pieces of the sealed object; Weapon with a thousand forms; Demon sword that drinks blood; Bow with no arrows
+company: Fox folk with a shrine; Dog and wolf folk; Nine-tailed fox in small size; Oni; Big brother figure
+land: Japan-like eastern country; Curses follow bloodlines; Two worlds overlapped
+turn: Commutes forever; Love across lifetimes; Jealousy episode
+
+= spirited | The Girl Who Kept Her Name | Do not eat the food. Do not forget what you are called. Do scrub the floors. | Chihiro works in a bathhouse for spirits to save her parents and find her way home.
+crossing: Tunnel that was not there yesterday; Fog on the mountain road; Falling down the shrine steps
+hero: Crybaby who gets up anyway; Truly weak and staying that way; Too nice for this world; Stubborn no-killing rule
+gift: Janitor; Household magic taken too far; Contract tattoo; Dragon transformation
+company: Dragon in human form; Witch who likes you too much; Fairies who steal sugar; Mascot with a sword-sized appetite
+land: Bathhouse of the gods; Bathhouse of absurd size; Spirit realm; Hot spring inn; Memory of home fades
+turn: Name erased from the records; First honest wages; Dream with a souvenir; Goes home changed; Chooses to go home
+
+= alice | Late for Tea | She followed a rabbit, and it all got curiouser. | Alice tumbles down a rabbit hole into a land ruled by nonsense and a very cross queen.
+crossing: Rabbit hole; Through the mirror
+hero: Believes everything is a dream; Rude to royalty; Bored prodigy
+gift: Transformation medicine; Poison that tastes nice
+company: Rabbit folk; Talking cat with a contract; Emperor everyone fears; Mushroom men; Divine beast mistaken for a stray
+land: Dream meeting place; Mirror world; Secret garden behind the palace; Greenhouse for secret meetings
+turn: It was a dream; Tea party ambush; Afternoon tea with former enemies; Shrunk to doll size; Playing cards
+
+= narnia | Behind the Winter Coats | They grew up, ruled for years, and were home before lunch. | Four children step through a wardrobe into a frozen country that has been waiting for them.
+crossing: Back of the wardrobe; Grandfather's old house; Hero summoning ritual
+hero: The king nobody expected; The one true hero; Hot-blooded optimist
+gift: Healing potion; Bow with no arrows; Holy sword in a stone; Teleport door in the wardrobe
+company: Witch who likes you too much; Traitor with sincere regrets; Giants who whisper; Beast people treated as lesser; Winged folk
+land: Snowfield of the north; Prophecy on a tablet; Seasons ruled by spirits; Hero worship as state policy
+turn: Time ran differently; Home, but nobody aged; The door only opens for children; Prophecy misread; Coronation
+
+= oz | The Way Is Yellow | The wizard is a fraud, but the shoes are excellent. | Dorothy is blown to a strange land and walks to a wizard with three friends who each lack one thing.
+crossing: Tornado airlift; Falling from the sky
+hero: Believes everything is a dream; Too nice for this world; Village boy with a hoe
+gift: Boots of speed; Teleport stone; Broom
+company: Silent golem; Loyal beastman warrior; Doll people; Fake demon lord; Household of misfits; Puppet king
+land: Great plains with one road; Circular walled capital; Previous transferees left traces
+turn: It was a dream; Chooses to go home; The legend was a lie; The big lie comes out
+
+= realist | The King Who Read the Budget | They summoned a hero. They got an audit. | Kazuya is summoned as a hero, handed the crown, and saves the kingdom with administration.
+crossing: Hero summoning ritual; Collateral summoning
+hero: The king nobody expected; Smug tactician; Ordinary high schooler; Accountant
+gift: Librarian or scribe; Support from the back row
+company: Duke who respects competence; Meat-loving elf; Dark elves; Tomboy princess; Retired king who fishes; Secretary who is the real ruler
+land: Throne room with red carpet; Kingdom, empire, holy state; Heroes get a stipend
+turn: Hiring people by talent; Food crisis solved with octopus; Famine; Marriage arranged by politics; Roads first; Tax cut that raises revenue
+
+= gate | The Army Went Through | The doorway opened downtown. The dragons were not expecting paperwork, or tanks. | A gate opens in Tokyo and an anime-loving officer leads a recon team into the fantasy beyond.
+crossing: Gate in the middle of the city; Commuter portal
+hero: Soldier who loves anime; Middle-aged nobody; Gothic black dress of the priestess; Lazy genius
+gift: Summoned tank column; Rocket launcher from home; Giant scythe; Magic gun
+company: Elf archer who warms up slowly; Shy witch from the tower; Third princess who collects monsters; Tomboy princess; Wyvern
+land: Japanese army is very impressive; Two worlds overlapped; Border fortress; Everyone already knows about Earth
+turn: Modern tactics meet cavalry; Peace summit; Refugees become citizens; Hot spring episode; War between neighbours
+
+= shadow | The Best Liar in the Dark | He made up the cult. The cult would like a word. | Cid role-plays a secret mastermind against an invented cult that turns out to be real.
+crossing: Truck-kun; Waking up as a baby
+hero: Role-play addict; Overpowered and hiding it; The background character; All-black longcoat
+gift: Shadow magic; Infinite mana
+company: Seven shadows; Fanatic subordinates; Cult of the sealed one; High elves in the treetops; Princess who lies; Mysterious masked swordsman
+land: Royal magic academy; Ancient super-civilisation; Dream meeting place; Entrance exam arena; Secret S-rank identity
+turn: "I am atomic"; Misunderstanding comedy; Destroying the entire battlefield; Franchise empire; Spell visible from the next kingdom
+
+= vending | Insert Coin to Continue | He cannot walk, or talk much. He can offer you a warm drink. | A vending-machine enthusiast becomes one, and is carried through dungeons by a very strong girl.
+crossing: Crushed by a vending machine; Wake up in a forest
+hero: Vending machine; Truly weak and staying that way; Weak skill that is secretly broken; Living dungeon
+gift: Barrier magic does everything; Energy drink; Potion on demand; Instant noodles; Skill points hoarded forever
+company: Loyal beastman warrior; Party idiot; Killer bees; Giant toads
+land: Dungeon town economy; Floor with its own sky; Swamp that eats boots
+turn: Marketing in a world without it; Selling pepper and sugar; Cold beer; The town learns to like you; First friend
+
+= cautious | Not Yet Perfectly Ready | He would love to save the world, right after a few more push-ups. | A goddess summons an overpowered hero who refuses to fight so much as a slime unprepared.
+crossing: Hero summoning ritual; White void with a desk; Heavenly paperwork; Useless goddess
+hero: Cautious to a fault; Strongest from the first page; The previous hero; Rude to royalty
+gift: Faked stats; Growth cheat; Elixir saved to the end; Forbidden skill with a warning label; Status screen
+company: Goddess slumming it; Demon lord's four generals; Dragonkin; Sword master with a drinking habit; Party idiot
+land: Kingdom, empire, holy state; Afterlife office; Souls get recycled
+turn: Training montage; Love across lifetimes; Destroying the entire battlefield; Last use of the cheat; Corrupted by power
+
+= saint | The Other Saint | Two arrived. The prince looked at only one. The other found the herb garden. | An overworked office lady is ignored at her own summoning and quietly outshines everybody with potions.
+crossing: Collateral summoning; Two saints arrive; Hero summoning ritual
+hero: The saint; Exhausted office worker; Saint's white robe; Overpowered but clueless
+gift: Potion on demand; Healing potion; Synergist or alchemist; Healer who cannot attack; Light magic for one person per century
+company: Knight captain, soft inside; Crown prince who is overworked; Older noblewoman who takes a shine
+land: Miasma; Magic beasts drop stones; Library tower; Greenhouse for secret meetings
+turn: Herb garden; Soap and shampoo; Mutual pining; Kneeling apology; Apothecary counter
+
+= grimgar | Six Pairs of Cheap Boots | One goblin took them all day. They cried afterwards. | Strangers without memories learn to survive as beginners, and learn what losing one of them costs.
+crossing: Amnesiac arrival; Unfamiliar ceiling; Two moons
+hero: Average party of beginners; Truly weak and staying that way; Ordinary high schooler; Slow honest training
+gift: Thief with morals; Healer who cannot attack; Necromancer with manners
+company: Goblin raiders; Hot-headed swordsman; Clumsy priestess; Team mother healer; Comic relief with a tragic chapter; Kobolds
+land: Memory of home fades; Abandoned mine; Ruined capital reclaimed by forest; Border fortress
+turn: A companion dies; Realistic goblins; First honest wages; First winter
+
+= knights | The Boy Who Loved Robots | He died with a backlog of model kits. He has since caught up. | A mecha-mad programmer is reborn where giant robots are real, and rewrites them from the bolts up.
+crossing: Truck-kun; Waking up as a baby
+hero: Mecha otaku programmer; Magic nerd; Androgynous beauty; Cute boy mistaken for a girl; Hot-blooded optimist
+gift: Runes and circuits; Ancient mecha; Magic gun; Magic made from scratch
+company: Childhood friend with first claim; Dwarf who drinks and hammers; Dwarves under the mountain; Mad court scientist; Third princess who collects monsters
+land: Royal magic academy; Border fortress; Underground dwarf city; Nobles must attend the academy
+turn: Giant robot; Craftsman's obsession; Stampede; Springs, screws and standard parts; Airship boarding action
+
+= drifters | A Hall Full of Doors | Samurai, outlaws and generals, each pulled from the moment before the end. | Warriors from every century are dropped into one war, on two sides that would both like to finish it.
+crossing: Warriors from every era; Elevator to a floor that does not exist; Died saving a stranger
+hero: Soldier from a real war; Has no problem with killing; Fights for fun; Scar over one eye
+gift: Iai draw; Black katana; Rocket launcher from home
+company: High elves in the treetops; Battle maniac; Fallen hero; Demon lord was a summoned hero; Dwarves under the mountain
+land: Demi-humans have no rights; Ruined capital reclaimed by forest; Border fortress
+turn: Gunpowder debate; Modern tactics meet cavalry; Lone figure against an army; Revenge list; Final charge
+
+= bear | The Girl in the Bear Suit | Everyone laughs at the outfit exactly once. | Yuna wakes in her game's world with an absurdly strong bear suit and nothing else to wear.
+crossing: Woke up as my main; Mysterious message with a yes button; Wake up in a forest
+hero: Bear onesie with maxed stats; Strong only with one ridiculous item; Shut-in gamer
+gift: Portable house from the item box; Item box; Teleport door in the wardrobe
+company: Bear gloves with opinions; Kid who grows up too quickly; Innkeeper's cheerful daughter
+land: Veteran picks a fight with the newbie; Skipping three ranks at once; Orphanage bakery; Too much loot for one desk
+turn: Pudding; Pizza on a dungeon floor; Opening a shop; Statue that gets bigger
+
+= iruma | The Quietest Boy in Hell | Nobody at school must learn that he is the school song's favourite food. | A boy too kind to refuse is sold to a doting demon and enrolled in a school for demons.
+crossing: Sold to a demon by your parents; Summoned by the demon lord
+hero: Too nice for this world; Ordinary high schooler; Overpowered but clueless
+gift: Dodge everything, explain everything; Spirit contract; Ring of status concealment; Devour; Embarrassing chant
+company: Demon lord as grandfather; Fan club; Humans, rarest and weakest; Rival who becomes the best friend; Homeroom teacher who suspects; Demons who are just people
+land: School for demons; Class S and Class F; Must not reveal you are from Earth; Student council room
+turn: School festival; First friend; Mistaken for someone much greater; Summer festival with fireworks
+
+= tearmoon | The Princess and the Guillotine | She read her own bloodstained diary, and decided to try being nice, for selfish reasons. | Mia is executed, wakes up as a child, and saves an empire purely to keep her head attached.
+crossing: Executed in the last life; Fever that brings the memories back; Reborn before page one
+hero: Princess who died by guillotine; Regressor; Secretly terrified; Petty and proud of it
+gift: Grimoire written in Japanese; Hourglass of return; Save and load; Dialogue options
+company: Lady's maid with total loyalty; Devoted maid; Emperor everyone fears; Yes-man strategist
+land: Nobles must attend the academy; Prison cell, furnished; Slums below the bridge; Student council room
+turn: Famine; The narrator dislikes the hero; Mistaken for someone much greater; Doom-avoidance notebook; Changing one small event; Diary chapter
