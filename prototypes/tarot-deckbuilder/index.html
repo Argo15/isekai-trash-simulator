@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Major Isekana</title>
+<meta name="claude:search" content="A single-player tarot deckbuilding game about isekai stories. The player lays seven trope cards to decide a dead soul's fate, fights turn-based card trials between draws, and can end up recreating the plot of a real isekai series. Looks like inked woodcut tarot cards on a vermilion table. Roguelike, card battler, in the spirit of Slay the Spire.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700;800&family=Grenze:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="bar"></header>
+<main id="app"><p class="wait">Cutting the woodblocks…</p></main>
+<dialog id="book" aria-labelledby="book-title"></dialog>
+<dialog id="help" aria-labelledby="help-title">
+  <h2 id="help-title">How a reading works</h2>
+  <p>A soul has died on Earth. Lay seven cards, one place at a time, to decide who they become. Each card you lay also joins your deck as a <b>major</b> card, 40% stronger, and makes every card of its suit stronger by 1.</p>
+  <p>Between draws the soul faces a <b>trial</b>. You have 3 will each turn. Common tropes are weak but free. Rare ones cost up to 2.</p>
+  <dl>
+    <dt>Swords</dt><dd>Strike. Reversed: strike harder, but lose 2 life.</dd>
+    <dt>Coins</dt><dd>Gain ward, which soaks up blows this turn. Reversed: strike with the ward you have.</dd>
+    <dt>Cups</dt><dd>Heal and draw. Reversed: weaken its blows and draw.</dd>
+    <dt>Wands</dt><dd>Make every strike stronger for the whole trial. Reversed: set it on fire.</dd>
+  </dl>
+  <p><b>Reversed cards.</b> Some cards are drawn upside down. Once a turn you may turn one card over.</p>
+  <p><b>The red thread.</b> Tropes from the same series are tied together. Play two tied cards in a row and the second happens twice. Lay seven tied cards in the right places and the soul lives out that very story.</p>
+  <p>Keys: 1 to 9 play a card, Shift with a number turns it, E ends the turn.</p>
+  <form method="dialog"><button class="gold">Close</button></form>
+</dialog>
+<div id="floats" aria-hidden="true"></div>
+<p id="say" class="sr" aria-live="polite"></p>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
