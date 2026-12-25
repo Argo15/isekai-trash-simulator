@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Truck-kun: Night Shift</title>
+<meta name="claude:search" content="An arcade driving game in neon synthwave style. You are Truck-kun, a decorated Japanese delivery truck, steering under highway signs to scoop up isekai tropes that decide how your passenger is reincarnated. The right six tropes recreate a real isekai series. Looks like OutRun on a VHS cassette.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Dela+Gothic+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="road" aria-label="The road ahead"></canvas>
+
+<div id="hud" hidden>
+  <div id="ask"></div>
+  <div id="gate"><div class="lane"></div><div class="lane"></div><div class="lane"></div></div>
+  <div id="near"><i></i></div>
+  <p id="note" aria-live="polite"></p>
+  <div id="gauges">
+    <div id="clock"><span>Until dawn</span><b></b></div>
+    <div id="meter"><span>Déjà vu</span><div><i></i></div></div>
+    <ol id="load"></ol>
+  </div>
+  <div id="buttons"><button id="mute" type="button">Sound on</button><button id="pause" type="button">Pause</button></div>
+  <button id="horn" type="button">Horn</button>
+</div>
+<div id="banner"></div>
+
+<section id="title" class="screen">
+  <h1><span lang="ja">トラックくん</span>Truck-kun<br>Night Shift</h1>
+  <div class="start">
+    <p>You are the truck that starts every isekai. Drive under a sign to load its trope, fill six slots before dawn, then deliver your passenger to the world you built.</p>
+    <p><b>Load the right six and you recreate a real isekai.</b> There are <span id="total"></span> to find.</p>
+    <p class="actions"><button id="go" class="big" type="button">Start the shift</button> <button id="openlog" type="button">Route book <span id="found"></span></button></p>
+    <p class="keys"><span class="arrows"><kbd>←</kbd> <kbd>→</kbd> steer <kbd>↑</kbd> <kbd>↓</kbd> speed <kbd>Space</kbd> horn<br></span>On a phone, hold where you want the truck to go.<br>Gold sparks and close shaves fill the déjà vu meter. A full meter bends the next sign toward a real story.</p>
+  </div>
+</section>
+
+<section id="result" class="screen" hidden>
+  <div class="slip">
+    <canvas id="cover" width="660" height="940" aria-label="Cassette cover of the finished story"></canvas>
+    <div class="facts">
+      <p id="grade"></p>
+      <h2 id="verdict"></h2>
+      <p id="blurb"></p>
+      <ol id="rows"></ol>
+      <div id="close"></div>
+      <p class="actions"><button id="again" class="big" type="button">Next passenger</button> <button id="copy" type="button">Copy the slip</button> <button id="log2" type="button">Route book</button></p>
+    </div>
+  </div>
+</section>
+
+<section id="log" class="screen" hidden>
+  <div class="book">
+    <h2>Route book</h2>
+    <p>Real isekai you can recreate. A title shows itself once you have matched four of its six tropes in one run.</p>
+    <ul id="stories"></ul>
+    <button id="closelog" class="big" type="button">Back</button>
+  </div>
+</section>
+
+<section id="paused" class="screen" hidden>
+  <div class="book"><h2>Parked</h2><p id="sofar"></p><p class="actions"><button id="resume" class="big" type="button">Keep driving</button> <button id="quit" type="button">End the shift</button></p></div>
+</section>
+
+<script src="stories.js"></script>
+<script src="tropes.js"></script>
+<script src="fate.js"></script>
+<script src="audio.js"></script>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
