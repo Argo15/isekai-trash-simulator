@@ -1,0 +1,323 @@
+# The precedent files: real series the random slips can add up to.
+# == key | one-line summary of the series
+# box: every trope id that counts as a match for that box
+
+== slime | A stabbed office worker wakes up in a cave as a blob, makes friends with a dragon and ends up running a country.
+how: stabbed-by-a-stranger, the-voice-in-the-dark
+who: slime, finally-gets-a-human-form, eating-enemies-to-learn-skills, exhausted-office-worker
+gift: devour, name-giving-grants-power, system-message-voice
+with: goblin-platoon, ai-or-spirit-adviser
+where: city-built-by-the-hero, crystal-cave, the-forest-nobody-returns-from
+plot: accidentally-founding-a-nation, town-built-on-monster-labour, demon-lord-council, founding-a-village, a-companion-dies-and-comes-back
+
+== overlord | A guild master stays logged in at closing time and becomes the skeleton he was playing, with staff who believe he planned it all.
+how: the-servers-never-shut-down, woke-up-as-my-main
+who: skeleton, emotions-flattened-by-the-new-body, secretly-terrified, strongest-from-the-first-page
+gift: forbidden-necromancy, instant-death
+with: fanatic-subordinates, yes-man-strategist, skeleton-labour-force
+where: great-tomb-as-a-headquarters, vaguely-german-medieval-town
+plot: war-between-neighbours, becomes-the-king
+
+== rezero | A boy on a snack run is dropped into a fantasy city, where dying sends him back to try the same terrible week again.
+how: so-this-is-an-isekai, tracksuit-and-a-convenience-store-bag
+who: crybaby-who-gets-up-anyway, truly-weak-and-staying-that-way, shut-in-gamer
+gift: return-by-death, spirit-contract, save-and-load
+with: talking-cat-with-a-contract, the-one-who-fell-first, devoted-maid
+where: dream-meeting-place, library-tower
+plot: the-loop, archbishop-of-madness, cult-of-the-sealed-one, witch-who-likes-you-too-much, mental-breakdown, lap-pillow, mayonnaise
+
+== konosuba | A gamer dies embarrassingly, picks the goddess herself as his free gift, and spends the adventure paying off her debts.
+how: tractor-mistaken-for-a-truck, useless-goddess, took-the-goddess-as-the-gift, white-void-with-a-desk, catalogue-of-cheat-powers
+who: petty-and-proud-of-it, truly-weak-and-staying-that-way, shut-in-gamer
+gift: absurd-luck-stat, explosion-magic-specialist, embarrassing-chant
+with: masochist-crusader, party-debtor, mage-who-is-out-of-mana, goddess-slumming-it
+where: starter-town, haunted-mansion-going-cheap
+plot: first-honest-wages, sleeping-in-the-stables, demon-lords-four-generals
+
+== mushoku | A shut-in dies pushing strangers clear of a truck and gets a whole second life, from the cradle on, to do properly.
+how: truck-kun, pushed-someone-out-of-the-way, mocked-by-your-guide-god, waking-up-as-a-baby
+who: trauma-driven-shut-in, slow-honest-training, veteran-mind-in-a-childs-body
+gift: chantless-casting, draining-mana-until-you-faint
+with: childhood-friend-with-first-claim, loyal-beastman-warrior
+where: demon-continent, royal-magic-academy
+plot: actually-married-by-the-middle, wives-hold-a-council, time-skip
+
+== shield | Four heroes are summoned. The one with the shield is accused on day two and has to save the country anyway.
+how: hero-summoning-ritual, mass-summoning-of-four-heroes
+who: the-shield-nobody-wanted, hates-everyone-equally, cold-after-betrayal
+gift: shield-bash-main-damage, rage-series-armour, weakest-hero-weapon
+with: kid-who-grows-up-too-quickly, giant-ride-on-bird, beast-that-turns-into-a-girl
+where: throne-room-with-red-carpet, slave-market
+plot: framed-for-a-crime, trial-by-combat, princess-who-lies, hero-who-thinks-it-is-still-a-game, public-vindication
+
+== sao | Ten thousand players cannot log out of a tower with a hundred floors, and one of them has two swords.
+how: log-out-button-missing, the-headset-is-the-trap, beta-tester-advantage
+who: overpowered-and-hiding-it, shut-in-gamer
+gift: dual-wielding, friend-list
+with: adopted-daughter, knight-captain-soft-inside
+where: floating-steel-castle-of-a-hundred-floors, hundred-floor-labyrinth, boss-room-doors
+plot: a-companion-dies, actually-married-by-the-middle, first-house
+
+== ngnl | Two undefeated gamer siblings answer an odd message and move to a world where every dispute is settled by a game.
+how: mysterious-message-with-a-yes-button, falling-from-the-sky
+who: sibling-gaming-duo, smug-tactician, shut-in-gamer
+gift: fight-decided-by-a-game, playing-cards
+with: party-idiot, little-sister-worship
+where: land-of-eternal-game-laws, throne-room-with-red-carpet
+plot: becomes-the-king, victory-by-loophole
+
+== tanya | A ruthless office manager refuses to believe in God, who sends him to a world war as a small girl with a rifle.
+how: train-platform-push, waking-up-as-a-baby
+who: devout-atheist, grown-man-reborn-as-a-girl, veteran-mind-in-a-childs-body
+gift: magic-circles-in-layers, flying-artillery-mage
+with: fanatic-subordinates, yes-man-strategist
+where: border-fortress, training-yard-at-dawn
+plot: being-x, war-between-neighbours
+
+== spider | A classroom blows up, and one pupil hatches at the bottom of a dungeon with eight legs and a lot to say.
+how: classroom-explosion, the-voice-in-the-dark
+who: spider, evolution-choice-screen, polite-face-screaming-thoughts
+gift: stats-page-that-fills-a-page, learning-by-being-hit, strings-and-wires, appraisal
+with: classmate-from-earth, ai-or-spirit-adviser
+where: training-camp-in-the-abyss, monster-wasteland
+plot: the-world-administrator, the-system-itself, eating-the-monster
+
+== bookworm | A book lover is reborn as a sickly soldier's daughter in a town without books, so she starts by inventing paper.
+how: crushed-by-a-bookshelf, fever-that-brings-the-memories-back
+who: librarian-who-never-started-the-job, book-fanatic, commoner-with-a-nobles-mana
+gift: mana-poisoning, paper-and-printing, soap-and-shampoo
+with: little-sister-worship, merchant-who-bets-on-the-hero
+where: noble-district, royal-magic-academy
+plot: learning-to-read, corrupt-church
+
+== bakarina | A girl bumps her head, remembers she is the villain of a dating game, and prepares for exile by learning to farm.
+how: reborn-in-a-romance-game, bump-on-the-head, nobody-told-me-there-was-a-sequel
+who: villainess-with-a-bad-ending, the-villainess-before-the-fall, oblivious-to-love
+gift: farmer, affection-meter
+with: adopted-brother-with-feelings, saintly-original-heroine, heroine-who-picks-the-villainess, fan-club
+where: royal-magic-academy, dukes-estate
+plot: death-flags, farming-as-an-exile-plan, throwing-toy-snakes, council-of-selves-in-her-head
+
+== smartphone | God hits a boy with lightning by mistake and makes it up to him with a working phone and every kind of magic.
+how: struck-by-lightning-by-mistake, tatami-room-in-the-clouds, god-kneels-to-apologise
+who: too-nice-for-this-world, ordinary-high-schooler
+gift: working-smartphone, all-elements-at-once, item-box
+with: runaway-princess, household-of-misfits
+where: floating-islands, japan-like-eastern-country
+plot: accidental-harem, wives-hold-a-council, becomes-the-king
+
+== diablo | A shy gamer is summoned as his own character, and can only talk to people by pretending to be a demon lord.
+how: summoned-by-players, woke-up-as-my-main
+who: mistaken-for-the-demon-lord, role-play-addict, shut-in-gamer
+gift: reflects-everything, stat-overflow
+with: elf-archer-who-warms-up-slowly, catgirl-who-joined-for-the-food
+where: border-fortress, tavern-full-of-extras
+plot: demon-lord-is-a-small-girl, sharing-one-bed-at-the-inn
+
+== arifureta | The class weakling is dropped into the deepest dungeon and climbs out with guns, a vampire and no patience left.
+how: glowing-circle-under-the-classroom
+who: bullied-kid, cold-after-betrayal, white-hair-from-trauma
+gift: magic-gun, synergist-or-alchemist, stat-gain-from-eating-monster-meat, limit-break
+with: vampire-girl-from-a-sealed-coffin, rabbit-that-kicks-like-artillery
+where: bottomless-ravine, hundred-floor-labyrinth, falling-to-the-lowest-floor
+plot: pushed-into-the-abyss, whole-class-sees-what-you-became, classmate-drunk-on-power, bored-god, god-is-defeated
+
+== grimgar | A handful of strangers with no memories learn that killing even one goblin is difficult and awful.
+how: amnesiac-arrival
+who: average-party-of-beginners, truly-weak-and-staying-that-way
+gift: thief-with-morals, monsters-give-experience
+with: team-mother-healer, quiet-kuudere-with-a-blade, hot-headed-swordsman
+where: abandoned-mine, border-fortress
+plot: a-companion-dies, first-honest-wages, losing-for-the-first-time
+
+== gate | A gate to a fantasy empire opens in Tokyo, and the army sends through an officer who would rather be at a comic convention.
+how: gate-in-the-middle-of-the-city
+who: soldier-who-loves-anime, foodie-above-all
+gift: summoned-tank-column, gunpowder-debate
+with: bored-immortal, elf-archer-who-warms-up-slowly, shy-witch-from-the-tower
+where: border-fortress, hot-spring-inn
+plot: refugees-become-citizens, war-between-neighbours
+
+== realist | A summoned hero looks at the kingdom's accounts, is handed the crown, and fixes everything with administration.
+how: hero-summoning-ritual
+who: the-king-nobody-expected, ordinary-high-schooler
+gift: double-entry-bookkeeping, librarian-or-scribe
+with: secretary-who-is-the-real-ruler, knight-captain-soft-inside
+where: throne-room-with-red-carpet, vaguely-german-medieval-town
+plot: hiring-people-by-talent, food-crisis-solved-with-octopus, famine, marriage-arranged-by-politics, roads-first
+
+== farming | A man who spent years in hospital gets a healthy body, one magic farm tool and the most dangerous forest on the map.
+how: long-illness
+who: turned-young-again, middle-aged-nobody
+gift: perfect-farming-tool, farmer
+with: spider-who-weaves-clothes, bee-hive-partnership, wolf-pack-at-the-door
+where: the-forest-nobody-returns-from, endless-sea-of-trees
+plot: founding-a-village, farming-with-a-divine-tool, growing-vegetables-from-home
+
+== slimes300 | A worked-to-death employee asks for a quiet life, kills a few slimes a day for three centuries, and checks her level too late.
+how: death-by-overwork
+who: maxed-by-accident, exhausted-office-worker
+gift: eternal-youth, monsters-give-experience
+with: dragon-in-human-form, household-of-misfits, adopted-daughter
+where: meadow-where-you-wake-up, demon-capital-with-good-plumbing
+plot: vow-never-to-overwork-again, cottage-at-the-edge-of-the-woods, i-only-want-a-quiet-life
+
+== campfire | Summoned by accident with an online shopping skill, a man cooks so well that a legendary wolf invites itself along.
+how: collateral-summoning
+who: exhausted-office-worker, the-unmarked-nobody
+gift: online-shopping, cook, item-box
+with: fenrir-who-works-for-meals, slime-that-cleans-the-plates
+where: great-plains-with-one-road, merchant-guild-headquarters
+plot: karaage, travelling-with-no-destination, eating-the-monster, pork-cutlet
+
+== failframe | The goddess throws out the pupil with the useless skill. The skill is poison, and it never misses.
+how: goddess-dumps-the-weak-one, glowing-circle-under-the-classroom
+who: weak-skill-that-is-secretly-broken, the-background-character, cold-after-betrayal
+gift: status-effect-stacking, skill-level-goes-to-ex
+with: knight-captain-soft-inside, runaway-princess
+where: training-camp-in-the-abyss, teleport-trap
+plot: goddess-who-is-the-true-enemy, revenge-list, left-as-monster-bait
+
+== vending | A vending machine enthusiast is reborn as one, is carried around a dungeon and saves lives with hot drinks.
+how: crushed-by-a-vending-machine
+who: vending-machine, too-nice-for-this-world
+gift: barrier-magic-does-everything, creation-magic
+with: everyone-eats-at-the-same-table, the-normal-one
+where: dungeon-town-economy, floor-with-its-own-sky
+plot: bento-for-the-front-line, the-town-learns-to-like-you
+
+== tsukimichi | A goddess calls the hero ugly and throws him into the wasteland, where the monsters are much better company.
+how: goddess-rejects-you-for-being-ugly
+who: still-ugly, strongest-from-the-first-page
+gift: infinite-mana, space-magic
+with: dragon-in-human-form, fanatic-subordinates
+where: personal-pocket-dimension, monster-wasteland
+plot: goddess-who-is-the-true-enemy, opening-a-shop
+
+== shadow | A boy who only wants to play the secret mastermind invents an evil cult, and nobody tells him that it is real.
+how: truck-kun, waking-up-as-a-baby
+who: role-play-addict, overpowered-and-hiding-it, the-background-character
+gift: holding-back-so-nobody-dies, one-hit-victory
+with: seven-shadows, fanatic-subordinates
+where: hero-training-school, royal-magic-academy
+plot: cult-of-the-sealed-one, fake-fiancee-deal, kidnapping
+
+== grandchild | Raised in the woods by a retired sage, a boy learns outrageous magic and no common sense, then starts school.
+how: waking-up-as-a-baby
+who: overpowered-but-clueless
+gift: magic-is-imagination, chantless-casting
+with: grandpa-is-the-sage
+where: royal-magic-academy, entrance-exam-arena, class-s-and-class-f
+plot: arrogant-academy-rival
+
+== bear | A rich shut-in is stuck in her favourite game wearing an invincible bear suit, and opens a bakery.
+how: one-player-stuck-nobody-else
+who: strong-only-with-one-ridiculous-item, shut-in-gamer
+gift: teleport-network, item-box
+with: bear-gloves-with-opinions, orphanage-hero
+where: starter-town, orphanage-bakery
+plot: pudding, opening-a-shop, pizza-on-a-dungeon-floor
+
+== cautious | The strongest hero ever summoned refuses to leave his room until he has over-prepared for a slime.
+how: hero-summoning-ritual, white-void-with-a-desk
+who: cautious-to-a-fault, the-one-true-hero
+gift: faked-stats, growth-cheat
+with: goddess-slumming-it
+where: spirit-realm, starter-town
+plot: training-montage, love-across-lifetimes
+
+== remonster | A murdered man comes back as a newborn goblin and eats his way up the food chain.
+how: stabbed-by-a-stranger
+who: goblin, evolution-choice-screen, eating-enemies-to-learn-skills
+gift: devour, class-change-at-the-temple
+with: goblin-platoon, loyal-beastman-warrior
+where: the-forest-nobody-returns-from, endless-sea-of-trees
+plot: eating-the-monster, war-between-neighbours
+
+== skeleton | A player wakes up as his armoured character, finds nothing under the armour but bones, and does good deeds with his helmet on.
+how: woke-up-as-my-main
+who: skeleton, strongest-from-the-first-page
+gift: space-magic, teleport-network
+with: mascot-with-a-sword-sized-appetite, runaway-princess
+where: treehouse-elf-city, great-plains-with-one-road
+plot: slave-merchant-with-a-top-hat, kidnapping
+
+== lout | A reader wakes up as the novel's drunken noble son, and has to stop a war in order to get some rest.
+how: reborn-in-the-novel-i-read-last-night
+who: counts-drunk-son, lazy-genius
+gift: lost-ancient-magic, barrier-magic-does-everything
+with: butler-who-can-do-anything, baby-dragon-imprinting
+where: dukes-estate, black-market-auction
+plot: i-only-want-a-quiet-life, capital-under-siege
+
+== mobs | An extra in his sister's dating game digs up a rude AI and a warship, and challenges all the love interests to a duel.
+how: reborn-in-my-little-sisters-game
+who: the-background-character, third-son-of-a-baron
+gift: giant-robot, system-with-an-attitude
+with: ai-or-spirit-adviser, saintly-original-heroine
+where: floating-islands, royal-magic-academy
+plot: trial-by-combat, prince-who-breaks-engagements-in-public
+
+== knights | A programmer who loved model robots is reborn where the robots are real, and will not stop improving them.
+how: waking-up-as-a-baby
+who: mecha-otaku-programmer, magic-nerd
+gift: giant-robot, runes-and-circuits
+with: childhood-friend-with-first-claim, dwarf-who-drinks-and-hammers
+where: royal-magic-academy, border-fortress
+plot: craftsmans-obsession, stampede
+
+== assassin | An assassin betrayed by his employers is hired by a goddess to kill one more person: the hero.
+how: killed-by-your-own-side
+who: elite-assassin, turned-young-again
+gift: magic-made-from-scratch, magic-gun
+with: devoted-maid, reformed-assassin
+where: dukes-estate, magic-tower
+plot: opening-a-shop, fallen-hero
+
+== instantdeath | A boy who can end anything by thinking about it wakes up on a school bus and would mostly like to go home.
+how: bus-full-of-classmates
+who: overpowered-and-hiding-it, the-unmarked-nobody
+gift: instant-death
+with: classmate-from-earth
+where: great-plains-with-one-road, magic-tower
+plot: left-as-monster-bait, classmate-drunk-on-power
+
+== hellmode | A gamer bored by easy games ticks the hardest setting, and is reborn as a serf who levels up very, very slowly.
+how: impossible-difficulty-selected
+who: serf, slow-honest-training
+gift: slow-level-growth-better-stats, proficiency-through-repetition
+with: childhood-friend-with-first-claim
+where: hero-training-school, border-fortress
+plot: training-montage, capital-under-siege
+
+== drugstore | An office worker opens a chemist's shop in a fantasy town, with a wolf girl on staff, and naps through the plot.
+how: wake-up-in-a-forest
+who: pharmacist-or-doctor, exhausted-office-worker
+gift: potion-on-demand, appraisal
+with: beast-that-turns-into-a-girl
+where: drugstore-at-the-edge-of-town
+plot: apothecary-counter, i-only-want-a-quiet-life
+
+== sasaki | A tired salaryman buys a pet sparrow that turns out to be a great sorcerer, and starts trading between worlds.
+how: commuter-portal
+who: middle-aged-nobody, exhausted-office-worker
+gift: walks-between-worlds
+with: java-sparrow-sorcerer
+where: trade-city-run-by-merchants, merchant-guild-headquarters
+plot: selling-pepper-and-sugar, smuggling-between-worlds
+
+== evillord | A betrayed man vows to be a tyrant in his next life. He is so bad at it that his planet adores him.
+how: random-god-with-bad-intentions
+who: evil-space-lord
+gift: giant-robot
+with: devoted-maid, butler-who-can-do-anything
+where: space-empire
+plot: tax-cut-that-raises-revenue, firing-the-corrupt-steward
+
+== bureaucrat | A civil servant in his fifties becomes the villain of his daughter's dating game and is far too good a father for it.
+how: truck-kun, pushed-someone-out-of-the-way
+who: middle-aged-dad-as-a-villainess
+gift: double-entry-bookkeeping, skill-that-only-says
+with: failed-bullying, saintly-original-heroine, fan-club
+where: royal-magic-academy
+plot: affection-rises-when-she-stops-trying, everyone-asks-her-to-stay

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Department of Reincarnation</title>
+<meta name="claude:search" content="A desk-job game about a goddess's clerk who processes the newly dead. The player pulls random isekai tropes from a slip machine and stamps them onto reincarnation forms before the office closes. Some combinations recreate a real isekai series, which goes into a filing cabinet. Drawn as a drab 1970s government office with paper forms and red stamps. A paperwork simulator, a bit like Papers, Please.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Courier+Prime:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Department of Reincarnation</h1>
+  <p id="status"></p>
+  <nav>
+    <button id="b-notice">Notice</button>
+    <button id="b-cabinet">Cabinet</button>
+    <button id="b-sound" aria-pressed="true">Sound on</button>
+  </nav>
+</header>
+<main>
+  <section id="window" aria-label="The window">
+    <svg id="scene" viewBox="0 0 720 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+    <p id="says" aria-live="polite"></p>
+  </section>
+  <section id="machine" aria-label="Slip machine"></section>
+  <section id="form" aria-label="Reincarnation form"></section>
+</main>
+<dialog id="paper"></dialog>
+<script type="module" src="ui.js"></script>
+</body>
+</html>
