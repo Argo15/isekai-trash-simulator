@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Isekai Trash Story</title>
+    <meta
+      name="claude:search"
+      content="Isekai Trash Story, a story RPG in the 2.5D pixel style of Octopath Traveler. Every story is generated from isekai tropes: a way to die, a cheat power, a party, forks with three choices, turn-based battles, and an audience that decides whether there is a season 2. Tropes met along the way are kept in a Book of Tropes."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+SC:wght@500;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <div id="ui">
+      <div id="live" aria-hidden="true"></div>
+      <header id="hud" hidden>
+        <div class="left"><b class="ep"></b><span class="goal"></span><span class="wants"></span></div>
+        <div class="right">
+          <span class="money"><b class="gold"></b> gold</span
+          ><span class="aud" title="Audience. It decides whether there is another season."
+            ><small>Audience</small><i><i></i></i><b></b></span
+          ><button class="bookb" title="Book of Tropes (B)">Book <b class="bookn"></b></button
+          ><button class="menub" title="Menu (M)">Menu</button>
+        </div>
+      </header>
+      <div id="layers"></div>
+      <button id="hint" hidden></button>
+      <div id="fork" hidden></div>
+      <div id="talk">
+        <div class="pic"></div>
+        <div class="body">
+          <b class="who"></b>
+          <p class="words" aria-live="polite"></p>
+        </div>
+        <span class="more" hidden></span>
+      </div>
+      <div id="card" hidden></div>
+      <div id="toasts" aria-live="polite"></div>
+    </div>
+    <script src="vendor/three-0.160.1.min.js"></script>
+    <script src="js/util.js"></script>
+    <script src="data.js"></script>
+    <script src="js/content-rules.js"></script>
+    <script src="js/content-arcs.js"></script>
+    <script src="js/content-pools.js"></script>
+    <script src="js/story.js"></script>
+    <script src="js/battle-core.js"></script>
+    <script src="js/pixel.js"></script>
+    <script src="js/monsters.js"></script>
+    <script src="js/textures.js"></script>
+    <script src="js/cast.js"></script>
+    <script src="js/world.js"></script>
+    <script src="js/maps.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/play.js"></script>
+    <script src="js/fight.js"></script>
+    <script src="js/menus.js"></script>
+    <script src="js/flow.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

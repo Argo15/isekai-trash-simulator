@@ -1,3 +1,4 @@
 node_modules/
 # Built from data/ by npm run build
 app/data/
+game/data.js
