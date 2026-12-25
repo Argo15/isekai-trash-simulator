@@ -116,7 +116,7 @@
         shelf = save.shelf.length + save.done.length,
         n = Object.keys(save.book).length;
       const v = await UI.ask(
-        `<h1><small>An infinitely generic</small>Isekai <br>Trash Story</h1><div class="col">${st ? `<button data-v="go" data-first><b>Continue</b><small>${esc(st.title)}, season ${st.season} episode ${st.ep}</small></button>` : ''}<button data-v="new"${st ? '' : ' data-first'}><b>New story</b><small>${st ? 'The current one goes on hiatus' : 'Get hit by something'}</small></button>${shelf ? `<button data-v="shelf"><b>The shelf</b><small>${save.shelf.length} on hiatus, ${save.done.length} ended</small></button>` : ''}<button data-v="book"><b>Book of Tropes</b><small>${n} of ${G.DATA.tropes.length.toLocaleString('en-GB')} found</small></button><button data-v="set"><b>Settings</b></button></div>`,
+        `<h1><small>An infinitely generic</small>Isekai <br>Trash Simulator</h1><div class="col">${st ? `<button data-v="go" data-first><b>Continue</b><small>${esc(st.title)}, season ${st.season} episode ${st.ep}</small></button>` : ''}<button data-v="new"${st ? '' : ' data-first'}><b>New story</b><small>${st ? 'The current one goes on hiatus' : 'Get hit by something'}</small></button>${shelf ? `<button data-v="shelf"><b>The shelf</b><small>${save.shelf.length} on hiatus, ${save.done.length} ended</small></button>` : ''}<button data-v="book"><b>Book of Tropes</b><small>${n} of ${G.DATA.tropes.length.toLocaleString('en-GB')} found</small></button><button data-v="set"><b>Settings</b></button></div>`,
         { cls: 'title' },
       );
       if (v === 'book') {
