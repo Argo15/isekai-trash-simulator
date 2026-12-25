@@ -1,0 +1,363 @@
+# The recipes: which tropes, on which plaque, make which published story.
+# One @key per series (keys come from data/works.txt), then one line per plaque. Any listed trope counts for that plaque.
+# Written from general knowledge of each series, not checked episode by episode.
+
+@konosuba
+crossing: Tractor mistaken for a truck; White void with a desk; Took the goddess as the gift; Useless goddess
+soul: Shut-in gamer; Petty and proud of it; Truly weak and staying that way
+form: Jersey tracksuit as legendary gear; Eyepatch hiding nothing; Oversized wizard hat
+gift: Absurd luck stat; Explosion magic specialist; Embarrassing chant; Guild debts
+bond: Masochist crusader; Mage who is out of mana; Goddess slumming it
+encounter: Giant toads; Flying cabbages; Mechanical destroyer fortress; Dullahan
+place: Starter town; Haunted mansion going cheap
+fate: Property damage invoice; Goddess crying over debt; "Steal!"; Sleeping in the stables
+
+@rezero
+crossing: Tracksuit and a convenience store bag; "So this is an isekai"
+soul: Crybaby who gets up anyway; Truly weak and staying that way
+form: Silver hair means important; One covered eye; Jersey tracksuit as legendary gear
+gift: Return by death; Spirit contract
+bond: Talking cat with a contract; The one who fell first; Appletree fruit seller; Great spirit librarian
+encounter: Archbishop of madness; Cult of the sealed one; White whale of the fog; Witch who likes you too much
+place: Seven sins, seven somebodies; Curse on speaking the truth; Dream meeting place
+fate: The loop; Mental breakdown; Lap pillow
+
+@slime
+crossing: Stabbed by a stranger; The voice in the dark
+soul: Exhausted office worker; Middle-aged nobody
+form: Slime; Finally gets a human form; Eating enemies to learn skills
+gift: Devour; Name-giving grants power; "System message" voice
+bond: Goblin platoon; AI or spirit adviser
+encounter: Orc king; Storm dragon in a cave; Demon lord council; Ogre warband
+place: Crystal cave; City built by the hero
+fate: Founding a village; Accidentally founding a nation; Town built on monster labour; A companion dies and comes back
+
+@overlord
+crossing: The servers never shut down; Woke up as my main
+soul: Secretly terrified; Has no problem with killing; Strongest from the first page; Exhausted office worker
+form: Skeleton; Skull for a head; Emotions flattened by the new body
+gift: Forbidden necromancy; Magic circles in layers
+bond: Fanatic subordinates; Yes-man strategist; Skeleton labour force
+encounter: Lizardmen of the marsh; Racist human-supremacy empire
+place: Great tomb as a headquarters
+fate: Misunderstanding comedy; "My lord, as expected of you!"; "Impossible, that is a tier ten spell!"; Mistaken for someone much greater
+
+@mushoku
+crossing: Truck-kun; Pushed someone out of the way; Waking up as a baby; Mocked by your guide god
+soul: Trauma-driven shut-in; Slow honest training
+form: Veteran mind in a child's body; Blue hair, cool head
+gift: Chantless casting; Draining mana until you faint
+bond: Childhood friend with first claim; Blue-haired tutor
+encounter: Demons who are just people
+place: Demon continent; Royal magic academy
+fate: Actually married by the middle
+
+@arifureta
+crossing: Glowing circle under the classroom
+soul: Bullied kid; Cold after betrayal
+form: White hair from trauma; All-black longcoat
+gift: Synergist or alchemist; Magic pistols; Magic gun; Stat gain from eating monster meat; Falling to the lowest floor
+bond: Vampire girl from a sealed coffin; Rabbit that kicks like artillery
+encounter: Classmate drunk on power; Bored god; Rabbit folk
+place: Bottomless ravine
+fate: Pushed into the abyss; Whole class sees what you became; Brings someone back; God is defeated
+
+@shield
+crossing: Hero summoning ritual; Mass summoning of four heroes
+soul: The shield nobody wanted; Hates everyone equally
+form: Protagonist black hair; Slave collar removed
+gift: Shield bash main damage; Rage series armour; Weakest hero weapon; Legendary weapon stuck to your arm
+bond: Kid who grows up too quickly; Giant ride-on bird; Weapon shop uncle; Queen who actually runs it
+encounter: Princess who lies; Hero who thinks it is still a game; Tortoise with a country on its back; Beast people treated as lesser
+place: Slavery is legal; Heroes get a stipend
+fate: Framed for a crime; Trial by combat; Public vindication
+
+@bakarina
+crossing: Reborn in a romance game; Bump on the head
+soul: Oblivious to love; Ordinary high schooler
+form: Villainess with a bad ending; Sharp villainess eyes; Bishonen lineup
+gift: Farmer
+bond: Fan club; Devoted maid
+encounter: Fate, correcting itself
+place: Royal magic academy; Nobles must attend the academy
+fate: Death flags; Throwing toy snakes; Council of selves in her head; Farming as an exile plan; Adopted brother with feelings; Graduation ceremony
+
+@tanya
+crossing: Train platform push; Waking up as a baby
+soul: Devout atheist
+form: Grown man reborn as a girl; Tanya grin; Child in an officer's uniform; Veteran mind in a child's body
+gift: Flying artillery mage; Magic circles in layers
+bond: The normal one
+encounter: Being X; Mad court scientist
+place: Kingdom, empire, holy state
+fate: Modern tactics meet cavalry; War between neighbours; Misunderstanding comedy
+
+@spider
+crossing: Classroom explosion
+soul: Polite face, screaming thoughts
+form: Spider; Eating enemies to learn skills
+gift: Stats page that fills a page; Learning by being hit; Magic eye awakens; Strings and wires; Appraisal
+bond: Classmate from Earth
+encounter: The world administrator; The system itself; Death spider queen
+place: Souls get recycled
+fate: Internal monologue louder than the action; Two timelines reveal
+
+@sao
+crossing: Log out button missing; The headset is the trap; Beta tester advantage
+soul: Shut-in gamer; Overpowered and hiding it
+form: All-black longcoat; Protagonist black hair
+gift: Dual wielding; Hundred-floor labyrinth; Friend list
+bond: Knight captain, soft inside; AI or spirit adviser; Adopted daughter
+encounter: Someone from Earth with a corporation; Minotaur
+place: Floating steel castle of a hundred floors; Dying here means dying there
+fate: "This is not a game"; Actually married by the middle; A companion dies
+
+@ngnl
+crossing: Mysterious message with a yes button; Falling from the sky
+soul: Sibling gaming duo; Smug tactician
+form: White hair, red eyes; Halo at an angle
+gift: Fight decided by a game
+bond: Princess who is a gamer at heart
+encounter: Humans, rarest and weakest; Winged folk; Bored god
+place: Land of eternal game laws
+fate: Becomes the king; Victory by loophole
+
+@bookworm
+crossing: Crushed by a bookshelf; Fever that brings the memories back
+soul: Librarian who never started the job; Book fanatic
+form: Commoner with a noble's mana; Veteran mind in a child's body
+gift: Mana poisoning
+bond: Little sister worship; Merchant who bets on the hero
+encounter: Corrupt church; Fat corrupt lord
+place: Commoners cannot use magic; Vaguely German medieval town
+fate: Paper and printing; Soap and shampoo
+
+@farming
+crossing: Long illness
+soul: Middle-aged nobody
+form: Turned young again
+gift: Perfect farming tool
+bond: Spider who weaves clothes; Bee hive partnership; Wolf pack at the door
+encounter: Vampires with a noble house; Dragonkin; High elves in the treetops
+place: The forest nobody returns from
+fate: Founding a village; Farming with a divine tool
+
+@campfire
+crossing: Collateral summoning
+soul: Exhausted office worker; The unmarked nobody
+form: Business suit in a throne room
+gift: Online shopping
+bond: Fenrir who works for meals; Slime that cleans the plates
+encounter: Fenrir; King who only wants the weapon; Wyvern
+place: Merchant guild headquarters; Kingdom, empire, holy state
+fate: Karaage; Travelling with no destination; Eating the monster
+
+@gate
+crossing: Gate in the middle of the city
+soul: Soldier who loves anime
+form: Gothic black dress of the priestess
+gift: Summoned tank column; Rocket launcher from home
+bond: Elf archer who warms up slowly; Tomboy princess
+encounter: Rabbit folk; Dragon lords by colour
+place: Japanese army is very impressive; Slavery is legal
+fate: Modern tactics meet cavalry; Refugees become citizens; Hot spring episode
+
+@inuyasha
+crossing: The well at the family shrine
+soul: Ordinary high schooler
+form: Silver hair means important
+gift: Shattered jewel hunt
+bond: Nine-tailed fox in small size
+encounter: Dog and wolf folk
+place: Japan-like eastern country
+fate: Commutes forever; Love across lifetimes
+
+@spirited
+crossing: Tunnel that was not there yesterday
+soul: Crybaby who gets up anyway
+form: Face hidden by a mask
+gift: Janitor
+bond: Dragon in human form
+encounter: Clingy stalker of the hero's power
+place: Bathhouse of the gods; Bathhouse of absurd size
+fate: Dream with a souvenir; Name erased from the records; First honest wages
+
+@vending
+crossing: Crushed by a vending machine
+soul: Strength borrowed from companions; Too nice for this world
+form: Vending machine
+gift: Barrier magic does everything; Dungeon town economy
+bond: Innkeeper's cheerful daughter
+encounter: Giant toads
+place: Convenience store nostalgia
+fate: Marketing in a world without it; The town learns to like you
+
+@sword
+crossing: Wake up in a forest
+soul: Strength borrowed from companions
+form: Sword; Weapon dotes on its wielder
+gift: Skill theft; Sword that is a person
+bond: Talking weapon; Catgirl who joined for the food
+encounter: Cat folk; Goblin raiders
+place: Slavery is legal
+fate: Curry
+
+@paladin
+crossing: Waking up as a baby
+soul: Apostle of a forgotten god; Slow honest training; Trauma-driven shut-in
+form: Veteran mind in a child's body
+gift: Demon sword that drinks blood; Proficiency through repetition
+bond: Three undead parents; Monster who teaches manners
+encounter: Chimera; Wyvern
+place: Ruined capital reclaimed by forest
+fate: Training montage; Learning to read
+
+@bear
+crossing: Mysterious message with a yes button
+soul: Strong only with one ridiculous item; Shut-in gamer
+form: Bear onesie with maxed stats
+gift: Portable house from the item box
+bond: Bear gloves with opinions
+encounter: Goblin raiders; Kraken
+place: Port town with seafood
+fate: Pudding; First house
+
+@loghorizon
+crossing: Everyone online got taken
+soul: Smug tactician
+form: Glasses that go white
+gift: Enchanter; Support from the back row
+bond: Quiet kuudere with a blade
+encounter: Goblin raiders
+place: Ruins of modern Tokyo; Memory of home fades
+fate: Raid with a planning table; Hamburger
+
+@zero
+crossing: Summoned as a familiar; Two moons
+soul: Ordinary high schooler
+form: Contract tattoo; Hero crest on the hand; Pink hair means heroine
+gift: Rusty sword that is not rusty
+bond: Tsundere noble mage; Talking weapon
+encounter: Arrogant academy rival
+place: Royal magic academy
+fate: First kiss with side effects; Lone figure against an army
+
+@grimgar
+crossing: Amnesiac arrival
+soul: Average party of beginners
+form: Permanently sleepy eyes
+gift: Thief with morals
+bond: Team mother healer
+encounter: Goblin raiders; Kobolds
+place: Memory of home fades; Abandoned mine
+fate: A companion dies; Realistic goblins; First honest wages
+
+@iruma
+crossing: Sold to a demon by your parents
+soul: Too nice for this world
+form: Ahoge
+gift: Embarrassing chant
+bond: Fan club
+encounter: Demon lord as grandfather; Humans, rarest and weakest; Demons who are just people
+place: School for demons
+fate: Always hungry; School festival
+
+@diablo
+crossing: Summoned by players; Woke up as my main
+soul: Role-play addict; Mistaken for the demon lord
+form: Horns, polished
+gift: Reflects everything
+bond: Elf archer who warms up slowly; Catgirl who joined for the food
+encounter: Sealed demon lord
+place: Demi-humans have no rights
+fate: Misunderstanding comedy
+
+@tsukimichi
+crossing: Goddess rejects you for being ugly
+soul: Ordinary high schooler
+form: Still ugly
+gift: Infinite mana
+bond: Dragon in human form
+encounter: Goddess who is the true enemy; Death spider queen
+place: Personal pocket dimension; Monster wasteland
+fate: Opening a shop
+
+@failframe
+crossing: Goddess dumps the weak one; Glowing circle under the classroom
+soul: Weak skill that is secretly broken; Cold after betrayal
+form: Face hidden by a mask
+gift: Status effect stacking
+bond: Runaway princess
+encounter: Goddess who is the true enemy; Classmate drunk on power
+place: The forest nobody returns from
+fate: Revenge list; Left as monster bait
+
+@shadow
+crossing: Truck-kun
+soul: Role-play addict; Overpowered and hiding it
+form: All-black longcoat; Shadowed face
+gift: Spell named in bad English
+bond: Seven shadows; Fanatic subordinates
+encounter: Cult of the sealed one
+place: Royal magic academy
+fate: "I am atomic"; Misunderstanding comedy
+
+@slimes300
+crossing: Death by overwork
+soul: Maxed by accident; Exhausted office worker
+form: Oversized wizard hat
+gift: Eternal youth; Monsters give experience
+bond: Dragon in human form; Household of misfits; Adopted daughter
+encounter: Blue slime
+place: Meadow where you wake up
+fate: Vow never to overwork again; Cottage at the edge of the woods
+
+@hellmode
+crossing: Impossible difficulty selected
+soul: Shut-in gamer
+form: Serf
+gift: Slow level growth, better stats
+bond: Childhood friend with first claim
+encounter: Wild boar the size of a cart
+place: Skill decides your worth
+fate: Declared a failure at the ceremony
+
+@assassin
+crossing: Killed by your own side
+soul: Elite assassin
+form: Silver hair means important
+gift: Magic made from scratch
+bond: Devoted maid
+encounter: Orc king
+place: Royal magic academy
+fate: Marketing in a world without it
+
+@tbate
+crossing: Waking up as a baby
+soul: King from another world
+form: Veteran mind in a child's body
+gift: Dragon transformation; All elements at once
+bond: Baby dragon imprinting; Mother who really loves this baby
+encounter: High elves in the treetops
+place: Floating city; Royal magic academy
+fate: War between neighbours; Training montage
+
+@alice
+crossing: Rabbit hole
+soul: Believes everything is a dream
+form: Hair ribbon of significance
+gift: Transformation medicine
+bond: Duchess with a fan
+encounter: Crooked judge
+place: Secret garden behind the palace
+fate: It was a dream; Tea party ambush; Shrunk to doll size
+
+@oz
+crossing: Tornado airlift
+soul: Too nice for this world
+form: Doll or golem
+gift: Boots of speed
+bond: Household of misfits
+encounter: Winged folk; Fake demon lord
+place: Circular walled capital
+fate: Chooses to go home; It was a dream

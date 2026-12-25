@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gacha shrine</title>
+<meta name="claude:search" content="A playable 16-bit pixel art gacha game about isekai stories. A bored fox goddess sells reincarnations from three capsule machines at a maple shrine; the player hangs eight tropes on wooden plaques, watches the life play out, and sometimes recreates a real published series. Also known as: capsule machine game, trope collecting game, reincarnation simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="shrine.css">
+</head>
+<body>
+<header>
+  <h1>Gacha shrine</h1>
+  <div class="meter" title="Each pull costs one soul coin"><canvas id="coin-pic" width="34" height="34"></canvas><b id="coins">14</b><span>coins</span></div>
+  <button id="bell" class="small" disabled><span id="bell-label">Ring the bell</span><span class="incense" id="incense"></span></button>
+  <nav>
+    <button id="shelf-open" class="small">Shelf <b id="shelf-count"></b></button>
+    <button id="sound" class="small" aria-pressed="true">Sound on</button>
+    <button id="help-open" class="small">How to play</button>
+  </nav>
+</header>
+
+<main>
+  <div id="stage">
+    <canvas id="screen" role="img" aria-label="A maple shrine at dusk with a fox goddess in sunglasses and three capsule machines"></canvas>
+    <p id="say" aria-live="polite"></p>
+    <div id="machines"></div>
+  </div>
+
+  <section id="rack" aria-label="The eight plaques of this life">
+    <div id="plaques"></div>
+    <div id="actions">
+      <p id="thread"></p>
+      <button id="heaven">Let heaven decide</button>
+      <button id="live" class="main" disabled>Live this life</button>
+    </div>
+  </section>
+
+  <section id="tale" hidden aria-live="polite">
+    <div id="tale-text"></div>
+    <div id="tale-buttons"><button id="skip">Skip to the verdict</button><button id="next" class="main">Next</button></div>
+  </section>
+</main>
+
+<dialog id="card" aria-labelledby="card-name">
+  <div id="burst"><canvas id="card-pic" width="34" height="34"></canvas></div>
+  <p id="card-kind"></p>
+  <h2 id="card-name"></h2>
+  <p id="card-text"></p>
+  <p id="card-note"></p>
+  <div class="row"><button id="burn">Burn</button><button id="hang" class="main">Hang it</button></div>
+</dialog>
+
+<dialog id="verdict" aria-labelledby="verdict-title">
+  <p id="stamp"></p>
+  <h2 id="verdict-title"></h2>
+  <p id="verdict-text"></p>
+  <ul id="verdict-rows"></ul>
+  <div class="row"><button id="verdict-shelf">See the shelf</button><button id="again" class="main">Next life</button></div>
+</dialog>
+
+<dialog id="shelf" aria-labelledby="shelf-title">
+  <h2 id="shelf-title">The shelf of published stories</h2>
+  <p>Every statue is a real series. Match four plaques to learn its name, and six to earn the statue.</p>
+  <ul id="statues"></ul>
+  <div class="row"><button class="main" data-close>Back to the shrine</button></div>
+</dialog>
+
+<dialog id="help" aria-labelledby="help-title">
+  <h2 id="help-title">You have died</h2>
+  <p>The goddess on duty runs reincarnation as a capsule machine. You have 14 soul coins and eight bare plaques.</p>
+  <ul>
+    <li>Pull a machine. Hang the trope on its plaque, or burn it for incense.</li>
+    <li>Plaques from the same published story are tied by a red thread. The longer the thread, the more often capsules follow it.</li>
+    <li>Eight incense rings the bell, and the next capsule is sure to follow the thread.</li>
+    <li>Fill all eight plaques, live the life, and find out whether somebody already wrote it.</li>
+  </ul>
+  <div class="row"><button class="main" data-close>Step up to the machines</button></div>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
