@@ -1,0 +1,67 @@
+# Locals | locals | Everyone who lived here before the plot arrived.
+## Guild and town | Faces you see every morning.
+Guild receptionist | 5 | Has seen everything except what you just put on the counter. |
+Overworked guild clerk | 4 | Three stampedes this quarter and no stapler. |
+Innkeeper with a secret recipe | 5 | It is salt. The secret is salt. |
+Innkeeper's cheerful daughter | 5 | Six rooms, one waitress, endless energy. |
+Gruff blacksmith | 5 | Will not sell to fools and cries over good ore. |
+Weapon shop uncle | 5 | Gave a discount on day one and is owed a kingdom. | shield
+Gate guard who remembers you | 5 | Lent a stranger the entry fee and never regretted it. |
+Old woman who sells potions | 5 | The shop smells of socks, and the potions work. |
+Street food vendor | 5 | Mystery skewers, first friend in town. |
+Appletree fruit seller | 1 | Meets the hero for the first time over and over again. | rezero
+Village chief with a problem | 5 | It is goblins, and it has been goblins since spring. |
+Kid who wants to be an adventurer | 5 | Wooden sword, saucepan helmet. |
+Town drunk who was somebody | 4 | Steady hands once the shouting starts. |
+Carriage driver with gossip | 4 | A complete political briefing for two copper. |
+Baker with rock-hard bread | 5 | Black, dense and useful in self-defence. |
+Beggar who is the king's spy | 4 | Remembers who gave a coin. |
+Slave-shop customer glared at by readers | 2 | The story knows, and now so do you. |
+Fishmonger who throws away the best part | 4 | "You eat that?" |
+Farmer whose field gets blessed | 4 | One polite prayer and the turnips are the size of dogs. |
+## Royals who are fine, actually | Crowns with sense.
+King who bows to the hero | 4 | The entire court inhales at once. |
+King in disguise at the tavern | 4 | Terrible fake moustache, excellent drinking companion. |
+Crown prince who is overworked | 5 | Has aged ten years since the hero enrolled. | grandchild
+Second prince who refuses the throne | 5 | Prefers beetles, books or the healer. |
+Queen who actually runs it | 5 | The king handles waving. | shield
+Tomboy princess | 5 | Climbed out of the window in a ballgown. |
+Third princess who collects monsters | 3 | The dungeon wing is hers. |
+Sickly prince cured by an ingredient | 4 | It was scurvy all along. |
+Emperor everyone fears | 5 | Killed his way to the chair and is lonely in it. | athy
+Duke who respects competence | 5 | Hires on the spot and pays in advance. |
+Duchess with a fan | 5 | One flick can end a family. |
+Retired king who fishes | 3 | Gives the best advice and never catches anything. |
+Holy maiden with a potty mouth | 3 | Blessed are the, oh for goodness' sake, move. |
+Demon ambassador | 4 | The most reasonable person at the summit. |
+Princess who is a gamer at heart | 2 | Loses a kingdom, asks for a rematch. | ngnl
+## Teachers and mentors | They do not expect to survive the arc.
+Blue-haired tutor | 1 | Took the job for rent and changed a life by the garden gate. | mushoku
+Sword master with a drinking habit | 5 | Has never drawn on a sober day. |
+Elderly wizard who begs to be the student | 5 | The beard touches the floor along with the forehead. |
+Elf teacher older than the school | 5 | Has failed four generations of the same family. |
+Strict etiquette instructor | 5 | Walk with the book, sit with the book, become the book. |
+Dead mentor's last lesson | 5 | You find the note after you needed it. |
+Homeroom teacher who suspects | 4 | Marks the exam "too correct". |
+Demon combat instructor | 4 | Carries you up a mountain and leaves you there. | healing
+Dungeon hermit | 4 | Waited three centuries to pass this on. |
+Library ghost | 3 | Shushes in seven dead languages. |
+Headmaster who sees everything | 5 | The crystal is for show, he just asks the cleaners. |
+Alchemist who explodes daily | 4 | No eyebrows, many patents. |
+Monster who teaches manners | 2 | The lich insists on a proper bow. | paladin
+Great spirit librarian | 1 | Bound to a door that opens anywhere, rude in small doses. | rezero
+## Ordinary people, big reactions | The chorus.
+"T-that's impossible!" man | 5 | Stands near every fight, sweating. |
+Explaining spectator | 5 | "That stance, it cannot be." It always can. |
+Noble who spits out his tea | 5 | Quality porcelain, regular tragedy. |
+Fainting examiner | 5 | The chair was placed there for a reason. |
+Crowd that changes its mind | 5 | Rotten fruit on Tuesday, flowers on Friday. |
+Maid who overhears | 5 | Behind the door, holding a tray, going pale. |
+Soldier with a fiancée | 5 | Showed the portrait. Never show the portrait. |
+Merchant who sees gold in soap | 5 | The pupils turn into coins. |
+Parents who suspect nothing | 5 | The baby recites theorems, and they say he is talkative. |
+Parents who know and love you anyway | 4 | "You were always a strange child. Eat your soup." |
+Bishop who sees a miracle in everything | 4 | You sneezed, and now it is a feast day. |
+Villager who saw nothing | 4 | He saw a man lift a hill, and he will take it to the grave. |
+Reporter who prints anything | 3 | Tomorrow's headline is about your bath. |
+Old couple by the river | 3 | Tea, a bench and quiet wisdom. |

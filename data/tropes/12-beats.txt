@@ -1,0 +1,109 @@
+# Story Beats | beats | The plot, in pieces you can collect.
+## Rejected | The low point that sells the first volume.
+Banished from the hero's party | 5 | Turn in your gear, the door is over there. | reddy,beasttamer
+Thrown out of the castle | 5 | One small bag of silver and a vague direction. | foodietrip
+Disowned by the family | 5 | A ceremony, a bad skill, a carriage at dawn. |
+Pushed into the abyss | 4 | A classmate's spell curves on purpose. | arifureta
+Framed for a crime | 5 | Everyone believes it before breakfast. | shield
+Engagement broken in public | 5 | The music stops, the finger points. |
+Left as monster bait | 4 | The party runs and somebody has to be slower. |
+Declared a failure at the ceremony | 5 | The bishop coughs, and father looks away. |
+Divorced for the mistress | 3 | She accepts, and asks for permission to remarry. | remarried
+Sold off | 4 | Three gold and a receipt. |
+Exiled to the frontier | 5 | They meant it as a punishment. It has a lake. | easygoing
+Fired from the court | 5 | The barrier falls at the end of her notice period. |
+Swapped at birth | 4 | The real daughter comes home and the maid stops bowing. |
+Replaced by the pretty new saint | 4 | The rain stops the same week. |
+Name erased from the records | 3 | Officially, there was no such hero. |
+## Turning the tables | Too late, and delicious.
+"It is too late to come back" | 5 | Said politely, from a better house. |
+The party collapses without them | 5 | Turns out somebody was sharpening the swords. |
+The kingdom regrets it | 5 | The delegation gets longer and more tearful each volume. |
+Public vindication | 5 | The same ballroom, a different finger. |
+Evidence crystal | 5 | It was recording the whole time. |
+Revenge list | 4 | Names, dates, ticks. | failframe
+Revenge refused | 4 | He finds them ruined already and buys them soup. |
+Villain's own trap | 5 | The poison cups were rotated. |
+Trial by combat | 5 | A slave, a bird and a very angry defendant. | shield
+Buying the debt | 4 | Good evening, I own your castle. |
+Bully does not recognise you | 5 | He asks the beautiful stranger to dance. |
+Whole class sees what you became | 4 | He drops into the boss room by motorbike. | arifureta
+Forgiven, but not forgotten | 4 | The scar stays and so does the seat furthest away. |
+Kneeling apology | 5 | Forehead to floor, full extension. |
+The banisher gets banished | 4 | Same door, same bag of silver. |
+## Building a life | Quiet montage, good music.
+First honest wages | 4 | Seven coppers and the best skewer of all time. | konosuba
+Sleeping in the stables | 4 | Straw, snoring, frozen eyelashes. | konosuba
+First house | 5 | Too big, too cheap, slightly cursed. |
+First friend | 5 | They share bread, and that is that. |
+First disciple | 4 | "Teach me!" "No." "Teach me!" |
+First winter | 4 | The firewood was underestimated. |
+Learning to read | 4 | One letter a day by candle. |
+Founding a village | 5 | Three huts and a constitution. | slime,farming
+Joining a caravan | 5 | Free protection, paid for in campfire stories. |
+Opening a shop | 5 | Nobody comes on day one. By day nine there is a line. |
+The town learns to like you | 5 | The baker slips an extra roll into the bag. |
+Settling a debt of kindness | 5 | The guard who paid the gate fee gets a sword worth a county. |
+Time skip | 5 | Three years later, taller, with a scar. |
+Growing vegetables from home | 4 | The first tomato is a religious event. |
+Building a bath | 5 | Civilisation begins at forty-one degrees. |
+## Trials | Someone has to suffer.
+Training montage | 5 | Falling, falling, landing. |
+Capital under siege | 5 | Torches to the horizon. |
+Stampede | 5 | Ten thousand monsters, one small town, one tired hero. |
+Plague arc | 5 | The cure is boiled water and an unpopular opinion. | pharmacy
+Kidnapping | 5 | They took the one person who was keeping him calm. |
+Tournament arc | 5 | Brackets, betting, assassination attempt. |
+Everybody is the strongest | 1 | A bracket where every entrant is a finished legend and one of them is a wyvern. | ishura
+War between neighbours | 5 | It started over a well. |
+Losing for the first time | 4 | The rain knows when to start. |
+A companion dies | 4 | The party has one bedroll too many. | grimgar
+A companion dies and comes back | 5 | The funeral flowers are awkward. | slime
+Corrupted by power | 4 | He cannot remember the shopkeeper's name. |
+Mental breakdown | 3 | "Let us start from zero," someone says, on a rooftop. | rezero
+The loop | 3 | The same morning, the same apple, a slightly different scream. | rezero
+Prison break | 5 | The guard's keys are magnetic to the plot. |
+Trapped on a deserted island | 4 | The bento runs out first and the pride second. |
+Betrayal from inside | 5 | It was the nice one. | backstabbed
+The big lie comes out | 5 | "Your past life, you said?" |
+Lost powers arc | 4 | Now what are you? |
+Famine | 4 | The storehouse is empty and the lord is plump. | realist,tearmoon
+Going back for one person | 5 | The tactical retreat has a hole in it. |
+## Truths | The lore drops from a height.
+The legend was a lie | 5 | The mural has been repainted twice. |
+Saving the princess was the lie | 1 | What she had really asked the heroes for was something else. | rayearth
+The hero of legend was Japanese | 5 | His famous last words are a complaint about rice. |
+The demon race was framed | 5 | Check the dates on the massacre. |
+Summoned heroes never go home | 5 | The archbishop pauses too long before answering. |
+This world is a simulation | 3 | The stars repeat every forty degrees. |
+This world is Earth's future | 3 | The holy relic is a bus stop. |
+The two worlds share a soul supply | 3 | Every birth there is a death here. |
+The party knew all along | 4 | You talk in your sleep, in Japanese. |
+Real parentage | 5 | The emperor and the laundress have the same nose. |
+The mascot is the god | 4 | It has been eating your snacks and taking notes. |
+The previous hero became the villain | 5 | The diary's handwriting gets worse. |
+Prophecy misread | 5 | It said "with", not "by". |
+Time ran differently | 4 | One summer there, one semester here. | narnia,urashima
+The best friend was reborn too | 4 | She hums the wrong national anthem. |
+The original soul is still here | 4 | "Give it back," says the mirror. |
+Your death was arranged | 3 | The truck had a schedule. |
+The magic is running out | 4 | Each cheat has been draining the ground. |
+## Romance in motion | Four hundred chapters to hold hands.
+Accidental proposal | 5 | It was a customary greeting. In his country. |
+Accidental harem | 5 | He counted the chairs, then counted again. |
+Mutual pining | 5 | The whole castle has a bet on it. |
+Jealousy episode | 5 | A mystery woman turns out to be a cousin. |
+Interrupted confession | 5 | Fireworks, dragon, wrong moment. |
+Sharing one bed at the inn | 5 | "We have only one room left," the innkeeper lies. |
+Nursing a fever | 5 | Porridge, a cool hand, an honest sentence. |
+Headpat | 5 | A combat-grade reward. |
+Lap pillow | 5 | He wakes up and pretends not to. | rezero
+Marriage arranged by politics | 5 | They read the treaty, and then each other. |
+Rejection done kindly | 3 | A quiet scene that everyone remembers. |
+Actually married by the middle | 3 | The story keeps going, with breakfast. | mushoku
+Falling for the enemy commander | 4 | Letters under a white flag. |
+Wives hold a council | 3 | He is not invited and there are minutes. |
+Love across lifetimes | 4 | "You look like someone I have not met yet." |
+Misunderstanding that lasts a volume | 5 | One sentence would have done it. |
+First kiss with side effects | 4 | Contract sealed, tattoo acquired, slap delivered. | zero
+Dance lesson | 5 | Toes first, then hearts. |

@@ -1,0 +1,85 @@
+# Items & Gear | items | Things with names, souls and resale value.
+## Weapons | Hold the glowing end away from you.
+Holy sword in a stone | 5 | Two thousand tourists have tried, and it is a little loose now. |
+Holy sword that rejects the hero | 4 | It went to the porter and would like that noted. |
+Demon sword that drinks blood | 5 | Thirsty, chatty, loyal. |
+Rusty sword that is not rusty | 5 | The old man sold it for a copper and a smile. |
+Legendary weapon stuck to your arm | 2 | No drops, no swaps, no swords. | shield
+Weapon with a thousand forms | 4 | Today it is an umbrella. |
+Magic pistols | 4 | Named after thunder, in German, because of course they are. | arifureta
+Rocket launcher from home | 2 | The dragon had never heard the phrase "backblast". | gate
+Black katana | 5 | From the east, folded a silly number of times. |
+Giant scythe | 4 | A farming tool with ambitions. |
+Staff taller than its owner | 5 | Also used for leaning on. |
+Wooden training sword victory | 5 | He broke the wall with a stick. |
+Chain with a blade | 4 | Mostly hits things on purpose. |
+Bow with no arrows | 4 | The arrows are light, and light is free. |
+Broken blade reforged | 5 | Twice as strong and slightly shorter. |
+Sword that is a person | 5 | Please ask before you polish. | sword
+Weapon tuned to one user | 4 | Everyone else gets an electric shock. |
+Kitchen knife of legend | 3 | Cuts anything, including tension. |
+Excalibur, annoying | 2 | The strongest blade never stops talking. |
+## Armour and clothing | Looks matter, and so do stats.
+Cursed armour that cannot come off | 4 | Unmatched defence, terrible at parties. |
+Cloak of invisibility | 5 | Feet still visible. |
+Dragon-scale armour | 5 | A present from the dragon, from the last moult. |
+Spider silk shirt | 4 | Stops arrows, breathes well. | sword
+Self-repairing uniform | 5 | Explains the wardrobe. |
+Boots of speed | 4 | Stopping is a separate purchase. |
+Ring of status concealment | 5 | A plain band that keeps the clerk from fainting. |
+Gauntlet that stores a demon | 4 | He complains about the smell. |
+Armour made by the hero's hobby | 3 | "I had some orichalcum left over." |
+Hat with a personality | 3 | Vetoes other hats. |
+Mask that changes the voice | 4 | Everyone is fooled except the dog. |
+Clothes sized by magic | 4 | One size fits dwarf to giant. |
+Glasses of appraisal | 4 | The numbers over people's heads take getting used to. |
+Apron as strongest equipment | 2 | A gift from the goddess of housekeeping. |
+## Consumables | Use before the final boss. Nobody does.
+Healing potion | 5 | Blue, bitter, regrows an ear. |
+Mana potion hangover | 5 | Five in a row and you can taste colours. |
+Elixir saved to the end | 5 | Found in a pocket during the epilogue. |
+Love potion mix-up | 4 | The horse is very devoted now. |
+Phoenix feather | 5 | One use, always wasted on the right person. |
+Monster core | 5 | Battery, currency and organ. |
+Teleport stone | 5 | Crush in an emergency. Which emergency? This one. |
+Smoke bomb | 5 | The ninja's punctuation. |
+Truth serum | 4 | The minister had one sip and will not stop. |
+Transformation medicine | 4 | Lasts an hour, unless it is funnier not to. |
+Skill scroll | 4 | Read once, know forever. |
+Seeds from Earth | 3 | A packet of tomatoes that rewrites agriculture. |
+Energy drink | 3 | Knights finish the war and cannot blink. | drugstore
+Instant noodles | 4 | Three minutes that change a prince. |
+Holy water in bulk | 3 | The goddess stood in the pond. | konosuba
+Poison that tastes nice | 4 | The review is the last thing he writes. |
+## Artefacts | The museum would like it back.
+Demon lord's crown | 5 | Fits whoever you were hoping it would not. |
+Orb of truth | 5 | Turns red at the worst sentence. |
+Grimoire written in Japanese | 5 | A thousand years of scholars, and it is a diary. |
+Map that draws itself | 5 | Includes a small arrow that says "you". |
+Magic mirror call | 5 | Bad lighting on every king. |
+World-ending relic in a shed | 4 | Used as a doorstop for eighty years. |
+Hourglass of return | 4 | One turn left. |
+Chest that belongs to the last hero | 5 | Contents: a letter, a jumper, an apology. |
+Slave contract parchment | 4 | Burned on the last page of the arc. |
+Pieces of the sealed object | 5 | There are seven. There are always seven. |
+Five gems for one wish | 1 | Fill the sword's hilt and the goddess will change your fate, once. | brave
+Shattered jewel hunt | 2 | She shot it by accident, and now it is everywhere. | inuyasha
+Ancient mecha | 4 | It boots on the first try, after ten centuries. |
+Doll that takes your death | 4 | It cracks in the drawer the moment you are saved. |
+Crystal ball with a poor connection | 4 | "Can you see me? I can see you." |
+Dungeon core pocket edition | 3 | Fits in a bag and wants to be a castle. |
+Key with no door | 5 | The door turns up around volume eight. |
+## Vehicles and homes | Mobility for the overpowered.
+Magic motorbike | 3 | Horses resign. | arifureta
+Luxury carriage, bigger inside | 5 | Three bedrooms, one axle. |
+Airship | 5 | Every fantasy world gets one by volume six. |
+Dragon taxi | 5 | Hold on to a scale and nothing ticklish. |
+Camper van in a fantasy world | 2 | The ogres asked to see the kitchenette. |
+Starship found on arrival | 2 | He wakes up in the cockpit of his game ship. | spacemerc
+Tent with a hot shower | 4 | Kings have asked. |
+Portable house from the item box | 4 | Set it down gently, there is soup on. | bear
+Ghost ship | 5 | Free crew. |
+Broom | 5 | Bad for the back. |
+Teleport door in the wardrobe | 4 | The kitchen opens onto four countries. |
+Submarine | 3 | The merfolk think it is a rude whale. |
+Personal train | 2 | He laid the track himself, out of nostalgia. |

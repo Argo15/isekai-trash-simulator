@@ -1,0 +1,156 @@
+# key | title | kind
+# kind: isekai (someone crosses worlds or is reborn), reverse (the other world comes here), adjacent (fantasy that shares the tropes), classic (Western or folklore ancestors)
+slime | That Time I Got Reincarnated as a Slime | isekai
+overlord | Overlord | isekai
+rezero | Re:ZERO -Starting Life in Another World- | isekai
+konosuba | KonoSuba | isekai
+mushoku | Mushoku Tensei: Jobless Reincarnation | isekai
+shield | The Rising of the Shield Hero | isekai
+sao | Sword Art Online | isekai
+loghorizon | Log Horizon | isekai
+ngnl | No Game No Life | isekai
+tanya | The Saga of Tanya the Evil | isekai
+spider | So I'm a Spider, So What? | isekai
+bookworm | Ascendance of a Bookworm | isekai
+bakarina | My Next Life as a Villainess: All Routes Lead to Doom! | isekai
+smartphone | In Another World With My Smartphone | isekai
+deathmarch | Death March to the Parallel World Rhapsody | isekai
+diablo | How Not to Summon a Demon Lord | isekai
+arifureta | Arifureta: From Commonplace to World's Strongest | isekai
+grimgar | Grimgar, Ashes and Illusions | isekai
+gate | Gate | isekai
+realist | How a Realist Hero Rebuilt the Kingdom | isekai
+parttimer | The Devil Is a Part-Timer! | reverse
+zero | The Familiar of Zero | isekai
+twelve | The Twelve Kingdoms | isekai
+rayearth | Magic Knight Rayearth | isekai
+yugi | Fushigi Yugi | isekai
+escaflowne | The Vision of Escaflowne | isekai
+dunbine | Aura Battler Dunbine | isekai
+inuyasha | Inuyasha | isekai
+elhazard | El-Hazard | isekai
+digimon | Digimon Adventure | isekai
+spirited | Spirited Away | isekai
+restaurant | Restaurant to Another World | reverse
+izakaya | Isekai Izakaya "Nobu" | reverse
+campfire | Campfire Cooking in Another World With My Absurd Skill | isekai
+farming | Farming Life in Another World | isekai
+slimes300 | I've Been Killing Slimes for 300 Years and Maxed Out My Level | isekai
+potions | I Shall Survive Using Potions! | isekai
+gold80k | Saving 80,000 Gold in Another World for My Retirement | isekai
+bear | Kuma Kuma Kuma Bear | isekai
+average | Didn't I Say to Make My Abilities Average in the Next Life?! | isekai
+paladin | The Faraway Paladin | isekai
+grandchild | Wise Man's Grandchild | isekai
+sword | Reincarnated as a Sword | isekai
+vending | Reborn as a Vending Machine, I Now Wander the Dungeon | isekai
+pig | Butareba: The Story of a Man Turned into a Pig | isekai
+appraisal | As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World | isekai
+seventh | I Was Reincarnated as the 7th Prince | isekai
+tsukimichi | Tsukimichi: Moonlit Fantasy | isekai
+cautious | Cautious Hero: The Hero Is Overpowered but Overly Cautious | isekai
+uncle | Uncle from Another World | reverse
+shadow | The Eminence in Shadow | isekai
+magirevo | The Magical Revolution of the Reincarnated Princess and the Genius Young Lady | isekai
+assassin | The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat | isekai
+failframe | Failure Frame | isekai
+instantdeath | My Instant Death Ability Is So Overpowered | isekai
+tbate | The Beginning After the End | isekai
+mobs | Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs | isekai
+level99 | Villainess Level 99 | isekai
+lastboss | I'm the Villainess, So I'm Taming the Final Boss | isekai
+loop7 | 7th Time Loop | adjacent
+ilvillainess | I'm in Love with the Villainess | isekai
+raeliana | Why Raeliana Ended Up at the Duke's Mansion | isekai
+athy | Who Made Me a Princess | isekai
+penelope | Villains Are Destined to Die | isekai
+remarried | The Remarried Empress | adjacent
+elise | Doctor Elise | isekai
+lout | Lout of the Count's Family | isekai
+orv | Omniscient Reader | adjacent
+tearmoon | Tearmoon Empire | adjacent
+reddy | Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside | adjacent
+beasttamer | Beast Tamer | adjacent
+iruma | Welcome to Demon School! Iruma-kun | isekai
+maiddragon | Miss Kobayashi's Dragon Maid | reverse
+drifters | Drifters | isekai
+hack | .hack//Sign | isekai
+saint | The Saint's Magic Power Is Omnipotent | isekai
+pharmacy | Parallel World Pharmacy | isekai
+drugstore | Drugstore in Another World | isekai
+knights | Knight's & Magic | isekai
+skeleton | Skeleton Knight in Another World | isekai
+leadale | In the Land of Leadale | isekai
+summoner | Black Summoner | isekai
+remonster | Re:Monster | isekai
+lv2 | Chillin' in Another World with Level 2 Super Cheat Powers | isekai
+loner | Loner Life in Another World | isekai
+seirei | Seirei Gensouki: Spirit Chronicles | isekai
+handyman | Handyman Saitou in Another World | isekai
+fabiniku | Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout | isekai
+bureaucrat | From Bureaucrat to Villainess: Dad's Been Reincarnated! | isekai
+healing | The Wrong Way to Use Healing Magic | isekai
+suicidesquad | Suicide Squad Isekai | isekai
+twisted | Disney Twisted-Wonderland | isekai
+nowthen | Now and Then, Here and There | isekai
+brave | Brave Story | isekai
+wildboss | A Wild Last Boss Appeared! | isekai
+hellmode | Hell Mode | isekai
+heavyknight | The Exiled Heavy Knight Knows How to Game the System | isekai
+rearguard | The World's Strongest Rearguard | isekai
+quartet | Isekai Quartet | isekai
+problem | Problem Children Are Coming from Another World, Aren't They? | isekai
+outbreak | Outbreak Company | isekai
+deadmount | Dead Mount Death Play | reverse
+otakuelf | Otaku Elf | reverse
+lord2099 | Demon Lord 2099 | adjacent
+mynoghra | Apocalypse Bringer Mynoghra | isekai
+spacemerc | Reborn as a Space Mercenary | isekai
+evillord | I'm the Evil Lord of an Intergalactic Empire! | isekai
+redriver | Red River | isekai
+fromfaraway | From Far Away | isekai
+saladbowl | A Salad Bowl of Eccentrics | reverse
+sentaired | The Red Ranger Becomes an Adventurer in Another World | isekai
+sasaki | Sasaki and Peeps | isekai
+queen | The Most Heretical Last Boss Queen | isekai
+kamikatsu | KamiKatsu: Working for God in a Godless World | isekai
+blackco | The Dungeon of Black Company | isekai
+trashtamer | The Weakest Tamer Began a Journey to Pick Up Trash | isekai
+bygrace | By the Grace of the Gods | isekai
+sweets | Sweet Reincarnation | isekai
+dahlia | Dahlia in Bloom | isekai
+fluffy | Fluffy Paradise | isekai
+easygoing | Fun Territory Defense by the Easygoing Lord | isekai
+endo | Endo and Kobayashi Live! | adjacent
+observation | An Observation Log of My Fiancée Who Calls Herself a Villainess | isekai
+ishura | Ishura | adjacent
+officeworker | Isekai Office Worker: The Other World's Books Depend on the Bean Counter | isekai
+executioner | The Executioner and Her Way of Life | isekai
+twice | Summoned to Another World for a Second Time | isekai
+level1 | My Unique Skill Makes Me OP Even at Level 1 | isekai
+kemono | Kemono Michi: Rise Up | isekai
+zenshu | Zenshu | isekai
+mself | Welcome to Japan, Ms. Elf! | reverse
+magicmaker | Magic Maker: How to Make Magic in Another World | isekai
+water | The Water Magician | isekai
+prodigies | High School Prodigies Have It Easy Even in Another World! | isekai
+combatants | Combatants Will Be Dispatched! | isekai
+eighth | The 8th Son? Are You Kidding Me? | isekai
+dragonegg | Reincarnated as a Dragon Hatchling | isekai
+lotm | Lord of Mysteries | isekai
+releasewitch | Release That Witch | isekai
+svsss | The Scum Villain's Self-Saving System | isekai
+allworks | Heroine? Saint? No, I'm an All-Works Maid! | isekai
+foodietrip | The Forsaken Saintess and Her Foodie Roadtrip in Another World | isekai
+backstabbed | Backstabbed in a Backwater Dungeon | adjacent
+misfit | The Misfit of Demon King Academy | adjacent
+frieren | Frieren: Beyond Journey's End | adjacent
+owl | The Owl House | isekai
+amphibia | Amphibia | isekai
+alice | Alice's Adventures in Wonderland | classic
+narnia | The Chronicles of Narnia | classic
+oz | The Wonderful Wizard of Oz | classic
+neverending | The Neverending Story | classic
+connecticut | A Connecticut Yankee in King Arthur's Court | classic
+urashima | Urashima Taro | classic
+carter | A Princess of Mars | classic

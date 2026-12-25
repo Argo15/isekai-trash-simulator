@@ -1,0 +1,91 @@
+# Cheats & Powers | powers | Unfair advantages, sorted by how unfair.
+## Signature cheats | One line on the character sheet that ruins the balance.
+Appraisal | 5 | Look at a thing, know everything about the thing. | appraisal
+Item box | 5 | Infinite pockets where soup stays hot. | smartphone
+Infinite mana | 5 | The gauge does not go down, so they assume the gauge is broken. |
+Return by death | 2 | Each failure is remembered by exactly one person. | rezero
+Devour | 2 | Eat it, own it, cast it. | slime
+Skill theft | 4 | Your best move, now in someone else's hands. |
+Copy anything seen once | 3 | The master trained for forty years, the hero watched for four seconds. |
+Instant death | 2 | A fight scene with the fight removed. | instantdeath
+Creation magic | 4 | Imagine it hard enough and it turns up. |
+Online shopping | 2 | Free delivery to a dimension with no roads. | campfire
+Working smartphone | 2 | Maps, search and a battery that charges on mana. | smartphone
+Growth cheat | 4 | Ten times the experience, for no reason given. |
+Absolute charm | 2 | A power that the good stories treat as horror. |
+Item duplication | 2 | One elixir is a treasure and nine hundred is a business. |
+Perfect farming tool | 1 | A hoe that is also a spear, a saw and a gift from a god. | farming
+Potion on demand | 2 | Any effect, any bottle, as long as it is technically a potion. | potions
+Gacha summoning | 2 | Allies arrive in capsules with star ratings. | backstabbed
+Drop rate cheat | 2 | Monsters drop bean sprouts, and things that should not exist yet. | level1
+All elements at once | 4 | The testing crystal turns every colour and then turns to dust. | smartphone
+Skill that only says "???" | 4 | The guild shrugs, and the reader does not. |
+Eternal youth | 3 | Asked for casually, understood much later. | slimes300
+Walks between worlds | 3 | The commute is the cheat. | gold80k,sasaki
+Mind reading | 3 | Politics becomes easy and dinner parties become unbearable. |
+Save and load | 2 | Reality has a checkpoint and one user. |
+Reflects everything | 2 | Bullies should have read the label. |
+## Magic | The rules, and who breaks them.
+Chantless casting | 5 | Everyone else recites a poem while the hero just thinks about fire. | mushoku,grandchild
+Magic is imagination | 5 | Knowing how combustion works makes the flame turn blue. | grandchild
+Embarrassing chant | 4 | Three verses about darkness, shouted in public. | konosuba
+Explosion magic specialist | 1 | One spell a day, no other spells, no regrets. | konosuba
+Healing magic used for punching | 1 | If you can heal the bruise you can keep training. | healing
+Household magic taken too far | 3 | "Clean" removes dirt, stains and one lich. |
+Gravity magic | 4 | Everyone kneels, whether they meant to or not. |
+Space magic | 4 | Doors that open where you need them. |
+Teleport network | 4 | Once unlocked, geography stops mattering. |
+Barrier magic does everything | 3 | Plate, stairs, umbrella, guillotine. |
+Lost ancient magic | 4 | The forgotten art turns out to be secondary-school maths. |
+Forbidden necromancy | 4 | Banned everywhere, useful everywhere. |
+Spirit contract | 4 | Politeness and snacks get better results than commands. | rezero
+Magic circles in layers | 5 | Bigger spell, more glowing rings. | tanya
+Shadow magic | 4 | Hides, stabs, stores luggage. |
+Water is the weak element | 3 | Until someone mentions pressure, ice and drowning. | water
+Light magic for one person per century | 4 | It is always the scholarship student. |
+Mana poisoning | 3 | Too much power in too small a child. | bookworm
+Draining mana until you faint | 4 | The nursery training regime, every night since birth. | mushoku
+Runes and circuits | 3 | Programmers feel right at home. | knights
+Name-giving grants power | 3 | Naming a goblin costs half your mana and makes him a general. | slime
+Dragon language | 3 | Three words and the mountain moves. |
+Song magic | 3 | The battlefield stops to listen. |
+Nullifies all magic | 3 | A terrible gift that beats every wizard alive. |
+Magic made from scratch | 2 | The world has none, so a child invents it. | magicmaker
+Spell named in bad English | 4 | Shouted with total confidence. |
+## Combat style | How the fight actually goes.
+One-hit victory | 5 | The buildup lasts three pages and the fight lasts a panel. |
+Dual wielding | 4 | Twice the swords, twice the brooding. | sao
+Iai draw | 4 | A click of the sheath, and then the bamboo falls. |
+Frying pan combat | 2 | A clean hit and a clean pan. |
+Magic gun | 4 | Built from memory by someone who has only seen them on television. | arifureta
+Summoned tank column | 1 | Modern armour meets cavalry, briefly. | gate
+Flying artillery mage | 1 | Aerial combat with a rifle and a prayer, reluctantly. | tanya
+Strings and wires | 3 | Invisible until the light hits, and then too late. |
+Fighting with dungeon traps | 3 | The hero never lands a blow, but the floor does. |
+Shield bash main damage | 2 | Defence so good that it hurts. | shield
+Bare fists | 3 | The weapon merchant weeps. |
+Pro wrestling holds | 1 | A beast is subdued with respect and a German suplex. | kemono
+Status effect stacking | 3 | Sleep, poison, paralysis, and a calm walk forward. | failframe
+Support from the back row | 3 | The party is winning and nobody knows why. | rearguard
+Fight decided by a game | 1 | War is banned, so nations are wagered on rock-paper-scissors. | ngnl
+Holding back so nobody dies | 5 | The hardest part is not breaking the building. |
+Finger flick | 4 | A humiliating way for a champion to lose. |
+Catching the blade with two fingers | 4 | The eyebrow does not move either. |
+Dodge everything, explain everything | 4 | A lecture delivered at sword range. |
+Merged magic combination | 3 | Two rivals, one spell, a lot of blushing. |
+## Forbidden and second forms | Break glass in case of boss.
+Rage series armour | 3 | Black flames, bad decisions, a small hand that pulls you back. | shield
+Limit break | 4 | Triple the power for a minute, then a week in bed. | arifureta
+Awakening at the edge of death | 5 | The harvest festival voice arrives right on time. | slime
+Mass sacrifice evolution | 1 | A demon lord is born from ten thousand invaders and a grief. | slime
+Berserk mode | 4 | Red eyes, no friends, regret later. |
+Sealed second personality | 3 | Someone else has been waiting for the wheel. |
+Wings on activation | 4 | One black, one white, both impractical indoors. |
+Dragon transformation | 4 | The roof is a write-off. |
+Forbidden skill with a warning label | 4 | The warning is read out during use. |
+Sacrificing lifespan | 3 | Ten years, gone in a flash of light. |
+Limiter earrings | 3 | "I suppose I can take these off." |
+Hidden stage of a training weapon | 2 | The wooden sword was the seal. |
+God mode for a moment | 3 | An avatar of something larger borrows the body to complain. |
+Magic eye awakens | 4 | One iris changes colour and starts showing the future. |
+Low-gravity superhero | 1 | The new world pulls less, so every jump is a cavalry charge. | carter

@@ -1,0 +1,98 @@
+# The System | system | Levels, menus and other things reality should not have.
+## Windows and numbers | Reality with a user interface.
+Status screen | 5 | Floating blue box, tidy columns, no privacy. |
+Stats page that fills a page | 5 | A list of forty skills, reprinted every chapter. | spider
+Hidden stats | 4 | The real numbers are behind an asterisk. |
+Faked stats | 4 | A quick edit before the guild sees it. |
+Absurd luck stat | 3 | Everything else is ten, and luck is nine hundred. | konosuba
+Stat overflow | 3 | The number is so big that it reads as zero. |
+"System message" voice | 4 | A calm woman nobody else can hear. | slime
+System with an attitude | 3 | The interface is sarcastic and may be plotting. |
+Quest pop-up | 4 | Accept or accept. |
+Penalty quest | 2 | Skip your push-ups and wake up in a desert. |
+Titles that give bonuses | 4 | "One Who Pats" adds ten to charisma. |
+Embarrassing title you cannot remove | 3 | Visible to every guard at every gate. |
+Friend list | 2 | The names going grey is how you find out. | sao
+Achievement unlocked at a bad moment | 3 | Congratulations on your first betrayal. |
+Minimap | 3 | Red dots are coming, and nobody asks how he knows. | deathmarch
+Affection meter | 3 | A percentage above her head that ruins the romance. | penelope
+Dialogue options | 2 | Three choices, all of them terrible. | penelope
+Skill points hoarded forever | 4 | Saved for something good, and still saved at the end. |
+Log of everything that happened | 3 | Scroll up to learn who poisoned you. |
+Unreadable glitched entry | 4 | A line of broken characters that turns out to be the plot. |
+## Levels and growth | Bigger number, better person.
+Monsters give experience | 5 | Morality is measured in rabbits. |
+Level cap | 4 | Ninety-nine for everyone, until it is not. | level99
+Rebirth to raise the cap | 3 | Back to level one, wiser and meaner. |
+Skill level goes to EX | 4 | S was not enough letters. |
+Proficiency through repetition | 4 | Boil water a thousand times, become water. |
+Power levelling with a strong friend | 4 | Hold this dagger and touch the dying dragon. |
+Slow level growth, better stats | 2 | A hundred times the grind for a few times the reward. | hellmode
+Level from cooking | 2 | The cook quietly outranks the knights. |
+Stat gain from eating monster meat | 3 | Poisonous to everyone who has not already suffered enough. | arifureta
+Party shares experience | 4 | The healer gets her levels by standing near you. |
+Growth graph with a cliff | 2 | A prodigy who peaked at ten. |
+Class change at the temple | 4 | A bishop, a crystal, a queue. |
+Third job unlock | 3 | A class so rare that the book has a blank page. |
+Skill fusion | 4 | Two bad skills make one illegal one. |
+Skill evolves mid-battle | 5 | The announcement is longer than the fight. |
+Learning by being hit | 3 | Fire resistance, acquired the honest way. | spider
+## Classes nobody respects | The laugh always comes before the turn.
+Appraiser | 4 | "All he does is read labels." |
+Tamer with a weak beast | 5 | The kitten is not a kitten. | beasttamer
+Synergist or alchemist | 4 | A crafting class thrown into combat, which invents the rifle. | arifureta
+Enchanter | 4 | The party's swords get dull the day after he leaves. |
+Porter | 4 | Carries the food, the maps and the common sense. |
+Healer who cannot attack | 4 | Until someone remembers that undead exist. |
+Farmer | 4 | The soil does what he says, and so does everything in it. |
+Cook | 3 | A plus-fifty stew decides the siege. |
+Necromancer with manners | 3 | Asks the skeletons first. |
+Bard | 3 | Morale is a stat. |
+Heavy knight | 2 | Slow, defensive and wildly misunderstood by people without the wiki. | heavyknight
+Rearguard | 1 | The best view in the party, in several senses. | rearguard
+Thief with morals | 4 | Steals back what was stolen. |
+Jobless | 3 | No class, therefore no limits. |
+Librarian or scribe | 3 | Knows where the forbidden shelf is. |
+Janitor | 2 | Nobody hides state secrets from the mop. |
+Gambler | 3 | All the build is in one stat. |
+Weakest hero weapon | 3 | A shield, a pot, or a stick with a smile drawn on it. | shield
+Skill name everyone misreads | 4 | It said "loan", not "lone". |
+## The adventurer's guild | Bar at the front, plot at the back.
+Guild registration | 5 | Name, race, a drop of blood, a gasp. |
+The measuring crystal breaks | 5 | The receptionist checks the warranty. |
+Ranks from F to S | 5 | An alphabet that somehow ends in S. |
+SSS rank | 4 | The point where letters gave up. |
+Guild card | 5 | Licence, bank card and dramatic reveal. |
+Herb-gathering quest | 5 | Ten medicinal herbs, and the hero brings a cartload. |
+Veteran picks a fight with the newbie | 5 | Third table from the door, always. |
+Monster materials counter | 5 | "Where should I put the dragon?" |
+Too much loot for one desk | 5 | They take you round to the warehouse. |
+Guild master's office upstairs | 5 | An ex-legend with a scar and a stack of paperwork. |
+Rank-up exam | 4 | The examiner is thrown through the examiner's desk. |
+Emergency quest bell | 4 | All ranks, all hands, stampede by nightfall. | konosuba
+Quest board tier list | 4 | The one with old paper and a skull is the good one. |
+Clan recruitment rush | 3 | Five parties that ignored you now remember your name. |
+Guild pub regulars | 4 | They never take a quest and know every rumour. |
+Named request from a noble | 4 | Refusing is allowed, technically. |
+Skipping three ranks at once | 5 | The rules are explained purely to be broken. |
+Guild debts | 3 | A repaired castle wall comes out of the reward. | konosuba
+Secret S-rank identity | 4 | The clerk sees the black card and stands up very straight. |
+## Dungeons | Architecture with teeth.
+Hundred-floor labyrinth | 4 | Every tenth floor has a boss and better lighting. | arifureta,sao
+Dungeon core | 4 | A glowing ball with opinions about interior design. |
+Dungeon master job | 4 | Traps on a budget. | blackco
+Safe room | 4 | Monsters respect the bench. |
+Boss room doors | 5 | Huge, carved, and they shut behind you. |
+Mimic chest | 5 | The healer always wants to open it. |
+Teleport trap | 5 | The party of six becomes six parties of one. |
+Falling to the lowest floor | 5 | Bad for the body, great for the plot. | arifureta
+Hidden room behind a wall | 4 | Only the weakest skill can see it. |
+Dungeon overflow | 4 | The monsters read the exit signs. |
+Dungeon town economy | 4 | Forty inns, one hole. | vending
+Floor with its own sky | 4 | Three storeys down and there is weather. |
+Respawning loot | 3 | Nobody asks who refills the chests. |
+Dungeon chef | 3 | The basilisk was going to waste. |
+Boss who wants to talk | 4 | Nobody has visited in six hundred years. |
+Clearing it solo | 5 | The record was held by a party of thirty. |
+Training camp in the abyss | 4 | Two weeks outside, two years inside. |
+Dungeon as a workplace | 2 | Shifts, quotas and a terrible foreman. | blackco
