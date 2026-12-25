@@ -1,10 +1,9 @@
-// node --test prototypes/story-rpg/
+// Checks the game's scripts and rules, without a browser.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createRequire } from 'node:module';
-const require = createRequire(import.meta.url);
+
 for (const f of ['js/util', 'data', 'js/content-rules', 'js/content-arcs', 'js/content-pools', 'js/battle-core', 'js/story'])
-  require(`./${f}.js`);
+  await import(`../game/${f}.js`);
 const G = globalThis.G,
   D = G.D,
   T = G.T;

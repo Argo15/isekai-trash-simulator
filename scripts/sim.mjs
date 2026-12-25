@@ -1,6 +1,6 @@
 // Fights every season's battles with the auto player and prints how close they are.
-// node prototypes/story-rpg/sim.cjs [runs]
-for (const f of ['util', 'content-rules', 'battle-core']) require(`./js/${f}.js`);
+// npm run sim -- [runs]
+for (const f of ['util', 'content-rules', 'battle-core']) await import(`../game/js/${f}.js`);
 const D = G.D,
   runs = +process.argv[2] || 60,
   R = G.rng(42);

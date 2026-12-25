@@ -68,8 +68,22 @@ export function build() {
   return { works, categories, tropes };
 }
 
+// The game loads its copy with a plain script tag, packed small:
+// a trope is [id, name, category number, how common, description, numbers of the series it was seen in].
+export function packForGame({ works, categories, tropes }) {
+  const keys = Object.keys(works);
+  const cats = categories.map((c) => c.id);
+  const data = {
+    works: keys.map((k) => works[k].title),
+    cats: categories.map((c) => [c.id, c.name]),
+    tropes: tropes.map((t) => [t.id, t.name, cats.indexOf(t.category), t.common, t.text, t.seenIn.map((k) => keys.indexOf(k))]),
+  };
+  return `// Built from data/ by npm run build. Do not edit by hand.\nG.DATA = ${JSON.stringify(data)};\n`;
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { works, categories, tropes } = build();
+  writeFileSync(join(root, 'game/data.js'), packForGame({ works, categories, tropes }));
   const out = join(root, 'app/data');
   mkdirSync(out, { recursive: true });
   writeFileSync(join(out, 'index.json'), JSON.stringify({ works, categories }, null, 1) + '\n');

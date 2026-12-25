@@ -1,11 +1,14 @@
 // Plays whole stories in a real browser, with random choices and the auto battler, and reports how long they take a person.
-// node prototypes/story-rpg/playtest.cjs [stories] [seed]      (needs Playwright)
-const { chromium } = require('playwright'),
-  http = require('http'),
-  fs = require('fs'),
-  path = require('path');
+// npm run playtest -- [stories] [seed]      (needs Playwright)
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+
+const { chromium } = createRequire(import.meta.url)('playwright'); // require also finds a global install
 const [stories, seed] = [+process.argv[2] || 3, +process.argv[3] || 1],
-  root = __dirname;
+  root = fileURLToPath(new URL('../game', import.meta.url));
 const server = http.createServer((q, r) => {
   try {
     const f = path.join(root, decodeURIComponent(q.url.split('?')[0]));

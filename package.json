@@ -7,6 +7,8 @@
   "scripts": {
     "build": "node scripts/build-data.mjs",
     "start": "node scripts/build-data.mjs && node scripts/serve.mjs",
-    "test": "node scripts/build-data.mjs && node --test test/*.test.mjs"
+    "test": "node scripts/build-data.mjs && node --test test/*.test.mjs",
+    "sim": "node scripts/sim.mjs",
+    "playtest": "node scripts/build-data.mjs && node scripts/playtest.mjs"
   }
 }
